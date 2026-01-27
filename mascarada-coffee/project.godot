@@ -21,6 +21,7 @@ buses/default_bus_layout=""
 [autoload]
 
 WwiseRuntimeManager="*res://addons/Wwise/runtime/wwise_runtime_manager.gd"
+LevelManager="*res://src/scripts/level_manager.gd"
 
 [wwise]
 
