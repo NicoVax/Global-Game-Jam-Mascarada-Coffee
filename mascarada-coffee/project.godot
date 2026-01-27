@@ -11,6 +11,7 @@ config_version=5
 [application]
 
 config/name="Mascarada-Coffee"
+run/main_scene="uid://bq1rfl8tk7uph"
 config/features=PackedStringArray("4.5", "Forward Plus")
 config/icon="res://icon.svg"
 
@@ -22,8 +23,9 @@ buses/default_bus_layout=""
 
 WwiseRuntimeManager="*res://addons/Wwise/runtime/wwise_runtime_manager.gd"
 LevelManager="*res://src/scripts/level_manager.gd"
+AudioManager="*res://Wwise/AudioManager/audio_manager.gd"
 
 [wwise]
 
-common_user_settings/root_output_path="res://GeneratedSoundbanks"
+common_user_settings/root_output_path="res://Wwise/Soundbanks"
 project_settings/windows_platform_info="res://Wwise/resources/Windows.tres"

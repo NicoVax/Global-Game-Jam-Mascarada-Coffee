@@ -1,4 +1,4 @@
-[gd_resource type="WwisePlatformInfo" load_steps=0 format=3 uid="uid://bhrann0m1gqrx"]
+[gd_resource type="WwisePlatformInfo" format=3 uid="uid://bhrann0m1gqrx"]
 
 [resource]
 platform_name = "Windows"
