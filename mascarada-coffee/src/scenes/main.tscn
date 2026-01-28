@@ -1,8 +1,11 @@
-[gd_scene load_steps=2 format=3 uid="uid://bq1rfl8tk7uph"]
+[gd_scene load_steps=3 format=3 uid="uid://bq1rfl8tk7uph"]
 
 [ext_resource type="Script" uid="uid://cnxy6s3sfxu7e" path="res://src/scripts/main.gd" id="1_kkvs4"]
+[ext_resource type="PackedScene" uid="uid://kkxrnrwxbat8" path="res://src/scenes/ui/main_menu.tscn" id="2_rr2wm"]
 
 [node name="Main" type="Node"]
 script = ExtResource("1_kkvs4")
 
 [node name="2DScene" type="Node2D" parent="."]
+
+[node name="MainMenu" parent="2DScene" instance=ExtResource("2_rr2wm")]
