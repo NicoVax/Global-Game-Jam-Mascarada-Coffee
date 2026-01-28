@@ -23,6 +23,11 @@ buses/default_bus_layout=""
 
 WwiseRuntimeManager="*res://addons/Wwise/runtime/wwise_runtime_manager.gd"
 LevelManager="*res://src/scripts/level_manager.gd"
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
 AudioManager="*res://Wwise/AudioManager/audio_manager.gd"
 
 [wwise]
