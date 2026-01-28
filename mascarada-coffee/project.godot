@@ -11,6 +11,7 @@ config_version=5
 [application]
 
 config/name="Mascarada-Coffee"
+run/main_scene="uid://cfqt0512ubay6"
 config/features=PackedStringArray("4.5", "Forward Plus")
 config/icon="res://icon.svg"
 
@@ -22,6 +23,11 @@ buses/default_bus_layout=""
 
 WwiseRuntimeManager="*res://addons/Wwise/runtime/wwise_runtime_manager.gd"
 LevelManager="*res://src/scripts/level_manager.gd"
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
 
 [wwise]
 
