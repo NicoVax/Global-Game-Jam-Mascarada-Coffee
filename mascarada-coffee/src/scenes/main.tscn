@@ -6,8 +6,8 @@
 [node name="Main" type="Node"]
 script = ExtResource("1_kkvs4")
 
+[node name="UIMain" type="CanvasLayer" parent="."]
+
+[node name="MainMenu" parent="UIMain" instance=ExtResource("2_rr2wm")]
+
 [node name="2DScene" type="Node2D" parent="."]
-
-[node name="CanvasLayer" type="CanvasLayer" parent="."]
-
-[node name="MainMenu" parent="CanvasLayer" instance=ExtResource("2_rr2wm")]
