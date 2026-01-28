@@ -1,8 +1,12 @@
-[gd_scene load_steps=2 format=3 uid="uid://bq1rfl8tk7uph"]
+[gd_scene load_steps=3 format=3 uid="uid://bq1rfl8tk7uph"]
 
 [ext_resource type="Script" uid="uid://cnxy6s3sfxu7e" path="res://src/scripts/main.gd" id="1_kkvs4"]
+[ext_resource type="WwiseBank" uid="uid://dn4kteh1uk3ls" path="res://Wwise/resources/SoundBank/{45C56F99-9660-481A-8111-AF3507983731}.tres" id="2_rr2wm"]
 
 [node name="Main" type="Node"]
 script = ExtResource("1_kkvs4")
 
 [node name="2DScene" type="Node2D" parent="."]
+
+[node name="AkBank" type="AkBank" parent="2DScene"]
+bank = ExtResource("2_rr2wm")

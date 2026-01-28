@@ -1,0 +1,3 @@
+Event	ID	Name			Wwise Object Path	Notes
+	2932040671	play_music			\Default Work Unit\play_music	
+
