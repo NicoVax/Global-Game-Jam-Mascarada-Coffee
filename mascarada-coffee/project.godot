@@ -24,6 +24,19 @@ buses/default_bus_layout=""
 WwiseRuntimeManager="*res://addons/Wwise/runtime/wwise_runtime_manager.gd"
 LevelManager="*res://src/scripts/level_manager.gd"
 AudioManager="*res://Wwise/AudioManager/audio_manager.gd"
+DialogueManager="*res://addons/dialogue_manager/dialogue_manager.gd"
+
+[dialogue_manager]
+
+runtime/balloon_path="res://prueba_dialogue_manager/balloon.tscn"
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/dialogue_manager/plugin.cfg")
+
+[internationalization]
+
+locale/translations_pot_files=PackedStringArray("res://prueba_dialogue_manager/dialogo_prueba.dialogue")
 
 [wwise]
 
