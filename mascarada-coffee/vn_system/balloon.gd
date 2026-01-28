@@ -1,4 +1,5 @@
 extends CanvasLayer
+class_name DialogueBalloon
 ## A basic dialogue balloon for use with Dialogue Manager.
 
 
@@ -33,6 +34,7 @@ var will_hide_balloon: bool = false
 var locals: Dictionary = {}
 
 var _locale: String = TranslationServer.get_locale()
+signal dialogue_finished
 
 ## The current line
 var dialogue_line: DialogueLine:
@@ -41,6 +43,7 @@ var dialogue_line: DialogueLine:
 			dialogue_line = value
 			apply_dialogue_line()
 		else:
+			dialogue_finished.emit()
 			# The dialogue has finished so close the balloon
 			if owner == null:
 				queue_free()
@@ -83,7 +86,6 @@ func _ready() -> void:
 		if not is_instance_valid(dialogue_resource):
 			assert(false, DMConstants.get_error_message(DMConstants.ERR_MISSING_RESOURCE_FOR_AUTOSTART))
 		start()
-
 
 func _process(delta: float) -> void:
 	if is_instance_valid(dialogue_line):
@@ -169,7 +171,6 @@ func next(next_id: String) -> void:
 
 
 #region Signals
-
 
 func _on_mutation_cooldown_timeout() -> void:
 	if will_hide_balloon:
