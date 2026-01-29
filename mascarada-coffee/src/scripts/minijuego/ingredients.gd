@@ -10,7 +10,6 @@ func _ready() -> void:
 	alcohols.used_alcohol.connect(_on_selected_alcohol)
 	drinks.used_drink.connect(_on_selected_drink)
 	miscellaneous.misc_used.connect(_on_misc_selected)
-	drinks.ocultar()
 
 #region Signals
 
@@ -25,7 +24,7 @@ func _on_misc_selected(drink_id:int,drink_name:String):
 
 #endregion
 
-#region 
+#region Ingredientes
 
 func habilitar_todos() -> void:
 	_set_ingredientes_activos(true)
@@ -38,3 +37,5 @@ func _set_ingredientes_activos(activo: bool) -> void:
 		for ingrediente in categoria.get_children():
 			if ingrediente is Ingrediente:
 				ingrediente.set_activo(activo)
+
+#endregion

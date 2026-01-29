@@ -1,10 +1,10 @@
-extends RefCounted
+extends Resource
 class_name Trago
 
 const MAX_INGREDIENTES: int = 3
 
 ## Lista de IDs de ingredientes agregados
-var ingredientes: Array[int] = []
+@export var ingredientes: Array[int] = []
 
 ## Diccionario auxiliar: ID -> nombre del ingrediente
 var nombres_ingredientes: Dictionary = {}

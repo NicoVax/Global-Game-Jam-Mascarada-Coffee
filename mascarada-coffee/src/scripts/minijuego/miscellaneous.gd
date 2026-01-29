@@ -15,9 +15,3 @@ func _conectar_ingrediente(ingrediente: Ingrediente):
 func _on_ingrediente_seleccionado(drink_id:int,drink_name:String):
 	emit_signal("misc_used",drink_id,drink_name)
 	print("Misc: ",drink_name)
-
-func ocultar():
-	$Panel.visible = true
-	
-func mostrar():
-	$Panel.visible = false
