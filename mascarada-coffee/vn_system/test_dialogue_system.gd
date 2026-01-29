@@ -1,4 +1,4 @@
-extends Node2D
+extends Level
 
 @export var dialogue_system: DialogueSystem
 @export var test_dialogue: DialogueResource

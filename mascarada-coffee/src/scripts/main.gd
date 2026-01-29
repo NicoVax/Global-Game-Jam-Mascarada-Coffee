@@ -6,4 +6,4 @@ extends Node
 
 func _ready() -> void:
 	LevelManager.main_scene = _2d_scene
-	LevelManager.levels = levels_available
+	LevelManager.levels = levels_available	

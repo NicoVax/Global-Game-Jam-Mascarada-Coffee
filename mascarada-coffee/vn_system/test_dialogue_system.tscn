@@ -1,10 +1,17 @@
-[gd_scene load_steps=7 format=3 uid="uid://dpr5dilwkbh4"]
+[gd_scene load_steps=9 format=3 uid="uid://dpr5dilwkbh4"]
 
 [ext_resource type="Script" uid="uid://r4osp67h5yvc" path="res://vn_system/test_dialogue_system.gd" id="1_krap0"]
 [ext_resource type="Resource" uid="uid://w4wxnnk8rdpq" path="res://dialogues/dialogo_prueba.dialogue" id="2_a2dgk"]
 [ext_resource type="Resource" uid="uid://dx814mu0chifj" path="res://dialogues/dialogo_prueba_2.dialogue" id="3_ko4m6"]
 [ext_resource type="PackedScene" uid="uid://dogylvttxndjp" path="res://vn_system/dialogue_system.tscn" id="3_o0kla"]
 [ext_resource type="Texture2D" uid="uid://dkyj78tvg3df0" path="res://vn_system/cat.jpg" id="4_80ot7"]
+[ext_resource type="Script" uid="uid://do7aowwgc2uad" path="res://src/scripts/level_data.gd" id="4_a6voh"]
+
+[sub_resource type="Resource" id="Resource_68gyh"]
+script = ExtResource("4_a6voh")
+level_id = 1
+level_name = "barra"
+metadata/_custom_type_script = "uid://do7aowwgc2uad"
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_e2iht"]
 content_margin_left = 0.0
@@ -25,6 +32,7 @@ test_dialogue = ExtResource("2_a2dgk")
 dialogue_if_client_stayed = ExtResource("3_ko4m6")
 client_sprite = NodePath("Sprite2D")
 fade_in_black_screen = NodePath("BlackScreen")
+level_data = SubResource("Resource_68gyh")
 
 [node name="VN_System" parent="." instance=ExtResource("3_o0kla")]
 
