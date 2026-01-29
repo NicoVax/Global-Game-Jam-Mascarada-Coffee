@@ -1,7 +1,7 @@
 [gd_scene load_steps=5 format=3 uid="uid://br53llagf72u7"]
 
 [ext_resource type="Texture2D" uid="uid://dlljbchyxxuo6" path="res://art/cafe_prov.png" id="1_gq1js"]
-[ext_resource type="Script" uid="uid://cdmer3oqcj5ha" path="res://primer_dia.gd" id="1_hvo4p"]
+[ext_resource type="Script" path="res://primer_dia.gd" id="1_hvo4p"]
 [ext_resource type="Texture2D" uid="uid://c7blf6gcu8qyl" path="res://art/Gotica_Boceto_Sin_Fondo.png" id="2_bjgu6"]
 [ext_resource type="PackedScene" uid="uid://dogylvttxndjp" path="res://vn_system/dialogue_system.tscn" id="3_i12gh"]
 

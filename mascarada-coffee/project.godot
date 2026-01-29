@@ -23,6 +23,7 @@ buses/default_bus_layout=""
 
 LevelManager="*res://src/scripts/level_manager.gd"
 DialogueManager="*res://addons/dialogue_manager/dialogue_manager.gd"
+CharacterRepository="*res://vn_system/character_repository.gd"
 
 [dialogue_manager]
 

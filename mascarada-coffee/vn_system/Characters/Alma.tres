@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="CharacterData" load_steps=2 format=3 uid="uid://d21wpdrv8m5bj"]
+
+[ext_resource type="Script" uid="uid://duog70cxg386o" path="res://vn_system/character_data.gd" id="1_m21ui"]
+
+[resource]
+script = ExtResource("1_m21ui")
+names = PackedStringArray("Mujer de la Media Mascara", "Alma")
+text_color = Color(0.7443099, 0.43794253, 1, 1)
+metadata/_custom_type_script = "uid://duog70cxg386o"
