@@ -61,6 +61,7 @@ drink_id = 5
 drink_name = "Vodka"
 
 [node name="Label" type="Label" parent="Ingredients/Alcoholic_drinks"]
+visible = false
 offset_right = 285.0
 offset_bottom = 42.0
 text = "Bebibas Alcoholicas"
@@ -93,6 +94,7 @@ drink_id = 14
 drink_name = "Jugo"
 
 [node name="Label" type="Label" parent="Ingredients/Drinks"]
+visible = false
 offset_right = 337.0
 offset_bottom = 42.0
 text = "Bebibas No-Alcoholicas"

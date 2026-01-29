@@ -23,6 +23,7 @@ buses/default_bus_layout=""
 
 LevelManager="*res://src/scripts/level_manager.gd"
 DialogueManager="*res://addons/dialogue_manager/dialogue_manager.gd"
+CharacterRepository="*res://vn_system/character_repository.gd"
 
 [dialogue_manager]
 
@@ -40,7 +41,7 @@ enabled=PackedStringArray("res://addons/dialogue_manager/plugin.cfg")
 
 [internationalization]
 
-locale/translations_pot_files=PackedStringArray("res://dialogues/dialogo_prueba.dialogue", "res://dialogues/dialogo_prueba_2.dialogue")
+locale/translations_pot_files=PackedStringArray("res://dialogues/dialogo_prueba.dialogue", "res://dialogues/dialogo_prueba_2.dialogue", "res://dialogues/primer_dia_alma_1.dialogue")
 
 [rendering]
 
