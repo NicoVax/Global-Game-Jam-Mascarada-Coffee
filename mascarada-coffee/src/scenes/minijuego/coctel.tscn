@@ -1,7 +1,7 @@
 [gd_scene load_steps=3 format=3 uid="uid://w6763pat6oox"]
 
 [ext_resource type="Script" uid="uid://dqdfan2vofakq" path="res://src/scripts/minijuego/shaker.gd" id="1_b7dld"]
-[ext_resource type="Texture2D" uid="uid://dqn742qu8fjhe" path="res://vaso-removebg-preview.png" id="1_rjrwb"]
+[ext_resource type="Texture2D" uid="uid://dqn742qu8fjhe" path="res://_assets/art/vaso-removebg-preview.png" id="1_rjrwb"]
 
 [node name="Vaso" type="Node2D"]
 script = ExtResource("1_b7dld")

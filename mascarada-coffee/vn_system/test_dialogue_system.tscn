@@ -5,7 +5,7 @@
 [ext_resource type="Resource" uid="uid://dx814mu0chifj" path="res://dialogues/dialogo_prueba_2.dialogue" id="3_ko4m6"]
 [ext_resource type="PackedScene" uid="uid://dogylvttxndjp" path="res://vn_system/dialogue_system.tscn" id="3_o0kla"]
 [ext_resource type="Texture2D" uid="uid://dkyj78tvg3df0" path="res://vn_system/cat.jpg" id="4_80ot7"]
-[ext_resource type="Script" uid="uid://do7aowwgc2uad" path="res://src/scripts/level_data.gd" id="4_a6voh"]
+[ext_resource type="Script" uid="uid://do7aowwgc2uad" path="res://src/scripts/scene_manager/level_data.gd" id="4_a6voh"]
 
 [sub_resource type="Resource" id="Resource_68gyh"]
 script = ExtResource("4_a6voh")

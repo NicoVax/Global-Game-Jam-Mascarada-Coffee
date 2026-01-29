@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dqn742qu8fjhe"
-path="res://.godot/imported/vaso-removebg-preview.png-cfdeb54f2f853051f31ba1552750b565.ctex"
+uid="uid://dpqbac7vtsclw"
+path="res://.godot/imported/pixilart-drawing.png-2ad12ae2cb3ff22b7a3dc7a4cec055fe.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://vaso-removebg-preview.png"
-dest_files=["res://.godot/imported/vaso-removebg-preview.png-cfdeb54f2f853051f31ba1552750b565.ctex"]
+source_file="res://_assets/art/pixilart-drawing.png"
+dest_files=["res://.godot/imported/pixilart-drawing.png-2ad12ae2cb3ff22b7a3dc7a4cec055fe.ctex"]
 
 [params]
 

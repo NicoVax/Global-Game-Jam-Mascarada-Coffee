@@ -1,7 +1,7 @@
 [gd_scene load_steps=6 format=3 uid="uid://bq1rfl8tk7uph"]
 
-[ext_resource type="Script" uid="uid://cnxy6s3sfxu7e" path="res://src/scripts/main.gd" id="1_kkvs4"]
-[ext_resource type="Script" uid="uid://do7aowwgc2uad" path="res://src/scripts/level_data.gd" id="2_32aa5"]
+[ext_resource type="Script" uid="uid://cnxy6s3sfxu7e" path="res://src/scripts/scene_manager/main.gd" id="1_kkvs4"]
+[ext_resource type="Script" uid="uid://do7aowwgc2uad" path="res://src/scripts/scene_manager/level_data.gd" id="2_32aa5"]
 [ext_resource type="PackedScene" uid="uid://kkxrnrwxbat8" path="res://src/scenes/ui/main_menu.tscn" id="2_rr2wm"]
 [ext_resource type="PackedScene" uid="uid://dpr5dilwkbh4" path="res://vn_system/test_dialogue_system.tscn" id="3_5dlwx"]
 
