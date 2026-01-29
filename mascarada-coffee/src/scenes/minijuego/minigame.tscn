@@ -46,6 +46,7 @@ offset_right = 990.0
 offset_bottom = 383.0
 
 [node name="Label" type="Label" parent="Ingredients/Alcoholic_drinks"]
+visible = false
 offset_left = 617.0
 offset_top = 112.0
 offset_right = 902.0
@@ -76,6 +77,7 @@ offset_right = 990.0
 offset_bottom = 767.0
 
 [node name="Label" type="Label" parent="Ingredients/Drinks"]
+visible = false
 offset_left = 603.0
 offset_top = 32.0
 offset_right = 940.0

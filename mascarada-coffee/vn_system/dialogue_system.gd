@@ -23,6 +23,9 @@ func _on_dialogue_finished(_resource: DialogueResource):
 
 func _on_drink_requested():
 	current_dialogue_balloon.queue_free()
+
+func _on_drink_served(drink: Trago):
+	pass
 	
 func _on_dialogue_obtained(dialogue_line: DialogueLine):
 	var character_data = CharacterRepository.GetCharacterData(dialogue_line.character)

@@ -1,9 +1,10 @@
-[gd_scene load_steps=5 format=3 uid="uid://br53llagf72u7"]
+[gd_scene load_steps=6 format=3 uid="uid://bttnn33vbpdmq"]
 
 [ext_resource type="Texture2D" uid="uid://dlljbchyxxuo6" path="res://art/cafe_prov.png" id="1_gq1js"]
-[ext_resource type="Script" path="res://primer_dia.gd" id="1_hvo4p"]
+[ext_resource type="Script" uid="uid://cdmer3oqcj5ha" path="res://primer_dia.gd" id="1_hvo4p"]
 [ext_resource type="Texture2D" uid="uid://c7blf6gcu8qyl" path="res://art/Gotica_Boceto_Sin_Fondo.png" id="2_bjgu6"]
 [ext_resource type="PackedScene" uid="uid://dogylvttxndjp" path="res://vn_system/dialogue_system.tscn" id="3_i12gh"]
+[ext_resource type="PackedScene" uid="uid://cfqt0512ubay6" path="res://src/scenes/minijuego/minigame.tscn" id="5_dnp22"]
 
 [node name="PrimerDia" type="Node2D"]
 script = ExtResource("1_hvo4p")
@@ -17,3 +18,6 @@ position = Vector2(894, 520)
 texture = ExtResource("2_bjgu6")
 
 [node name="VN_System" parent="." instance=ExtResource("3_i12gh")]
+
+[node name="Minijuego" parent="." instance=ExtResource("5_dnp22")]
+position = Vector2(490, 2)
