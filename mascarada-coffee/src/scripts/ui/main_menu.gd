@@ -5,11 +5,18 @@ class_name MainMenu
 @onready var main: CanvasLayer = $Main
 @onready var options: CanvasLayer = $Options
 @onready var credits: CanvasLayer = $Credits
+@onready var screen_fade: Control = $ScreenFade
 
 
 func _on_play_button_pressed() -> void:
-	LevelManager.load_level(1)
+	screen_fade.transition_finished.connect(
+		func():
+			LevelManager.load_level(1),
+		CONNECT_ONE_SHOT
+	)
+
 	deactivate()
+	screen_fade.play_day_transition("Día 1")
 	
 func _on_options_button_pressed() -> void:
 	main.hide()

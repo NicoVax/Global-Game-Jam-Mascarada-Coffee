@@ -1,9 +1,10 @@
-[gd_scene load_steps=6 format=3 uid="uid://kkxrnrwxbat8"]
+[gd_scene load_steps=7 format=3 uid="uid://kkxrnrwxbat8"]
 
 [ext_resource type="Script" uid="uid://db0cfxx56e330" path="res://src/scripts/ui/main_menu.gd" id="1_loxbe"]
 [ext_resource type="Texture2D" uid="uid://b1v35jne7i0bs" path="res://icon.svg" id="1_rwhmm"]
 [ext_resource type="Script" uid="uid://kpth33nt4md4" path="res://src/scripts/ui/options.gd" id="3_f5lm1"]
 [ext_resource type="Script" uid="uid://037kbgry38pv" path="res://src/scripts/ui/credits.gd" id="4_x2oeq"]
+[ext_resource type="PackedScene" uid="uid://byoae3175t3tc" path="res://src/scenes/ui/screen_fade.tscn" id="5_x2oeq"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_loxbe"]
 font_size = 64
@@ -132,6 +133,9 @@ size_flags_horizontal = 0
 size_flags_vertical = 8
 theme_override_font_sizes/font_size = 64
 text = "Volver al Menú"
+
+[node name="ScreenFade" parent="." instance=ExtResource("5_x2oeq")]
+layout_mode = 1
 
 [connection signal="pressed" from="Main/MarginContainer/VBoxContainer/MarginContainer/VBoxContainer/PlayButton" to="." method="_on_play_button_pressed"]
 [connection signal="pressed" from="Main/MarginContainer/VBoxContainer/MarginContainer/VBoxContainer/OptionsButton" to="." method="_on_options_button_pressed"]
