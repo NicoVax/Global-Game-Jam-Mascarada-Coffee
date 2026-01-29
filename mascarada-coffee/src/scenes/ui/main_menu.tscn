@@ -2,8 +2,8 @@
 
 [ext_resource type="Script" uid="uid://db0cfxx56e330" path="res://src/scripts/ui/main_menu.gd" id="1_loxbe"]
 [ext_resource type="Texture2D" uid="uid://b1v35jne7i0bs" path="res://icon.svg" id="1_rwhmm"]
-[ext_resource type="Script" uid="uid://kpth33nt4md4" path="res://src/scenes/ui/options.gd" id="3_f5lm1"]
-[ext_resource type="Script" uid="uid://037kbgry38pv" path="res://src/scenes/ui/credits.gd" id="4_x2oeq"]
+[ext_resource type="Script" uid="uid://kpth33nt4md4" path="res://src/scripts/ui/options.gd" id="3_f5lm1"]
+[ext_resource type="Script" uid="uid://037kbgry38pv" path="res://src/scripts/ui/credits.gd" id="4_x2oeq"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_loxbe"]
 font_size = 64
@@ -93,11 +93,49 @@ text = "Salir"
 visible = false
 script = ExtResource("3_f5lm1")
 
+[node name="MarginContainer" type="MarginContainer" parent="Options"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 128
+theme_override_constants/margin_top = 128
+theme_override_constants/margin_right = 128
+theme_override_constants/margin_bottom = 128
+
+[node name="BackMenu" type="Button" parent="Options/MarginContainer"]
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 8
+theme_override_font_sizes/font_size = 64
+text = "Volver al Menú"
+
 [node name="Credits" type="CanvasLayer" parent="."]
 visible = false
 script = ExtResource("4_x2oeq")
+
+[node name="MarginContainer" type="MarginContainer" parent="Credits"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 128
+theme_override_constants/margin_top = 128
+theme_override_constants/margin_right = 128
+theme_override_constants/margin_bottom = 128
+
+[node name="BackMenu2" type="Button" parent="Credits/MarginContainer"]
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 8
+theme_override_font_sizes/font_size = 64
+text = "Volver al Menú"
 
 [connection signal="pressed" from="Main/MarginContainer/VBoxContainer/MarginContainer/VBoxContainer/PlayButton" to="." method="_on_play_button_pressed"]
 [connection signal="pressed" from="Main/MarginContainer/VBoxContainer/MarginContainer/VBoxContainer/OptionsButton" to="." method="_on_options_button_pressed"]
 [connection signal="pressed" from="Main/MarginContainer/VBoxContainer/MarginContainer/VBoxContainer/CreditsButton" to="." method="_on_credits_button_pressed"]
 [connection signal="pressed" from="Main/MarginContainer/VBoxContainer/MarginContainer/VBoxContainer/ExitButton" to="." method="_on_exit_button_pressed"]
+[connection signal="pressed" from="Options/MarginContainer/BackMenu" to="Options" method="_on_back_menu_pressed"]
+[connection signal="pressed" from="Credits/MarginContainer/BackMenu2" to="Credits" method="_on_back_menu_2_pressed"]
