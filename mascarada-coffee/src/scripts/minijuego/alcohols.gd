@@ -1,6 +1,6 @@
 extends Node2D
 
-signal alcohol_usado()
+signal used_alcohol()
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
@@ -13,11 +13,5 @@ func _conectar_ingrediente(ingrediente: Ingrediente):
 	ingrediente.ingrediente_seleccionado.connect(_on_ingrediente_seleccionado)
 
 func _on_ingrediente_seleccionado(drink_id:int,drink_name:String):
-	emit_signal("alcohol_usado",drink_id,drink_name)
+	emit_signal("used_alcohol",drink_id,drink_name)
 	print("Alcohol: ",drink_name)
-
-func ocultar():
-	$Panel.visible = true
-	
-func mostrar():
-	$Panel.visible = false
