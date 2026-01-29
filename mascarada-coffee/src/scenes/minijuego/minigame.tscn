@@ -18,7 +18,7 @@ script = ExtResource("1_c0qpf")
 
 [node name="ColorRect" type="ColorRect" parent="."]
 z_index = -2
-offset_right = 990.0
+offset_right = 960.0
 offset_bottom = 1080.0
 mouse_filter = 2
 
@@ -30,99 +30,172 @@ script = ExtResource("3_wd58g")
 
 [node name="ColorRect" type="ColorRect" parent="Ingredients/Alcoholic_drinks"]
 z_index = -1
-offset_right = 990.0
+offset_right = 960.0
 offset_bottom = 383.0
 mouse_filter = 2
 color = Color(0.99994427, 0.53262216, 0.4770221, 1)
 
-[node name="Ingrediente" parent="Ingredients/Alcoholic_drinks" instance=ExtResource("4_8fdfx")]
-position = Vector2(134, 288)
+[node name="Fernet" parent="Ingredients/Alcoholic_drinks" instance=ExtResource("4_8fdfx")]
+position = Vector2(93, 297)
 drink_id = 1
 drink_name = "Fernet"
 
-[node name="Panel" type="Panel" parent="Ingredients/Alcoholic_drinks"]
-visible = false
-offset_right = 990.0
-offset_bottom = 383.0
+[node name="Ron" parent="Ingredients/Alcoholic_drinks" instance=ExtResource("4_8fdfx")]
+position = Vector2(265, 297)
+drink_id = 2
+drink_name = "Ron"
+
+[node name="Whisky" parent="Ingredients/Alcoholic_drinks" instance=ExtResource("4_8fdfx")]
+position = Vector2(425, 298)
+drink_id = 3
+drink_name = "Whisky"
+
+[node name="Tequila" parent="Ingredients/Alcoholic_drinks" instance=ExtResource("4_8fdfx")]
+position = Vector2(584, 297)
+drink_id = 4
+drink_name = "Tequila"
+
+[node name="Vodka" parent="Ingredients/Alcoholic_drinks" instance=ExtResource("4_8fdfx")]
+position = Vector2(745, 298)
+drink_id = 5
+drink_name = "Vodka"
 
 [node name="Label" type="Label" parent="Ingredients/Alcoholic_drinks"]
-offset_left = 617.0
-offset_top = 112.0
-offset_right = 902.0
-offset_bottom = 154.0
+offset_right = 285.0
+offset_bottom = 42.0
 text = "Bebibas Alcoholicas"
 label_settings = SubResource("LabelSettings_flx1p")
 
 [node name="Drinks" type="Node2D" parent="Ingredients"]
-position = Vector2(0, 383)
+position = Vector2(0, 766)
 script = ExtResource("5_7x535")
 
 [node name="ColorRect" type="ColorRect" parent="Ingredients/Drinks"]
 z_index = -1
-offset_right = 990.0
-offset_bottom = 383.0
+offset_right = 551.0
+offset_bottom = 314.0
 mouse_filter = 2
 color = Color(0.99985284, 0.33392486, 0.2852997, 1)
 
-[node name="Ingrediente" parent="Ingredients/Drinks" instance=ExtResource("4_8fdfx")]
-position = Vector2(115, 252)
-drink_id = 2
-drink_name = "Coca"
+[node name="Gaseosa" parent="Ingredients/Drinks" instance=ExtResource("4_8fdfx")]
+position = Vector2(76, 237)
+drink_id = 12
+drink_name = "Gaseosa"
 
-[node name="Panel" type="Panel" parent="Ingredients/Drinks"]
-visible = false
-offset_top = 383.0
-offset_right = 990.0
-offset_bottom = 767.0
+[node name="Cafe" parent="Ingredients/Drinks" instance=ExtResource("4_8fdfx")]
+position = Vector2(223, 238)
+drink_id = 13
+drink_name = "Cafe"
+
+[node name="Jugo" parent="Ingredients/Drinks" instance=ExtResource("4_8fdfx")]
+position = Vector2(368, 237)
+drink_id = 14
+drink_name = "Jugo"
 
 [node name="Label" type="Label" parent="Ingredients/Drinks"]
-offset_left = 603.0
-offset_top = 32.0
-offset_right = 940.0
-offset_bottom = 74.0
+offset_right = 337.0
+offset_bottom = 42.0
 text = "Bebibas No-Alcoholicas"
 label_settings = SubResource("LabelSettings_flx1p")
 
 [node name="Miscellaneous" type="Node2D" parent="Ingredients"]
-position = Vector2(2, 779)
+position = Vector2(0, 383)
 script = ExtResource("6_g46x8")
 
-[node name="Panel" type="Panel" parent="Ingredients/Miscellaneous"]
-visible = false
-offset_left = 1.0
-offset_top = 767.0
-offset_right = 728.0
-offset_bottom = 1080.0
+[node name="ColorRect" type="ColorRect" parent="Ingredients/Miscellaneous"]
+z_index = -1
+offset_right = 960.0
+offset_bottom = 383.0
+mouse_filter = 2
+color = Color(0.21917343, 0.66817695, 0.7070192, 1)
+
+[node name="Encendedor" parent="Ingredients/Miscellaneous" instance=ExtResource("4_8fdfx")]
+position = Vector2(97, 127)
+drink_id = 6
+drink_name = "Encendedor"
+
+[node name="Bidon_Nafta" parent="Ingredients/Miscellaneous" instance=ExtResource("4_8fdfx")]
+position = Vector2(99, 290)
+drink_id = 7
+drink_name = "Nafta"
+
+[node name="Frasco_polvo" parent="Ingredients/Miscellaneous" instance=ExtResource("4_8fdfx")]
+position = Vector2(309, 118)
+drink_id = 8
+drink_name = "Frasco_polvo"
+
+[node name="Hielo" parent="Ingredients/Miscellaneous" instance=ExtResource("4_8fdfx")]
+position = Vector2(307, 286)
+drink_id = 9
+drink_name = "Hielo"
+
+[node name="Nieve" parent="Ingredients/Miscellaneous" instance=ExtResource("4_8fdfx")]
+position = Vector2(502, 116)
+drink_id = 10
+drink_name = "Nieve"
+
+[node name="Orbe_olvido" parent="Ingredients/Miscellaneous" instance=ExtResource("4_8fdfx")]
+position = Vector2(506, 290)
+drink_id = 11
+drink_name = "Orbe_olvido"
+
+[node name="Label" type="Label" parent="Ingredients/Miscellaneous"]
+offset_right = 337.0
+offset_bottom = 42.0
+text = "Miscelaneos"
+label_settings = SubResource("LabelSettings_flx1p")
 
 [node name="Drink_station" type="Node2D" parent="."]
-position = Vector2(649, 766)
+position = Vector2(550, 766)
 script = ExtResource("6_of52y")
 
 [node name="ColorRect" type="ColorRect" parent="Drink_station"]
-offset_left = -16.0
-offset_top = 1.0
-offset_right = 341.0
-offset_bottom = 315.0
+offset_right = 410.0
+offset_bottom = 314.0
 color = Color(9.024516e-08, 0.35962066, 0.040591933, 1)
 
 [node name="Shaker" parent="Drink_station" instance=ExtResource("7_d5yvv")]
-position = Vector2(211, 167)
+position = Vector2(208, 180)
 
 [node name="Coctail_ingredients" type="VBoxContainer" parent="Drink_station"]
-offset_left = -1.0
+offset_left = 9.0
 offset_top = -3.0
-offset_right = 123.0
+offset_right = 133.0
 offset_bottom = 309.0
 alignment = 1
 
 [node name="Label" type="Label" parent="Drink_station/Coctail_ingredients"]
 layout_mode = 2
-text = "Hola"
+text = "Bidon de Nafta"
 
 [node name="Label2" type="Label" parent="Drink_station/Coctail_ingredients"]
 layout_mode = 2
-text = "Soy"
+text = "Orbe del olvido"
 
 [node name="Label3" type="Label" parent="Drink_station/Coctail_ingredients"]
 layout_mode = 2
 text = "Jose"
+
+[node name="Label" type="Label" parent="Drink_station"]
+offset_left = 158.0
+offset_right = 264.0
+offset_bottom = 42.0
+text = "Trago"
+label_settings = SubResource("LabelSettings_flx1p")
+
+[node name="Entrega" type="Button" parent="Drink_station"]
+offset_left = 298.0
+offset_top = 35.0
+offset_right = 397.0
+offset_bottom = 89.0
+text = "Entregar"
+
+[node name="New_try" type="Button" parent="Drink_station"]
+offset_left = 298.0
+offset_top = 96.0
+offset_right = 397.0
+offset_bottom = 151.0
+text = "Reintentar"
+
+[connection signal="pressed" from="Drink_station/Entrega" to="." method="_on_entrega_pressed"]
+[connection signal="pressed" from="Drink_station/New_try" to="." method="_on_new_try_pressed"]

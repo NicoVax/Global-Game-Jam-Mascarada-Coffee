@@ -17,6 +17,8 @@ func _init_new_coctail() -> void:
 	actual_coctail = Trago.new()
 	clean_ui()
 	habilitar_ingredientes()
+	deshabilitar_boton_entregar()
+	
 
 #endregion
 
@@ -102,12 +104,12 @@ func obtener_labels() -> Array[Label]:
 	return resultado
 
 func habilitar_boton_entregar() -> void:
-	if drink_station.has_node("BotonEntregar"):
-		drink_station.BotonEntregar.disabled = false
+	if drink_station.has_node("Entrega"):
+		drink_station.entrega.disabled = false
 
 func deshabilitar_boton_entregar() -> void:
-	if drink_station.has_node("BotonEntregar"):
-		drink_station.BotonEntregar.disabled = true
+	if drink_station.has_node("Entrega"):
+		drink_station.entrega.disabled = true
 
 #endregion
 
@@ -118,5 +120,11 @@ func habilitar_juego() -> void:
 	
 func deshabilitar_juego() -> void:
 	self.visible = false
+
+func _on_new_try_pressed() -> void:
+	limpiar_trago()
+
+func _on_entrega_pressed() -> void:
+	entregar_trago()
 
 #endregion
