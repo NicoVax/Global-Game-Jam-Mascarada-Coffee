@@ -1,6 +1,6 @@
 [gd_scene load_steps=4 format=3 uid="uid://t4p2nx60840c"]
 
-[ext_resource type="Script" uid="uid://brh5th5wh8jrf" path="res://src/scripts/ingrediente.gd" id="1_0yrix"]
+[ext_resource type="Script" uid="uid://brh5th5wh8jrf" path="res://src/scripts/minijuego/ingredient.gd" id="1_0yrix"]
 [ext_resource type="Texture2D" uid="uid://b1v35jne7i0bs" path="res://icon.svg" id="2_367a8"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_aux5b"]
@@ -10,6 +10,7 @@ size = Vector2(128, 128)
 script = ExtResource("1_0yrix")
 
 [node name="Sprite2D" type="Sprite2D" parent="."]
+texture_filter = 1
 texture = ExtResource("2_367a8")
 
 [node name="Area2D" type="Area2D" parent="."]
