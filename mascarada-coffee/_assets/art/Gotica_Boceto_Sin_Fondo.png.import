@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dlljbchyxxuo6"
-path="res://.godot/imported/cafe_prov.png-ece87875f75d61b7dfc358f090cf232e.ctex"
+uid="uid://c7blf6gcu8qyl"
+path="res://.godot/imported/Gotica_Boceto_Sin_Fondo.png-e9768f0d8aac6b89fbb8e7dc3156e684.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://art/cafe_prov.png"
-dest_files=["res://.godot/imported/cafe_prov.png-ece87875f75d61b7dfc358f090cf232e.ctex"]
+source_file="res://_assets/art/Gotica_Boceto_Sin_Fondo.png"
+dest_files=["res://.godot/imported/Gotica_Boceto_Sin_Fondo.png-e9768f0d8aac6b89fbb8e7dc3156e684.ctex"]
 
 [params]
 

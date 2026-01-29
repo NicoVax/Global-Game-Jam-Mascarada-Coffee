@@ -1,20 +1,28 @@
-[gd_scene load_steps=8 format=3 uid="uid://da60th8dtl6w0"]
+[gd_scene load_steps=10 format=3 uid="uid://da60th8dtl6w0"]
 
-[ext_resource type="Texture2D" uid="uid://dlljbchyxxuo6" path="res://art/cafe_prov.png" id="1_gq1js"]
+[ext_resource type="Texture2D" uid="uid://dlljbchyxxuo6" path="res://_assets/art/cafe_prov.png" id="1_gq1js"]
 [ext_resource type="Script" uid="uid://cdmer3oqcj5ha" path="res://src/scripts/scenes/primer_dia.gd" id="1_hvo4p"]
-[ext_resource type="Texture2D" uid="uid://c7blf6gcu8qyl" path="res://art/Gotica_Boceto_Sin_Fondo.png" id="2_bjgu6"]
+[ext_resource type="Texture2D" uid="uid://c7blf6gcu8qyl" path="res://_assets/art/Gotica_Boceto_Sin_Fondo.png" id="2_bjgu6"]
 [ext_resource type="Script" uid="uid://bbgyg0rb3jvpv" path="res://src/scripts/minijuego/coctail.gd" id="2_f6vhy"]
 [ext_resource type="PackedScene" uid="uid://dogylvttxndjp" path="res://vn_system/dialogue_system.tscn" id="3_i12gh"]
-[ext_resource type="PackedScene" uid="uid://cfqt0512ubay6" path="res://src/scenes/minijuego/minigame.tscn" id="5_dnp22"]
+[ext_resource type="Script" uid="uid://do7aowwgc2uad" path="res://src/scripts/scene_manager/level_data.gd" id="3_nq2ly"]
+[ext_resource type="PackedScene" uid="uid://cfqt0512ubay6" path="res://src/scenes/scenes/minigame.tscn" id="5_dnp22"]
 
 [sub_resource type="Resource" id="Resource_sn7fg"]
 script = ExtResource("2_f6vhy")
 ingredientes = Array[int]([1, 2, 3])
 metadata/_custom_type_script = "uid://bbgyg0rb3jvpv"
 
+[sub_resource type="Resource" id="Resource_o2mn7"]
+script = ExtResource("3_nq2ly")
+level_id = 1
+level_name = "primer_dia"
+metadata/_custom_type_script = "uid://do7aowwgc2uad"
+
 [node name="PrimerDia" type="Node2D"]
 script = ExtResource("1_hvo4p")
 trago1 = SubResource("Resource_sn7fg")
+level_data = SubResource("Resource_o2mn7")
 
 [node name="Fondo" type="Sprite2D" parent="."]
 texture = ExtResource("1_gq1js")

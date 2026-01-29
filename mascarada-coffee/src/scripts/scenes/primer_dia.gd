@@ -1,4 +1,4 @@
-extends Node2D
+extends Level
 
 @onready var dialogue_system = $VN_System
 @onready var dialogue = load("res://dialogues/primer_dia_alma_1.dialogue")

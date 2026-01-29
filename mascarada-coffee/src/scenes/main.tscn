@@ -3,12 +3,12 @@
 [ext_resource type="Script" uid="uid://cnxy6s3sfxu7e" path="res://src/scripts/scene_manager/main.gd" id="1_kkvs4"]
 [ext_resource type="Script" uid="uid://do7aowwgc2uad" path="res://src/scripts/scene_manager/level_data.gd" id="2_32aa5"]
 [ext_resource type="PackedScene" uid="uid://kkxrnrwxbat8" path="res://src/scenes/ui/main_menu.tscn" id="2_rr2wm"]
-[ext_resource type="PackedScene" uid="uid://dpr5dilwkbh4" path="res://vn_system/test_dialogue_system.tscn" id="3_5dlwx"]
+[ext_resource type="PackedScene" uid="uid://da60th8dtl6w0" path="res://src/scenes/scenes/primer_dia.tscn" id="3_5dlwx"]
 
 [sub_resource type="Resource" id="Resource_5dlwx"]
 script = ExtResource("2_32aa5")
 level_id = 1
-level_name = "barra"
+level_name = "primer_dia"
 scene = ExtResource("3_5dlwx")
 metadata/_custom_type_script = "uid://do7aowwgc2uad"
 
