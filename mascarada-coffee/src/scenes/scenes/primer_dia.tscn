@@ -1,13 +1,22 @@
+[gd_scene load_steps=125 format=3 uid="uid://da60th8dtl6w0"]
 
 [ext_resource type="Texture2D" uid="uid://dlljbchyxxuo6" path="res://_assets/art/cafe_prov.png" id="1_gq1js"]
 [ext_resource type="Script" uid="uid://cdmer3oqcj5ha" path="res://src/scripts/scenes/primer_dia.gd" id="1_hvo4p"]
 [ext_resource type="Texture2D" uid="uid://c7blf6gcu8qyl" path="res://_assets/art/Gotica_Boceto_Sin_Fondo.png" id="2_bjgu6"]
 [ext_resource type="Script" uid="uid://bbgyg0rb3jvpv" path="res://src/scripts/minijuego/coctail.gd" id="2_f6vhy"]
+[ext_resource type="Resource" uid="uid://b72kvwsd6tvxe" path="res://dialogues/first_day/primer_dia_1_alma_entrada.dialogue" id="2_pxoab"]
+[ext_resource type="Resource" uid="uid://cn01illxkltha" path="res://dialogues/first_day/primer_dia_2_inicio_tutorial.dialogue" id="3_ht87q"]
 [ext_resource type="PackedScene" uid="uid://dogylvttxndjp" path="res://vn_system/dialogue_system.tscn" id="3_i12gh"]
 [ext_resource type="Script" uid="uid://do7aowwgc2uad" path="res://src/scripts/scene_manager/level_data.gd" id="3_nq2ly"]
 [ext_resource type="AudioStream" uid="uid://c4w4l2hxix617" path="res://_assets/audio/music/level_1/level_1_intro_tema_bebida.mp3" id="3_o2mn7"]
+[ext_resource type="Resource" uid="uid://b31jw511n6w7x" path="res://dialogues/first_day/primer_dia_3_tutorial_servir.dialogue" id="4_hspcs"]
+[ext_resource type="Resource" uid="uid://0tqdis05oik4" path="res://dialogues/first_day/primer_dia_4_tutorial_trago.dialogue" id="5_4i07h"]
 [ext_resource type="PackedScene" uid="uid://cfqt0512ubay6" path="res://src/scenes/scenes/minigame.tscn" id="5_dnp22"]
+[ext_resource type="Resource" uid="uid://dvxbcdfoaoy3n" path="res://dialogues/first_day/primer_dia_5_alma_continuado.dialogue" id="6_fpyds"]
+[ext_resource type="Resource" uid="uid://cvwk6175elq26" path="res://dialogues/first_day/primer_dia_6.1_trago_exitoso.dialogue" id="7_rnijl"]
 [ext_resource type="Texture2D" uid="uid://dq1lg7dbvky5p" path="res://ezgif-split/frame_000_delay-0.1s.png" id="8_bff8r"]
+[ext_resource type="Resource" uid="uid://m2khn3q06hp4" path="res://dialogues/first_day/primer_dia_6.2_trago_fallido.dialogue" id="8_drsg6"]
+[ext_resource type="Resource" uid="uid://bweijbykkfr8i" path="res://dialogues/first_day/primer_dia_7_final.dialogue" id="9_61r3g"]
 [ext_resource type="Texture2D" uid="uid://b0qb63gucrx4m" path="res://ezgif-split/frame_002_delay-0.1s.png" id="9_cslnv"]
 [ext_resource type="Texture2D" uid="uid://13sr11vndrxp" path="res://ezgif-split/frame_001_delay-0.1s.png" id="10_xv0bv"]
 [ext_resource type="Texture2D" uid="uid://dyr75i14obkvo" path="res://ezgif-split/frame_003_delay-0.1s.png" id="11_nhjtr"]
@@ -509,6 +518,14 @@ _data = {
 
 [node name="PrimerDia" type="Node2D"]
 script = ExtResource("1_hvo4p")
+alma_enter_dialogue = ExtResource("2_pxoab")
+tutorial_begin_dialogue = ExtResource("3_ht87q")
+tutorial_serve_dialogue = ExtResource("4_hspcs")
+tutorial_drink_dialogue = ExtResource("5_4i07h")
+alma_continued_dialogue = ExtResource("6_fpyds")
+correct_drink_dialogue = ExtResource("7_rnijl")
+wrong_drink_dialogue = ExtResource("8_drsg6")
+final_dialogue = ExtResource("9_61r3g")
 correct_drink = SubResource("Resource_bff8r")
 music = ExtResource("3_o2mn7")
 level_data = SubResource("Resource_o2mn7")

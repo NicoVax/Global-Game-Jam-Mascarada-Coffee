@@ -1,61 +1,72 @@
 extends Level
 
 @onready var dialogue_system = $VN_System
-@onready var first_dialogue = load("res://dialogues/primer_dia_alma_1.dialogue")
-@onready var second_dialogue = load("res://dialogues/primer_dia_alma_2.dialogue")
+@export var alma_enter_dialogue : DialogueResource
+@export var tutorial_begin_dialogue : DialogueResource
+@export var tutorial_serve_dialogue : DialogueResource
+@export var tutorial_drink_dialogue : DialogueResource
+@export var alma_continued_dialogue : DialogueResource
+@export var correct_drink_dialogue  : DialogueResource
+@export var wrong_drink_dialogue : DialogueResource
+@export var final_dialogue : DialogueResource
 @onready var shaders: CanvasLayer = $Shaders
 @export var music: AudioStream
 @export var force_restart := false
-@onready var correct_drink_dialogue = load("res://dialogues/alma_reaccion_caliente.dialogue")
-@onready var wrong_drink_dialogue = load("res://dialogues/alma_reaccion_nublado.dialogue")
-@onready var final_dialogue = load("res://dialogues/primer_dia_final.dialogue")
 @onready var minigame = $Fondo/Minijuego
 @onready var make_drink_button: Button = $"Fondo/Ir a hacer trago"
 @onready var animation_player = $AnimationPlayer
+
 @export var correct_drink: Trago
-signal succesful_drink_served
+signal switched_to_minigame
+signal switched_to_bar
+signal day_finished
+var served_drink: Trago
 
 func _ready():
+	initialize_scene()
+	dialogue_system.start_dialogue(alma_enter_dialogue)
+	await switched_to_minigame
+	dialogue_system.start_dialogue(tutorial_begin_dialogue)
+	await minigame.cocktail_complete
+	dialogue_system.start_dialogue(tutorial_serve_dialogue)
+	await switched_to_bar
+	dialogue_system.start_dialogue(tutorial_drink_dialogue)
+	await dialogue_system.dialogue_finished
+	dialogue_system.start_dialogue(alma_continued_dialogue)
+	await switched_to_bar
+	if (served_drink.coincide_con(correct_drink)):
+		dialogue_system.start_dialogue(correct_drink_dialogue)
+	else:
+		dialogue_system.start_dialogue(wrong_drink_dialogue)
+	await dialogue_system.dialogue_finished
+	dialogue_system.start_dialogue(final_dialogue)
+	await dialogue_system.dialogue_finished
+	day_finished.emit()
+	
+func initialize_scene():
 	make_drink_button.pressed.connect(_make_drink_button_clicked)
 	make_drink_button.hide()
 	if music:
 		AudioController.play_music(music, force_restart)
 	minigame.deshabilitar_juego()
 	dialogue_system.drink_requested.connect(_drink_requested)
-	minigame.served_coctail.connect(_on_first_drink_served)
-	dialogue_system.start_dialogue(first_dialogue)
-	await succesful_drink_served
-	minigame.served_coctail.disconnect(_on_first_drink_served)
-	minigame.served_coctail.connect(_on_second_drink_served)
-	dialogue_system.start_dialogue(second_dialogue)
-	await succesful_drink_served
-	dialogue_system.start_dialogue(final_dialogue)
+	minigame.served_coctail.connect(_drink_served)
 	
 func _drink_requested():
 	minigame.habilitar_juego()
 	make_drink_button.show()
-	
+
+func _drink_served(trago: Trago):
+	animation_player.play_backwards("new_animation")
+	await animation_player.animation_finished
+	minigame.deshabilitar_juego()
+	served_drink = trago
+	switched_to_bar.emit()
+
 func _make_drink_button_clicked():
 	make_drink_button.hide()
 	animation_player.play("new_animation")
-	
-func _on_first_drink_served(coctail:Trago):
-	animation_player.play_backwards("new_animation")
 	await animation_player.animation_finished
-	minigame.deshabilitar_juego()
-	succesful_drink_served.emit()
+	switched_to_minigame.emit()
 
-func _on_second_drink_served(coctail: Trago):
-	animation_player.play_backwards("new_animation")
-	await animation_player.animation_finished
-	minigame.deshabilitar_juego()
-	if coctail.coincide_con(correct_drink):
-		dialogue_system.start_dialogue(correct_drink_dialogue)
-		await dialogue_system.dialogue_finished
-		succesful_drink_served.emit()
-	else:
-		dialogue_system.start_dialogue(wrong_drink_dialogue)
-		await dialogue_system.dialogue_finished
-		succesful_drink_served.emit()
-	
 	
