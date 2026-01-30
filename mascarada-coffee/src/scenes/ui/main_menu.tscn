@@ -1,4 +1,4 @@
-[gd_scene load_steps=12 format=3 uid="uid://kkxrnrwxbat8"]
+[gd_scene load_steps=14 format=3 uid="uid://kkxrnrwxbat8"]
 
 [ext_resource type="Script" uid="uid://db0cfxx56e330" path="res://src/scripts/ui/main_menu.gd" id="1_loxbe"]
 [ext_resource type="Texture2D" uid="uid://b1v35jne7i0bs" path="res://icon.svg" id="1_rwhmm"]
@@ -7,6 +7,7 @@
 [ext_resource type="Script" uid="uid://kpth33nt4md4" path="res://src/scripts/ui/options.gd" id="3_f5lm1"]
 [ext_resource type="Script" uid="uid://037kbgry38pv" path="res://src/scripts/ui/credits.gd" id="4_x2oeq"]
 [ext_resource type="PackedScene" uid="uid://byoae3175t3tc" path="res://src/scenes/ui/screen_fade.tscn" id="5_x2oeq"]
+[ext_resource type="FontFile" uid="uid://bhb83sl8oq67" path="res://_assets/fonts/Noto_Serif/NotoSerif-Regular.ttf" id="7_dd50b"]
 [ext_resource type="FontFile" uid="uid://1fj04lwua2gj" path="res://_assets/fonts/Playwrite_NZ_Basic/PlaywriteNZBasic-Regular.ttf" id="7_w4ql8"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_yl70w"]
@@ -14,6 +15,10 @@ shader = ExtResource("2_yl70w")
 shader_parameter/blur_size = 5.0
 
 [sub_resource type="LabelSettings" id="LabelSettings_loxbe"]
+font = ExtResource("7_w4ql8")
+font_size = 64
+
+[sub_resource type="LabelSettings" id="LabelSettings_bpdy7"]
 font = ExtResource("7_w4ql8")
 font_size = 64
 
@@ -122,6 +127,7 @@ theme_override_font_sizes/font_size = 64
 text = "Salir"
 
 [node name="Options" type="CanvasLayer" parent="."]
+layer = 2
 visible = false
 script = ExtResource("3_f5lm1")
 
@@ -135,6 +141,57 @@ theme_override_constants/margin_left = 128
 theme_override_constants/margin_top = 128
 theme_override_constants/margin_right = 128
 theme_override_constants/margin_bottom = 128
+
+[node name="MarginContainer" type="MarginContainer" parent="Options/MarginContainer"]
+layout_mode = 2
+theme_override_constants/margin_left = 64
+theme_override_constants/margin_top = 16
+theme_override_constants/margin_right = 64
+theme_override_constants/margin_bottom = 16
+
+[node name="GridContainer" type="GridContainer" parent="Options/MarginContainer/MarginContainer"]
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_constants/h_separation = 16
+theme_override_constants/v_separation = 16
+columns = 2
+
+[node name="MusicLabel" type="Label" parent="Options/MarginContainer/MarginContainer/GridContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_fonts/font = ExtResource("7_dd50b")
+theme_override_font_sizes/font_size = 64
+text = "Music"
+label_settings = SubResource("LabelSettings_bpdy7")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="MusicSlider" type="HSlider" parent="Options/MarginContainer/MarginContainer/GridContainer"]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+theme_override_constants/center_grabber = 16
+max_value = 1.0
+step = 0.05
+value = 1.0
+
+[node name="SFXLabel" type="Label" parent="Options/MarginContainer/MarginContainer/GridContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+text = "SFX"
+label_settings = SubResource("LabelSettings_bpdy7")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="SFXSlider" type="HSlider" parent="Options/MarginContainer/MarginContainer/GridContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+theme_override_constants/center_grabber = 16
+max_value = 1.0
+step = 0.05
+value = 1.0
 
 [node name="BackMenu" type="Button" parent="Options/MarginContainer"]
 layout_mode = 2

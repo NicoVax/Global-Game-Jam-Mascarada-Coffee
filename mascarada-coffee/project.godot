@@ -17,13 +17,14 @@ config/icon="res://icon.svg"
 
 [audio]
 
-buses/default_bus_layout=""
+buses/default_bus_layout="uid://e6rwri0tco4k"
 
 [autoload]
 
 LevelManager="*res://src/scripts/scene_manager/level_manager.gd"
 DialogueManager="*res://addons/dialogue_manager/dialogue_manager.gd"
 CharacterRepository="*res://vn_system/character_repository.gd"
+AudioController="*res://src/scripts/audio_controller.gd"
 
 [dialogue_manager]
 

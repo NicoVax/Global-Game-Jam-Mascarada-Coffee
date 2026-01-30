@@ -5,12 +5,16 @@ extends Level
 @onready var minigame = $Minijuego
 
 @export var trago1:Trago
+@export var music: AudioStream
+@export var force_restart := false
 
 func _ready():
 	minigame.served_coctail.connect(_on_drink_served)
 	minigame.deshabilitar_juego()
 	dialogue_system.drink_requested.connect(_on_drink_requested)
 	dialogue_system.start_dialogue(dialogue)
+	if music:
+		AudioController.play_music(music, force_restart)
 	
 func _on_drink_requested():
 	minigame.habilitar_juego()
