@@ -1,6 +1,6 @@
 [gd_scene load_steps=2 format=3 uid="uid://bxe5gpx1jly2l"]
 
-[ext_resource type="Script" uid="uid://bhwwa21awomry" path="res://control.gd" id="1_b62gw"]
+[ext_resource type="Script" uid="uid://bhwwa21awomry" path="res://src/scripts/audio_controller.gd" id="1_qraib"]
 
 [node name="Control" type="Control"]
 layout_mode = 3
@@ -9,7 +9,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-script = ExtResource("1_b62gw")
+script = ExtResource("1_qraib")
 
 [node name="Menu" type="Control" parent="."]
 layout_mode = 1
