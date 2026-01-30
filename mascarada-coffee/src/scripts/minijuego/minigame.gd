@@ -116,6 +116,7 @@ func deshabilitar_boton_entregar() -> void:
 #region Manejo del Minijuego
 
 func habilitar_juego() -> void:
+	_init_new_coctail()
 	self.visible = true
 	
 func deshabilitar_juego() -> void:

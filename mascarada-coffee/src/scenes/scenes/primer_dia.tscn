@@ -11,7 +11,7 @@
 
 [sub_resource type="Resource" id="Resource_sn7fg"]
 script = ExtResource("2_f6vhy")
-ingredientes = Array[int]([1, 2, 3])
+ingredientes = Array[int]([5, 5, 5])
 metadata/_custom_type_script = "uid://bbgyg0rb3jvpv"
 
 [sub_resource type="Resource" id="Resource_o2mn7"]
@@ -37,4 +37,5 @@ texture = ExtResource("2_bjgu6")
 [node name="VN_System" parent="." instance=ExtResource("3_i12gh")]
 
 [node name="Minijuego" parent="." instance=ExtResource("5_dnp22")]
+visible = false
 position = Vector2(490, 2)

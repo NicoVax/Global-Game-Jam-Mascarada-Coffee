@@ -6,8 +6,9 @@ signal drink_requested
 signal character_sprite_change(new_sprite: Resource)
 
 @onready var dialogue_box_scene = "res://vn_system/balloon.tscn"
-@onready var dialogue_system_flags = {}
-var current_dialogue_balloon: Node
+@onready var extra_data = {}
+var current_dialogue_balloon: DialogueBalloon
+var current_character_data: CharacterData
 
 func _ready() -> void:
 	DialogueManager.get_current_scene = func(): return self
@@ -28,7 +29,8 @@ func _on_drink_served(drink: Trago):
 	pass
 	
 func _on_dialogue_obtained(dialogue_line: DialogueLine):
-	var character_data = CharacterRepository.GetCharacterData(dialogue_line.character)
-	if (character_data != null):
-		dialogue_line.text = "[color=#" + character_data.text_color.to_html() + "]" + dialogue_line.text + "[/color]"
+	current_character_data = CharacterRepository.GetCharacterData(dialogue_line.character)
+	if (current_character_data != null):
+		dialogue_line.text = "[color=#" + current_character_data.text_color.to_html() + "]" + dialogue_line.text + "[/color]"
 	
+		

@@ -1,0 +1,4 @@
+~ start
+El Automata: No... eso no es lo que {{extra_data["pronoun"].to_lower()}} querria.
+El Automata: Lo intentare de nuevo.
+=> END
