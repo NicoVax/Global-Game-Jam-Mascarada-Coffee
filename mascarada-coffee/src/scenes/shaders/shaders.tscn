@@ -1,0 +1,66 @@
+[gd_scene load_steps=10 format=3 uid="uid://syh2olul2r3r"]
+
+[ext_resource type="Script" uid="uid://dfgde55y2jgl5" path="res://src/scripts/shaders/shaders.gd" id="1_im5eg"]
+[ext_resource type="Shader" uid="uid://dvi8aeav7i02m" path="res://src/scenes/shaders/day.gdshader" id="2_4gxqf"]
+[ext_resource type="Shader" uid="uid://do2ar2ps3lm5t" path="res://src/scenes/shaders/evening.gdshader" id="3_vh7rs"]
+[ext_resource type="Shader" uid="uid://vvq3xjdfe85a" path="res://src/scenes/shaders/night.gdshader" id="4_x4qv1"]
+[ext_resource type="Shader" uid="uid://cprwkssjwi1a8" path="res://src/scenes/shaders/temblor.gdshader" id="5_4gxqf"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_l7gwu"]
+shader = ExtResource("2_4gxqf")
+shader_parameter/intensity = 1.05
+shader_parameter/saturation = 1.1
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_wp0mi"]
+shader = ExtResource("3_vh7rs")
+shader_parameter/warm_color = Color(1, 0.75, 0.55, 1)
+shader_parameter/intensity = 0.85
+shader_parameter/saturation = 0.95
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_603qr"]
+shader = ExtResource("4_x4qv1")
+shader_parameter/night_color = Color(0.35, 0.45, 0.75, 1)
+shader_parameter/intensity = 0.45
+shader_parameter/desaturation = 0.45
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_vh7rs"]
+shader = ExtResource("5_4gxqf")
+shader_parameter/ShakeStrength = 0.5
+shader_parameter/FactorA = Vector2(100, 100)
+shader_parameter/FactorB = Vector2(1, 1)
+shader_parameter/magnitude = Vector2(0.01, 0.01)
+
+[node name="Shaders" type="CanvasLayer"]
+script = ExtResource("1_im5eg")
+
+[node name="Day" type="ColorRect" parent="."]
+material = SubResource("ShaderMaterial_l7gwu")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Evening" type="ColorRect" parent="."]
+material = SubResource("ShaderMaterial_wp0mi")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Night" type="ColorRect" parent="."]
+material = SubResource("ShaderMaterial_603qr")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Temblor" type="ColorRect" parent="."]
+material = SubResource("ShaderMaterial_vh7rs")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
