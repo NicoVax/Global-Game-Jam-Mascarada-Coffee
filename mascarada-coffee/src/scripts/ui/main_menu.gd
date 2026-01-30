@@ -6,6 +6,7 @@ class_name MainMenu
 @onready var options: CanvasLayer = $Options
 @onready var credits: CanvasLayer = $Credits
 @onready var screen_fade: Control = $ScreenFade
+@onready var background: CanvasLayer = $Background
 
 
 func _on_play_button_pressed() -> void:
@@ -32,9 +33,11 @@ func _on_exit_button_pressed() -> void:
 func deactivate() -> void:
 	hide()
 	main.hide()
+	background.hide()
 	set_process(false)
 	set_process_unhandled_input(false)
 	set_process_input(false)
+	
 	
 func activate() -> void:
 	show()

@@ -1,10 +1,16 @@
-[gd_scene load_steps=7 format=3 uid="uid://kkxrnrwxbat8"]
+[gd_scene load_steps=10 format=3 uid="uid://kkxrnrwxbat8"]
 
 [ext_resource type="Script" uid="uid://db0cfxx56e330" path="res://src/scripts/ui/main_menu.gd" id="1_loxbe"]
 [ext_resource type="Texture2D" uid="uid://b1v35jne7i0bs" path="res://icon.svg" id="1_rwhmm"]
+[ext_resource type="Texture2D" uid="uid://dlljbchyxxuo6" path="res://_assets/art/cafe_prov.png" id="2_6trx7"]
+[ext_resource type="Shader" uid="uid://eskvsdfglr4a" path="res://shaders/main_menu.gdshader" id="2_yl70w"]
 [ext_resource type="Script" uid="uid://kpth33nt4md4" path="res://src/scripts/ui/options.gd" id="3_f5lm1"]
 [ext_resource type="Script" uid="uid://037kbgry38pv" path="res://src/scripts/ui/credits.gd" id="4_x2oeq"]
 [ext_resource type="PackedScene" uid="uid://byoae3175t3tc" path="res://src/scenes/ui/screen_fade.tscn" id="5_x2oeq"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_yl70w"]
+shader = ExtResource("2_yl70w")
+shader_parameter/blur_size = 5.0
 
 [sub_resource type="LabelSettings" id="LabelSettings_loxbe"]
 font_size = 64
@@ -17,6 +23,21 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_loxbe")
+
+[node name="Background" type="CanvasLayer" parent="."]
+
+[node name="TextureRect" type="TextureRect" parent="Background"]
+material = SubResource("ShaderMaterial_yl70w")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_6trx7")
+metadata/_edit_use_anchors_ = true
+
+[node name="CanvasModulate" type="CanvasModulate" parent="Background"]
+color = Color(0.07284262, 0.072842635, 0.072842605, 1)
 
 [node name="Main" type="CanvasLayer" parent="."]
 
