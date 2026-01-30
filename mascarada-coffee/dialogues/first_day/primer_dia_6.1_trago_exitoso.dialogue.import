@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://cvwk6175elq26"
+path="res://.godot/imported/primer_dia_6.1_trago_exitoso.dialogue-1db78e8c2ffedade699d699a5bc517b5.tres"
+
+[deps]
+
+source_file="res://dialogues/first_day/primer_dia_6.1_trago_exitoso.dialogue"
+dest_files=["res://.godot/imported/primer_dia_6.1_trago_exitoso.dialogue-1db78e8c2ffedade699d699a5bc517b5.tres"]
+
+[params]
+
+defaults=true

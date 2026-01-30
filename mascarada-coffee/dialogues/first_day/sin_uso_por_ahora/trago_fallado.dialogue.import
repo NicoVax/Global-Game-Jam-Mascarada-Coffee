@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://bp7ksj26ofewv"
+path="res://.godot/imported/trago_fallado.dialogue-f51b0562fa1b13bc4496c1009c803c0a.tres"
+
+[deps]
+
+source_file="res://dialogues/first_day/sin_uso_por_ahora/trago_fallado.dialogue"
+dest_files=["res://.godot/imported/trago_fallado.dialogue-f51b0562fa1b13bc4496c1009c803c0a.tres"]
+
+[params]
+
+defaults=true

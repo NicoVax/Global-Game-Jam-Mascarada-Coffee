@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://m2khn3q06hp4"
+path="res://.godot/imported/primer_dia_6.2_trago_fallido.dialogue-d6cdf0a280b5f8b283bad652c9628da9.tres"
+
+[deps]
+
+source_file="res://dialogues/first_day/primer_dia_6.2_trago_fallido.dialogue"
+dest_files=["res://.godot/imported/primer_dia_6.2_trago_fallido.dialogue-d6cdf0a280b5f8b283bad652c9628da9.tres"]
+
+[params]
+
+defaults=true

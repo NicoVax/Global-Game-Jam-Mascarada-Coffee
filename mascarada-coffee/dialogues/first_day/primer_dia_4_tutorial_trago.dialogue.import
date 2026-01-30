@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://0tqdis05oik4"
+path="res://.godot/imported/primer_dia_4_tutorial_trago.dialogue-e1cd85f09c83e1c03c3fb6a8c8f31a0a.tres"
+
+[deps]
+
+source_file="res://dialogues/first_day/primer_dia_4_tutorial_trago.dialogue"
+dest_files=["res://.godot/imported/primer_dia_4_tutorial_trago.dialogue-e1cd85f09c83e1c03c3fb6a8c8f31a0a.tres"]
+
+[params]
+
+defaults=true
