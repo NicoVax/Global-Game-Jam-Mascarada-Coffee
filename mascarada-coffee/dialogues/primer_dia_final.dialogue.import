@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://bweijbykkfr8i"
+path="res://.godot/imported/primer_dia_final.dialogue-5723cd58660fdb2688b7037527e5fe40.tres"
+
+[deps]
+
+source_file="res://dialogues/primer_dia_final.dialogue"
+dest_files=["res://.godot/imported/primer_dia_final.dialogue-5723cd58660fdb2688b7037527e5fe40.tres"]
+
+[params]
+
+defaults=true

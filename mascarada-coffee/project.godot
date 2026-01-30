@@ -46,7 +46,7 @@ enabled=PackedStringArray("res://addons/dialogue_manager/plugin.cfg")
 
 [internationalization]
 
-locale/translations_pot_files=PackedStringArray("res://dialogues/dialogo_prueba.dialogue", "res://dialogues/dialogo_prueba_2.dialogue", "res://dialogues/primer_dia_alma_1.dialogue", "res://dialogues/trago_fallado.dialogue", "res://dialogues/primer_dia_alma_2.dialogue")
+locale/translations_pot_files=PackedStringArray("res://dialogues/dialogo_prueba.dialogue", "res://dialogues/dialogo_prueba_2.dialogue", "res://dialogues/primer_dia_alma_1.dialogue", "res://dialogues/trago_fallado.dialogue", "res://dialogues/primer_dia_alma_2.dialogue", "res://dialogues/alma_reaccion_frio.dialogue", "res://dialogues/alma_reaccion_nublado.dialogue", "res://dialogues/alma_reaccion_caliente.dialogue", "res://dialogues/primer_dia_final.dialogue")
 
 [rendering]
 

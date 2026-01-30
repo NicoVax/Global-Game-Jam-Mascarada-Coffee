@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://m2khn3q06hp4"
+path="res://.godot/imported/alma_reaccion_nublado.dialogue-cf7980b64be71438b61a97405a6a8c24.tres"
+
+[deps]
+
+source_file="res://dialogues/alma_reaccion_nublado.dialogue"
+dest_files=["res://.godot/imported/alma_reaccion_nublado.dialogue-cf7980b64be71438b61a97405a6a8c24.tres"]
+
+[params]
+
+defaults=true
