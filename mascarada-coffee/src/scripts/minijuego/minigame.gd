@@ -5,7 +5,8 @@ extends Node2D
 var actual_coctail: Trago
 
 signal served_coctail(trago: Trago)
-
+signal ingredient_selected
+signal cocktail_complete
 #region Inicialización
 
 func _ready() -> void:
@@ -25,6 +26,7 @@ func _init_new_coctail() -> void:
 #region Coctail functions
 
 func _on_ingrediente_seleccionado(id: int, nombre: String) -> void:
+	ingredient_selected.emit()
 	if not actual_coctail.add_ingrediente(id, nombre):
 		return
 		
@@ -35,6 +37,7 @@ func _on_ingrediente_seleccionado(id: int, nombre: String) -> void:
 		print("Trago finalizado")
 
 func _on_trago_completo() -> void:
+	cocktail_complete.emit()
 	print("Trago finalizado: ", actual_coctail.get_nombres_ordenados())
 	bloquear_ingredientes()
 	habilitar_boton_entregar()
