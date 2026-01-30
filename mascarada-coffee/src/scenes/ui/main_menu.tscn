@@ -313,5 +313,7 @@ layout_mode = 1
 [connection signal="pressed" from="Main/MarginContainer/VBoxContainer/MarginContainer/VBoxContainer/OptionsButton" to="." method="_on_options_button_pressed"]
 [connection signal="pressed" from="Main/MarginContainer/VBoxContainer/MarginContainer/VBoxContainer/CreditsButton" to="." method="_on_credits_button_pressed"]
 [connection signal="pressed" from="Main/MarginContainer/VBoxContainer/MarginContainer/VBoxContainer/ExitButton" to="." method="_on_exit_button_pressed"]
+[connection signal="value_changed" from="Options/MarginContainer/MarginContainer/GridContainer/MusicSlider" to="Options" method="_on_music_slider_value_changed"]
+[connection signal="value_changed" from="Options/MarginContainer/MarginContainer/GridContainer/SFXSlider" to="Options" method="_on_sfx_slider_value_changed"]
 [connection signal="pressed" from="Options/MarginContainer/BackMenu" to="Options" method="_on_back_menu_pressed"]
 [connection signal="pressed" from="Credits/MarginContainer/BackMenu2" to="Credits" method="_on_back_menu_2_pressed"]

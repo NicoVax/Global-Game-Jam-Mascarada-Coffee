@@ -12,10 +12,10 @@ func _ready():
 
 func _on_music_slider_value_changed(value: float) -> void:
 	AudioController.set_music_volume(value)
-	
+
 func _on_sfx_slider_value_changed(value: float) -> void:
 	AudioController.set_sfx_volume(value)
-	
+
 func _on_back_menu_pressed() -> void:
 	main.show()
 	options.hide()
