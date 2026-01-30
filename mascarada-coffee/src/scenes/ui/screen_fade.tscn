@@ -1,6 +1,11 @@
-[gd_scene load_steps=2 format=3 uid="uid://byoae3175t3tc"]
+[gd_scene load_steps=4 format=3 uid="uid://byoae3175t3tc"]
 
 [ext_resource type="Script" uid="uid://b743injc613oe" path="res://src/scripts/ui/screen_fade.gd" id="1_espm4"]
+[ext_resource type="FontFile" uid="uid://1fj04lwua2gj" path="res://_assets/fonts/Playwrite_NZ_Basic/PlaywriteNZBasic-Regular.ttf" id="2_d22vv"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_m012g"]
+font = ExtResource("2_d22vv")
+font_size = 64
 
 [node name="ScreenFade" type="Control"]
 layout_mode = 3
@@ -34,3 +39,4 @@ offset_bottom = 11.5
 grow_horizontal = 2
 grow_vertical = 2
 theme_override_font_sizes/font_size = 96
+label_settings = SubResource("LabelSettings_m012g")
