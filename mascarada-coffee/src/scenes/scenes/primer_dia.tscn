@@ -8,7 +8,7 @@
 [ext_resource type="Resource" uid="uid://cn01illxkltha" path="res://dialogues/first_day/primer_dia_2_inicio_tutorial.dialogue" id="3_ht87q"]
 [ext_resource type="PackedScene" uid="uid://dogylvttxndjp" path="res://vn_system/dialogue_system.tscn" id="3_i12gh"]
 [ext_resource type="Script" uid="uid://do7aowwgc2uad" path="res://src/scripts/scene_manager/level_data.gd" id="3_nq2ly"]
-[ext_resource type="AudioStream" uid="uid://c4w4l2hxix617" path="res://_assets/audio/music/level_1/level_1_intro_tema_bebida.mp3" id="3_o2mn7"]
+[ext_resource type="AudioStream" uid="uid://c4w4l2hxix617" path="res://_assets/audio/music/level_1/level_1_intro_tema_charla.mp3" id="3_o2mn7"]
 [ext_resource type="Resource" uid="uid://b31jw511n6w7x" path="res://dialogues/first_day/primer_dia_3_tutorial_servir.dialogue" id="4_hspcs"]
 [ext_resource type="Resource" uid="uid://0tqdis05oik4" path="res://dialogues/first_day/primer_dia_4_tutorial_trago.dialogue" id="5_4i07h"]
 [ext_resource type="PackedScene" uid="uid://cfqt0512ubay6" path="res://src/scenes/scenes/minigame.tscn" id="5_dnp22"]
