@@ -3,7 +3,7 @@ class_name DialogueSystem
 
 signal dialogue_finished
 signal drink_requested
-signal character_sprite_change(new_sprite: Resource)
+#signal character_sprite_change(new_sprite: Resource)
 
 @onready var dialogue_box_scene = "res://vn_system/balloon.tscn"
 @onready var extra_data = {}
@@ -25,9 +25,6 @@ func _on_dialogue_finished(_resource: DialogueResource):
 func _on_drink_requested():
 	current_dialogue_balloon.queue_free()
 
-func _on_drink_served(drink: Trago):
-	pass
-	
 func _on_dialogue_obtained(dialogue_line: DialogueLine):
 	current_character_data = CharacterRepository.GetCharacterData(dialogue_line.character)
 	if (current_character_data != null):

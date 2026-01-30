@@ -9,7 +9,7 @@ extends Level
 @export var correct_drink_dialogue  : DialogueResource
 @export var wrong_drink_dialogue : DialogueResource
 @export var final_dialogue : DialogueResource
-@onready var shaders: CanvasLayer = $Shaders
+#@onready var shaders: CanvasLayer = $Shaders
 @export var music: AudioStream
 @export var force_restart := false
 @onready var minigame = $Fondo/Minijuego

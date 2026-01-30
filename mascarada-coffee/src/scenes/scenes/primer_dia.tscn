@@ -526,8 +526,8 @@ alma_continued_dialogue = ExtResource("6_fpyds")
 correct_drink_dialogue = ExtResource("7_rnijl")
 wrong_drink_dialogue = ExtResource("8_drsg6")
 final_dialogue = ExtResource("9_61r3g")
-correct_drink = SubResource("Resource_bff8r")
 music = ExtResource("3_o2mn7")
+correct_drink = SubResource("Resource_bff8r")
 level_data = SubResource("Resource_o2mn7")
 
 [node name="Fondo" type="Sprite2D" parent="."]
