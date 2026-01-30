@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://dvxbcdfoaoy3n"
+path="res://.godot/imported/primer_dia_5_alma_continuado.dialogue-dc145f8346113288429a7385efdb71a5.tres"
+
+[deps]
+
+source_file="res://dialogues/first_day/primer_dia_5_alma_continuado.dialogue"
+dest_files=["res://.godot/imported/primer_dia_5_alma_continuado.dialogue-dc145f8346113288429a7385efdb71a5.tres"]
+
+[params]
+
+defaults=true

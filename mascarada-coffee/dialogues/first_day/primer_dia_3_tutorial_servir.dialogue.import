@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://b31jw511n6w7x"
+path="res://.godot/imported/primer_dia_3_tutorial_servir.dialogue-cfabdd89c9e3e1fe8834cabe8a31cb00.tres"
+
+[deps]
+
+source_file="res://dialogues/first_day/primer_dia_3_tutorial_servir.dialogue"
+dest_files=["res://.godot/imported/primer_dia_3_tutorial_servir.dialogue-cfabdd89c9e3e1fe8834cabe8a31cb00.tres"]
+
+[params]
+
+defaults=true

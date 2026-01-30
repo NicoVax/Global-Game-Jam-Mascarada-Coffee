@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://b72kvwsd6tvxe"
+path="res://.godot/imported/primer_dia_1_alma_entrada.dialogue-f7ebc9ad18733c23f8a154093ad5db3b.tres"
+
+[deps]
+
+source_file="res://dialogues/first_day/primer_dia_1_alma_entrada.dialogue"
+dest_files=["res://.godot/imported/primer_dia_1_alma_entrada.dialogue-f7ebc9ad18733c23f8a154093ad5db3b.tres"]
+
+[params]
+
+defaults=true

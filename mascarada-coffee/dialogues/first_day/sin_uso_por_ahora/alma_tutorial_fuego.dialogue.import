@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://danaq2hfilqqo"
+path="res://.godot/imported/alma_tutorial_fuego.dialogue-ad89e56f307fc060a72f1efdd65d0cb3.tres"
+
+[deps]
+
+source_file="res://dialogues/first_day/sin_uso_por_ahora/alma_tutorial_fuego.dialogue"
+dest_files=["res://.godot/imported/alma_tutorial_fuego.dialogue-ad89e56f307fc060a72f1efdd65d0cb3.tres"]
+
+[params]
+
+defaults=true

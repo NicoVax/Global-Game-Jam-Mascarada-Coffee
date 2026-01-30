@@ -42,5 +42,7 @@ Mujer de la Media Mascara: ¿Qué le vas a servir hoy a esta damisela en apuros 
 Mujer de la Media Mascara: …Uf.
 Mujer de la Media Mascara: ¿Hace frío acá o soy yo?
 Mujer de la Media Mascara: Parecés un poco perdido, ¿necesitás ayuda?
+Mujer de la Media Mascara: Las botellas están detrás tuyo.
+Mujer de la Media Mascara: Apretá Click Izquierdo sobre la flecha de abajo para darte vuelta.
 do drink_requested.emit()
 => END

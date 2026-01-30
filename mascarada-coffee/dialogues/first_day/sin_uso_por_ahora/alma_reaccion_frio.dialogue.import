@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://cx67sspk22mv1"
+path="res://.godot/imported/alma_reaccion_frio.dialogue-47ee62f76d8050f67cc326534fd7932f.tres"
+
+[deps]
+
+source_file="res://dialogues/first_day/sin_uso_por_ahora/alma_reaccion_frio.dialogue"
+dest_files=["res://.godot/imported/alma_reaccion_frio.dialogue-47ee62f76d8050f67cc326534fd7932f.tres"]
+
+[params]
+
+defaults=true

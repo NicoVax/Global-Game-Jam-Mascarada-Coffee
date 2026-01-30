@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://cn01illxkltha"
+path="res://.godot/imported/primer_dia_2_inicio_tutorial.dialogue-c528162ba5f1458685ceecfcb185a723.tres"
+
+[deps]
+
+source_file="res://dialogues/first_day/primer_dia_2_inicio_tutorial.dialogue"
+dest_files=["res://.godot/imported/primer_dia_2_inicio_tutorial.dialogue-c528162ba5f1458685ceecfcb185a723.tres"]
+
+[params]
+
+defaults=true
