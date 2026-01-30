@@ -13,8 +13,8 @@
 [ext_resource type="Texture2D" uid="uid://e7hs31r37c86" path="res://_assets/art/_bottle2.png" id="7_hanw1"]
 [ext_resource type="Texture2D" uid="uid://c883hhetqafxr" path="res://_assets/art/_ice.png" id="9_rynp6"]
 [ext_resource type="Texture2D" uid="uid://qqbxf5226uwb" path="res://_assets/art/_milk.png" id="10_sh7h6"]
-[ext_resource type="PackedScene" uid="uid://b02gtxy6xnaul" path="res://src/scenes/minijuego/drink_recipes.tscn" id="14_hanw1"]
-[ext_resource type="PackedScene" uid="uid://dbhwvh4108od5" path="res://src/scenes/minijuego/drink_recipes_big.tscn" id="15_rynp6"]
+[ext_resource type="PackedScene" path="res://src/scenes/minijuego/drink_recipes.tscn" id="14_hanw1"]
+[ext_resource type="PackedScene" path="res://src/scenes/minijuego/drink_recipes_big.tscn" id="15_rynp6"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_flx1p"]
 font_size = 30
@@ -227,7 +227,7 @@ text = "Reintentar"
 position = Vector2(1189, 170)
 
 [node name="Drink_recipes_big" parent="." instance=ExtResource("15_rynp6")]
-position = Vector2(1004, 552)
+position = Vector2(1032, 1567)
 
 [connection signal="pressed" from="Drink_station/Entrega" to="." method="_on_entrega_pressed"]
 [connection signal="pressed" from="Drink_station/New_try" to="." method="_on_new_try_pressed"]

@@ -1,7 +1,8 @@
-[gd_scene load_steps=4 format=3 uid="uid://dbhwvh4108od5"]
+[gd_scene load_steps=5 format=3 uid="uid://bswprasig0an1"]
 
 [ext_resource type="Script" uid="uid://cx2vah7xcupqo" path="res://src/scripts/minijuego/drink_recipes_big.gd" id="1_8xeqw"]
 [ext_resource type="Texture2D" uid="uid://4m3neouimd6h" path="res://_assets/art/_drink_recipes_big.png" id="1_yrng8"]
+[ext_resource type="PackedScene" uid="uid://csmmvcjhsep1i" path="res://src/scenes/minijuego/recipe_text.tscn" id="3_1u6ik"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_8xeqw"]
 size = Vector2(536, 842)
@@ -17,5 +18,48 @@ texture = ExtResource("1_yrng8")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
 position = Vector2(-1, -12)
 shape = SubResource("RectangleShape2D_8xeqw")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+offset_left = -242.0
+offset_top = -370.0
+offset_right = 221.0
+offset_bottom = 365.0
+theme_override_constants/separation = 100
+
+[node name="Recipe" parent="VBoxContainer" instance=ExtResource("3_1u6ik")]
+layout_mode = 2
+title = "La Primera Llama"
+ingredients = "(Whisky - Vodka)"
+desc = "Al enlazarlo con tu cuerpo notas como arde vida en tu interior"
+
+[node name="Recipe2" parent="VBoxContainer" instance=ExtResource("3_1u6ik")]
+layout_mode = 2
+title = "La Sputnik"
+ingredients = "(Vodka - Hielo)"
+desc = "Tan fria como el espacio exterior"
+
+[node name="Recipe3" parent="VBoxContainer" instance=ExtResource("3_1u6ik")]
+layout_mode = 2
+title = "El Amargo Porteño"
+ingredients = "(Fernet - Gaseosa )"
+desc = "Siempre hay un porteño amargado"
+
+[node name="Recipe4" parent="VBoxContainer" instance=ExtResource("3_1u6ik")]
+layout_mode = 2
+title = "3er Regimiento"
+ingredients = "(Whisky - Ron)"
+desc = "Te libera hasta llegar al 7mo"
+
+[node name="Recipe5" parent="VBoxContainer" instance=ExtResource("3_1u6ik")]
+layout_mode = 2
+title = "Be Quiet and Drive"
+ingredients = "(Café - Tequila)"
+desc = "Para empezar un viaje largo hacia algún lugar"
+
+[node name="Recipe6" parent="VBoxContainer" instance=ExtResource("3_1u6ik")]
+layout_mode = 2
+title = "Raphael Ambrosius Du Cousteau"
+ingredients = "(Tequila - Whisky)"
+desc = "Aquel hombre que lo olvidó todo y aún así siguió adelante"
 
 [connection signal="input_event" from="Area2D" to="." method="_on_area_2d_input_event"]
