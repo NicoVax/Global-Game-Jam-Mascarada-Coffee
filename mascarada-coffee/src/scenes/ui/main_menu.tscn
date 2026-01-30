@@ -1,4 +1,4 @@
-[gd_scene load_steps=10 format=3 uid="uid://kkxrnrwxbat8"]
+[gd_scene load_steps=12 format=3 uid="uid://kkxrnrwxbat8"]
 
 [ext_resource type="Script" uid="uid://db0cfxx56e330" path="res://src/scripts/ui/main_menu.gd" id="1_loxbe"]
 [ext_resource type="Texture2D" uid="uid://b1v35jne7i0bs" path="res://icon.svg" id="1_rwhmm"]
@@ -7,13 +7,19 @@
 [ext_resource type="Script" uid="uid://kpth33nt4md4" path="res://src/scripts/ui/options.gd" id="3_f5lm1"]
 [ext_resource type="Script" uid="uid://037kbgry38pv" path="res://src/scripts/ui/credits.gd" id="4_x2oeq"]
 [ext_resource type="PackedScene" uid="uid://byoae3175t3tc" path="res://src/scenes/ui/screen_fade.tscn" id="5_x2oeq"]
+[ext_resource type="FontFile" uid="uid://1fj04lwua2gj" path="res://_assets/fonts/Playwrite_NZ_Basic/PlaywriteNZBasic-Regular.ttf" id="7_w4ql8"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_yl70w"]
 shader = ExtResource("2_yl70w")
 shader_parameter/blur_size = 5.0
 
 [sub_resource type="LabelSettings" id="LabelSettings_loxbe"]
+font = ExtResource("7_w4ql8")
 font_size = 64
+
+[sub_resource type="LabelSettings" id="LabelSettings_dd50b"]
+font = ExtResource("7_w4ql8")
+font_size = 48
 
 [node name="MainMenu" type="Control"]
 layout_mode = 3
@@ -67,7 +73,7 @@ texture = ExtResource("1_rwhmm")
 
 [node name="Titulo" type="Label" parent="Main/MarginContainer/VBoxContainer/HBoxContainer"]
 layout_mode = 2
-text = "Dame tu mascara o te meto un tiro"
+text = "Bar “La Mascarada”"
 label_settings = SubResource("LabelSettings_loxbe")
 
 [node name="MarginContainer" type="MarginContainer" parent="Main/MarginContainer/VBoxContainer"]
@@ -84,6 +90,7 @@ custom_minimum_size = Vector2(512, 0)
 layout_mode = 2
 size_flags_horizontal = 0
 size_flags_vertical = 4
+theme_override_fonts/font = ExtResource("7_w4ql8")
 theme_override_font_sizes/font_size = 64
 text = "Jugar"
 
@@ -92,6 +99,7 @@ custom_minimum_size = Vector2(512, 0)
 layout_mode = 2
 size_flags_horizontal = 0
 size_flags_vertical = 4
+theme_override_fonts/font = ExtResource("7_w4ql8")
 theme_override_font_sizes/font_size = 64
 text = "Opciones"
 
@@ -100,6 +108,7 @@ custom_minimum_size = Vector2(512, 0)
 layout_mode = 2
 size_flags_horizontal = 0
 size_flags_vertical = 4
+theme_override_fonts/font = ExtResource("7_w4ql8")
 theme_override_font_sizes/font_size = 64
 text = "Créditos"
 
@@ -108,6 +117,7 @@ custom_minimum_size = Vector2(512, 0)
 layout_mode = 2
 size_flags_horizontal = 0
 size_flags_vertical = 4
+theme_override_fonts/font = ExtResource("7_w4ql8")
 theme_override_font_sizes/font_size = 64
 text = "Salir"
 
@@ -130,6 +140,7 @@ theme_override_constants/margin_bottom = 128
 layout_mode = 2
 size_flags_horizontal = 0
 size_flags_vertical = 8
+theme_override_fonts/font = ExtResource("7_w4ql8")
 theme_override_font_sizes/font_size = 64
 text = "Volver al Menú"
 
@@ -148,10 +159,93 @@ theme_override_constants/margin_top = 128
 theme_override_constants/margin_right = 128
 theme_override_constants/margin_bottom = 128
 
+[node name="VBoxContainer" type="VBoxContainer" parent="Credits/MarginContainer"]
+layout_mode = 2
+theme_override_constants/separation = 64
+
+[node name="Team" type="Label" parent="Credits/MarginContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 48
+text = "Mad Rabbit Team"
+label_settings = SubResource("LabelSettings_dd50b")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Credits/MarginContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme_override_constants/separation = 64
+
+[node name="Label" type="Label" parent="Credits/MarginContainer/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+theme_override_font_sizes/font_size = 48
+text = "Producción
+
+Nicolás"
+label_settings = SubResource("LabelSettings_dd50b")
+horizontal_alignment = 1
+
+[node name="Label2" type="Label" parent="Credits/MarginContainer/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+theme_override_font_sizes/font_size = 48
+text = "Arte 2D
+
+Luna
+Mel
+"
+label_settings = SubResource("LabelSettings_dd50b")
+horizontal_alignment = 1
+
+[node name="Label3" type="Label" parent="Credits/MarginContainer/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+theme_override_font_sizes/font_size = 48
+text = "Audio
+
+Kichi
+Lucas
+"
+label_settings = SubResource("LabelSettings_dd50b")
+horizontal_alignment = 1
+
+[node name="Label4" type="Label" parent="Credits/MarginContainer/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+theme_override_font_sizes/font_size = 48
+text = "Narrativa
+
+Mel
+Luna
+Nicolás
+Mariano
+"
+label_settings = SubResource("LabelSettings_dd50b")
+horizontal_alignment = 1
+
+[node name="Label5" type="Label" parent="Credits/MarginContainer/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+theme_override_font_sizes/font_size = 48
+text = "Programación
+
+Lautaro
+Mariano
+Martín
+Miguel"
+label_settings = SubResource("LabelSettings_dd50b")
+horizontal_alignment = 1
+
 [node name="BackMenu2" type="Button" parent="Credits/MarginContainer"]
 layout_mode = 2
 size_flags_horizontal = 0
 size_flags_vertical = 8
+theme_override_fonts/font = ExtResource("7_w4ql8")
 theme_override_font_sizes/font_size = 64
 text = "Volver al Menú"
 
