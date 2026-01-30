@@ -22,6 +22,7 @@ func _on_play_button_pressed() -> void:
 func _on_options_button_pressed() -> void:
 	main.hide()
 	options.show()
+	
 
 func _on_credits_button_pressed() -> void:
 	main.hide()

@@ -1,0 +1,64 @@
+[gd_scene load_steps=5 format=3 uid="uid://csmmvcjhsep1i"]
+
+[ext_resource type="Script" uid="uid://wrl308g2wj8u" path="res://src/scripts/minijuego/recipe.gd" id="1_6eiay"]
+[ext_resource type="FontFile" uid="uid://1fj04lwua2gj" path="res://_assets/fonts/Playwrite_NZ_Basic/PlaywriteNZBasic-Regular.ttf" id="2_ncpui"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_p6tcl"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_72gbh"]
+font = ExtResource("2_ncpui")
+
+[node name="Recipe" type="Control"]
+layout_mode = 3
+anchor_right = 1.0
+anchor_bottom = 0.256
+offset_bottom = -3.480011
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+script = ExtResource("1_6eiay")
+title = null
+ingridents = null
+desc = null
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="PanelContainer" type="PanelContainer" parent="MarginContainer"]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxEmpty_p6tcl")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/PanelContainer"]
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/PanelContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="title_recipe" type="Label" parent="MarginContainer/PanelContainer/VBoxContainer/HBoxContainer"]
+modulate = Color(0, 0, 0, 1)
+layout_mode = 2
+theme_override_font_sizes/font_size = 25
+text = "TITULO"
+label_settings = SubResource("LabelSettings_72gbh")
+uppercase = true
+
+[node name="ingredients_recipe" type="Label" parent="MarginContainer/PanelContainer/VBoxContainer/HBoxContainer"]
+modulate = Color(0, 0, 0, 1)
+show_behind_parent = true
+layout_mode = 2
+text = "(Ingrediente, Ingrediente)"
+label_settings = SubResource("LabelSettings_72gbh")
+
+[node name="desc_recipe" type="Label" parent="MarginContainer/PanelContainer/VBoxContainer"]
+modulate = Color(0, 0, 0, 1)
+layout_mode = 2
+text = "una desc medio larga para ver como queda la cosa"
+label_settings = SubResource("LabelSettings_72gbh")

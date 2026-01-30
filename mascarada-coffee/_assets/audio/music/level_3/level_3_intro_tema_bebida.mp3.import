@@ -13,7 +13,7 @@ dest_files=["res://.godot/imported/level_3_intro_tema_bebida.mp3-e00afb3c64f2513
 [params]
 
 loop=false
-loop_offset=0
-bpm=0
+loop_offset=0.0
+bpm=80.0
 beat_count=0
 bar_beats=4
