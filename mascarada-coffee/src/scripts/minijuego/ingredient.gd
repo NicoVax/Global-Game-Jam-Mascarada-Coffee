@@ -9,9 +9,13 @@ class_name Ingrediente
 		if is_inside_tree():
 			_actualizar_sprite_y_colision()
 
+@export var audio_list: Array = [preload("uid://ck3fks4b7glvn"),preload("uid://81psb6vacgw2"),preload("uid://codthd2iugh3i"),preload("uid://c5lyum8em2ghm")]
+
 @onready var sprite: Sprite2D = $Sprite2D
 @onready var area: Area2D = $Area2D
 @onready var collision: CollisionShape2D = $Area2D/CollisionShape2D
+@onready var audio_stream_player_2d: AudioStreamPlayer2D = $AudioStreamPlayer2D
+
 
 signal ingrediente_seleccionado(drink_id,drink_name)
 var activo: bool = true
@@ -60,6 +64,8 @@ func _on_area_2d_input_event(_viewport, event: InputEvent, _shape_idx) -> void:
 	
 	if event is InputEventMouseButton and event.pressed and event.button_index == MOUSE_BUTTON_LEFT:
 		emit_signal("ingrediente_seleccionado",drink_id,drink_name)
+		_random_container()
+		audio_stream_player_2d.play()
 		print("mouse hizo click")
 
 
@@ -78,3 +84,7 @@ func _on_area_2d_mouse_exited() -> void:
 		sprite.modulate = Color(0.5, 0.5, 0.5, 0.5)
 	print("mouse salio de mi imagen")
 #endregion
+
+func _random_container():
+	var audio = audio_list.pick_random()
+	audio_stream_player_2d.stream = audio
