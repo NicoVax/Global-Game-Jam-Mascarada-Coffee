@@ -3,13 +3,12 @@ class_name Ingrediente
 
 @export var drink_id:int
 @export var drink_name:String
+@export var audio_list: Array = []
 @export var imagen: Texture2D:
 	set(value):
 		imagen = value
 		if is_inside_tree():
 			_actualizar_sprite_y_colision()
-
-@export var audio_list: Array = [preload("uid://ck3fks4b7glvn"),preload("uid://81psb6vacgw2"),preload("uid://codthd2iugh3i"),preload("uid://c5lyum8em2ghm")]
 
 @onready var sprite: Sprite2D = $Sprite2D
 @onready var area: Area2D = $Area2D
@@ -64,8 +63,7 @@ func _on_area_2d_input_event(_viewport, event: InputEvent, _shape_idx) -> void:
 	
 	if event is InputEventMouseButton and event.pressed and event.button_index == MOUSE_BUTTON_LEFT:
 		emit_signal("ingrediente_seleccionado",drink_id,drink_name)
-		_random_container()
-		audio_stream_player_2d.play()
+		reproducirAudio()
 		print("mouse hizo click")
 
 
@@ -85,6 +83,17 @@ func _on_area_2d_mouse_exited() -> void:
 	print("mouse salio de mi imagen")
 #endregion
 
+#region Audio
+
 func _random_container():
 	var audio = audio_list.pick_random()
 	audio_stream_player_2d.stream = audio
+	
+func reproducirAudio() -> void:
+	if audio_list.size() > 0 :
+		_random_container()
+		audio_stream_player_2d.play()
+	else:
+		print("Falto agregar audios")
+
+#endregion
