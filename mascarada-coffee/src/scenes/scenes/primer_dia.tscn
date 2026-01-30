@@ -1,4 +1,4 @@
-[gd_scene load_steps=125 format=3 uid="uid://da60th8dtl6w0"]
+[gd_scene load_steps=127 format=3 uid="uid://da60th8dtl6w0"]
 
 [ext_resource type="Texture2D" uid="uid://dlljbchyxxuo6" path="res://_assets/art/cafe_prov.png" id="1_gq1js"]
 [ext_resource type="Script" uid="uid://cdmer3oqcj5ha" path="res://src/scripts/scenes/primer_dia.gd" id="1_hvo4p"]
@@ -19,6 +19,7 @@
 [ext_resource type="Resource" uid="uid://bweijbykkfr8i" path="res://dialogues/first_day/primer_dia_7_final.dialogue" id="9_61r3g"]
 [ext_resource type="Texture2D" uid="uid://b0qb63gucrx4m" path="res://ezgif-split/frame_002_delay-0.1s.png" id="9_cslnv"]
 [ext_resource type="Texture2D" uid="uid://13sr11vndrxp" path="res://ezgif-split/frame_001_delay-0.1s.png" id="10_xv0bv"]
+[ext_resource type="AudioStream" uid="uid://diksx88ihrdue" path="res://_assets/audio/music/level_1/level_1_loop_tema_charla.mp3" id="11_hspcs"]
 [ext_resource type="Texture2D" uid="uid://dyr75i14obkvo" path="res://ezgif-split/frame_003_delay-0.1s.png" id="11_nhjtr"]
 [ext_resource type="Texture2D" uid="uid://dcykcyejgptfi" path="res://ezgif-split/frame_004_delay-0.1s.png" id="12_v2huj"]
 [ext_resource type="Texture2D" uid="uid://cnj3fpfi8nggs" path="res://ezgif-split/frame_005_delay-0.1s.png" id="13_w2ihm"]
@@ -116,6 +117,16 @@
 [ext_resource type="Texture2D" uid="uid://c7mij8qyjuc7c" path="res://ezgif-split/frame_097_delay-0.1s.png" id="105_wmhsx"]
 [ext_resource type="Texture2D" uid="uid://bexh11i53sx6g" path="res://ezgif-split/frame_098_delay-0.1s.png" id="106_t7eyi"]
 [ext_resource type="Texture2D" uid="uid://qwmxhaesnj8f" path="res://ezgif-split/frame_099_delay-0.1s.png" id="107_0l6pq"]
+
+[sub_resource type="AudioStreamInteractive" id="AudioStreamInteractive_4i07h"]
+clip_count = 2
+clip_0/name = &"Level 1 Intro Tema Charla"
+clip_0/stream = ExtResource("3_o2mn7")
+clip_0/auto_advance = 1
+clip_0/next_clip = 1
+clip_1/name = &"Level 1 Loop Tema Charla"
+clip_1/stream = ExtResource("11_hspcs")
+clip_1/auto_advance = 0
 
 [sub_resource type="Resource" id="Resource_bff8r"]
 script = ExtResource("2_f6vhy")
@@ -526,7 +537,7 @@ alma_continued_dialogue = ExtResource("6_fpyds")
 correct_drink_dialogue = ExtResource("7_rnijl")
 wrong_drink_dialogue = ExtResource("8_drsg6")
 final_dialogue = ExtResource("9_61r3g")
-music = ExtResource("3_o2mn7")
+music = SubResource("AudioStreamInteractive_4i07h")
 correct_drink = SubResource("Resource_bff8r")
 level_data = SubResource("Resource_o2mn7")
 
