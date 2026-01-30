@@ -1,0 +1,21 @@
+[gd_scene load_steps=4 format=3 uid="uid://dbhwvh4108od5"]
+
+[ext_resource type="Script" uid="uid://cx2vah7xcupqo" path="res://src/scripts/minijuego/drink_recipes_big.gd" id="1_8xeqw"]
+[ext_resource type="Texture2D" uid="uid://4m3neouimd6h" path="res://_assets/art/_drink_recipes_big.png" id="1_yrng8"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8xeqw"]
+size = Vector2(536, 842)
+
+[node name="Drink_recipes_big" type="Node2D"]
+script = ExtResource("1_8xeqw")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_yrng8")
+
+[node name="Area2D" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+position = Vector2(-1, -12)
+shape = SubResource("RectangleShape2D_8xeqw")
+
+[connection signal="input_event" from="Area2D" to="." method="_on_area_2d_input_event"]
