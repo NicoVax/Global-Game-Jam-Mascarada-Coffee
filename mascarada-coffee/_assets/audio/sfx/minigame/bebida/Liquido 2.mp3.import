@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://81psb6vacgw2"
+path="res://.godot/imported/Liquido 2.mp3-d3789449f82aa5d1259d90dda891dead.mp3str"
+
+[deps]
+
+source_file="res://_assets/audio/sfx/minigame/bebida/Liquido 2.mp3"
+dest_files=["res://.godot/imported/Liquido 2.mp3-d3789449f82aa5d1259d90dda891dead.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
