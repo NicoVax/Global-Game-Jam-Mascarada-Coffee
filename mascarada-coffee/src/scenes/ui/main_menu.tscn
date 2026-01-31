@@ -1,4 +1,4 @@
-[gd_scene load_steps=14 format=3 uid="uid://kkxrnrwxbat8"]
+[gd_scene load_steps=17 format=3 uid="uid://kkxrnrwxbat8"]
 
 [ext_resource type="Script" uid="uid://db0cfxx56e330" path="res://src/scripts/ui/main_menu.gd" id="1_loxbe"]
 [ext_resource type="Texture2D" uid="uid://b1v35jne7i0bs" path="res://icon.svg" id="1_rwhmm"]
@@ -9,6 +9,8 @@
 [ext_resource type="PackedScene" uid="uid://byoae3175t3tc" path="res://src/scenes/ui/screen_fade.tscn" id="5_x2oeq"]
 [ext_resource type="FontFile" uid="uid://bhb83sl8oq67" path="res://_assets/fonts/Noto_Serif/NotoSerif-Regular.ttf" id="7_dd50b"]
 [ext_resource type="FontFile" uid="uid://1fj04lwua2gj" path="res://_assets/fonts/Playwrite_NZ_Basic/PlaywriteNZBasic-Regular.ttf" id="7_w4ql8"]
+[ext_resource type="AudioStream" uid="uid://ck0fa6e5vuq3t" path="res://_assets/audio/music/main_menu/menu_intro.mp3" id="10_s2t38"]
+[ext_resource type="AudioStream" uid="uid://dj0x4owkqgrub" path="res://_assets/audio/music/main_menu/menu_loop.mp3" id="11_tgi66"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_yl70w"]
 shader = ExtResource("2_yl70w")
@@ -25,6 +27,16 @@ font_size = 64
 [sub_resource type="LabelSettings" id="LabelSettings_dd50b"]
 font = ExtResource("7_w4ql8")
 font_size = 48
+
+[sub_resource type="AudioStreamInteractive" id="AudioStreamInteractive_kw0eb"]
+clip_count = 2
+clip_0/name = &"Menu Intro"
+clip_0/stream = ExtResource("10_s2t38")
+clip_0/auto_advance = 1
+clip_0/next_clip = 1
+clip_1/name = &"Menu Loop"
+clip_1/stream = ExtResource("11_tgi66")
+clip_1/auto_advance = 0
 
 [node name="MainMenu" type="Control"]
 layout_mode = 3
@@ -161,7 +173,7 @@ layout_mode = 2
 size_flags_horizontal = 4
 theme_override_fonts/font = ExtResource("7_dd50b")
 theme_override_font_sizes/font_size = 64
-text = "Music"
+text = "Música"
 label_settings = SubResource("LabelSettings_bpdy7")
 horizontal_alignment = 1
 vertical_alignment = 1
@@ -185,6 +197,40 @@ horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="SFXSlider" type="HSlider" parent="Options/MarginContainer/MarginContainer/GridContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+theme_override_constants/center_grabber = 16
+max_value = 1.0
+step = 0.05
+value = 1.0
+
+[node name="DialogueLabel" type="Label" parent="Options/MarginContainer/MarginContainer/GridContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+text = "Diálogos"
+label_settings = SubResource("LabelSettings_bpdy7")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="DialogueSlider" type="HSlider" parent="Options/MarginContainer/MarginContainer/GridContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+theme_override_constants/center_grabber = 16
+max_value = 1.0
+step = 0.05
+value = 1.0
+
+[node name="UILabel" type="Label" parent="Options/MarginContainer/MarginContainer/GridContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+text = "UI"
+label_settings = SubResource("LabelSettings_bpdy7")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="UISlider" type="HSlider" parent="Options/MarginContainer/MarginContainer/GridContainer"]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 4
@@ -309,11 +355,18 @@ text = "Volver al Menú"
 [node name="ScreenFade" parent="." instance=ExtResource("5_x2oeq")]
 layout_mode = 1
 
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
+stream = SubResource("AudioStreamInteractive_kw0eb")
+autoplay = true
+bus = &"Music"
+
 [connection signal="pressed" from="Main/MarginContainer/VBoxContainer/MarginContainer/VBoxContainer/PlayButton" to="." method="_on_play_button_pressed"]
 [connection signal="pressed" from="Main/MarginContainer/VBoxContainer/MarginContainer/VBoxContainer/OptionsButton" to="." method="_on_options_button_pressed"]
 [connection signal="pressed" from="Main/MarginContainer/VBoxContainer/MarginContainer/VBoxContainer/CreditsButton" to="." method="_on_credits_button_pressed"]
 [connection signal="pressed" from="Main/MarginContainer/VBoxContainer/MarginContainer/VBoxContainer/ExitButton" to="." method="_on_exit_button_pressed"]
 [connection signal="value_changed" from="Options/MarginContainer/MarginContainer/GridContainer/MusicSlider" to="Options" method="_on_music_slider_value_changed"]
 [connection signal="value_changed" from="Options/MarginContainer/MarginContainer/GridContainer/SFXSlider" to="Options" method="_on_sfx_slider_value_changed"]
+[connection signal="value_changed" from="Options/MarginContainer/MarginContainer/GridContainer/DialogueSlider" to="Options" method="_on_dialogue_slider_value_changed"]
+[connection signal="value_changed" from="Options/MarginContainer/MarginContainer/GridContainer/UISlider" to="Options" method="_on_ui_slider_value_changed"]
 [connection signal="pressed" from="Options/MarginContainer/BackMenu" to="Options" method="_on_back_menu_pressed"]
 [connection signal="pressed" from="Credits/MarginContainer/BackMenu2" to="Credits" method="_on_back_menu_2_pressed"]

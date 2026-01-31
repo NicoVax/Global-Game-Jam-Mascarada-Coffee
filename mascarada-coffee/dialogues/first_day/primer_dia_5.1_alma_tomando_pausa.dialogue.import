@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://b8fjv65cpb37y"
+path="res://.godot/imported/primer_dia_5.1_alma_tomando_pausa.dialogue-981e0f71f744bc7bcd633b9c5f0b6f99.tres"
+
+[deps]
+
+source_file="res://dialogues/first_day/primer_dia_5.1_alma_tomando_pausa.dialogue"
+dest_files=["res://.godot/imported/primer_dia_5.1_alma_tomando_pausa.dialogue-981e0f71f744bc7bcd633b9c5f0b6f99.tres"]
+
+[params]
+
+defaults=true

@@ -19,31 +19,9 @@ var ui_bus_volume: float = 0.0
 
 @onready var music_player := AudioStreamPlayer.new()
 
-#codigo crossfade
-@onready var music_a := AudioStreamPlayer.new()
-@onready var music_b := AudioStreamPlayer.new()
-
-var active_player: AudioStreamPlayer
-var inactive_player: AudioStreamPlayer
-
-var crossfade_tween: Tween
-
 func _ready():
 	add_child(music_player)
-	add_child(music_a)
-	add_child(music_b)
-	
 	music_player.bus = "Music"
-	music_a.bus = "Music"
-	music_b.bus = "Music"
-	
-	music_player.volume_db = 0.0
-	music_a.volume_db = 0.0
-	music_b.volume_db = -80.0
-	
-	active_player = music_a
-	inactive_player = music_b
-	
 	for i in sfx_player_count:
 		var p := AudioStreamPlayer.new()
 		p.bus = "SFX"
@@ -57,8 +35,7 @@ func play_music(stream: AudioStream, force_restart: bool = false):
 		return
 	if force_restart:
 		music_player.play()
-
-
+		
 func stop_music():
 	music_player.stop()
 
@@ -129,45 +106,3 @@ func get_volume(bus_name: String) -> float:
 	if index == -1:
 		return 1.0
 	return db_to_linear(AudioServer.get_bus_volume_db(index))
-
-func crossfade_to(
-	new_stream: AudioStream,
-	fade_time: float = 1.0
-) -> void:
-
-	if active_player.stream == new_stream:
-		return
-
-	if crossfade_tween:
-		crossfade_tween.kill()
-
-	inactive_player.stop()
-	inactive_player.stream = new_stream
-	inactive_player.volume_db = -80.0
-	inactive_player.play()
-
-	crossfade_tween = create_tween()
-
-	crossfade_tween.tween_property(
-		active_player,
-		"volume_db",
-		-80.0,
-		fade_time
-	)
-
-	crossfade_tween.tween_property(
-		inactive_player,
-		"volume_db",
-		0.0,
-		fade_time
-	)
-
-	crossfade_tween.finished.connect(func():
-		active_player.stop()
-		_swap_players()
-	)
-
-func _swap_players():
-	var temp := active_player
-	active_player = inactive_player
-	inactive_player = temp

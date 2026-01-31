@@ -8,8 +8,10 @@ class_name MainMenu
 @onready var screen_fade: Control = $ScreenFade
 @onready var background: CanvasLayer = $Background
 
+@onready var audio_stream_player: AudioStreamPlayer = $AudioStreamPlayer
 
 func _on_play_button_pressed() -> void:
+	audio_stream_player.stop()
 	screen_fade.transition_finished.connect(
 		func():
 			LevelManager.load_level(1),

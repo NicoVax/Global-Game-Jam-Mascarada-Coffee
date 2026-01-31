@@ -15,5 +15,5 @@ dest_files=["res://.godot/imported/level_1_intro_tema_charla.mp3-c8bb23fbcaf56b0
 loop=false
 loop_offset=0.0
 bpm=80.0
-beat_count=0
+beat_count=136
 bar_beats=4

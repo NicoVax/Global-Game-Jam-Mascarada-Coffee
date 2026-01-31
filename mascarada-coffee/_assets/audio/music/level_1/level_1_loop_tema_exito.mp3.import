@@ -15,5 +15,5 @@ dest_files=["res://.godot/imported/level_1_loop_tema_exito.mp3-dbdaa008ff2c69f6a
 loop=true
 loop_offset=0.0
 bpm=80.0
-beat_count=0
+beat_count=88
 bar_beats=4
