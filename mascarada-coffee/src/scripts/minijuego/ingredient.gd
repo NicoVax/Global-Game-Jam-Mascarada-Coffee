@@ -2,6 +2,7 @@ extends Node2D
 class_name Ingrediente
 
 @export var ingredient_sound : AudioStream
+@export var escalado: Vector2 = Vector2(0.2,0.2)
 @export var drink_id:int
 @export var drink_name:String
 @export var imagen: Texture2D:
@@ -33,6 +34,7 @@ func _actualizar_sprite_y_colision() -> void:
 		return
 		
 	sprite.texture = imagen
+	sprite.scale = escalado
 	await get_tree().process_frame
 	
 	# Obtener el tamaño real de la textura

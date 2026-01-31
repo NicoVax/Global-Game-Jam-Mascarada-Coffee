@@ -17,7 +17,7 @@ func _ready() -> void:
 func _init_new_coctail() -> void:
 	actual_coctail = Trago.new()
 	clean_ui()
-	habilitar_ingredientes()
+	habilitar_ingredientes_iniciales()
 	deshabilitar_boton_entregar()
 	
 
@@ -29,7 +29,10 @@ func _on_ingrediente_seleccionado(id: int, nombre: String) -> void:
 	ingredient_selected.emit()
 	if not actual_coctail.add_ingrediente(id, nombre):
 		return
-		
+	
+	if actual_coctail.get_cantidad() == 1:
+		habilitar_ingredientes()
+	
 	actualizar_ui()
 		
 	if actual_coctail.is_completo():
@@ -45,7 +48,7 @@ func _on_trago_completo() -> void:
 func limpiar_trago() -> void:
 	actual_coctail.reset()
 	clean_ui()
-	habilitar_ingredientes()
+	habilitar_ingredientes_iniciales()
 	deshabilitar_boton_entregar()
 
 func entregar_trago() -> void:
@@ -63,6 +66,9 @@ func entregar_trago() -> void:
 ## Habilita todos los ingredientes para que sean clickeables
 func habilitar_ingredientes() -> void:
 	ingredients.habilitar_todos()
+
+func habilitar_ingredientes_iniciales() -> void:
+	ingredients.habilitar_ingredientes_iniciales()
 
 ## Bloquea todos los ingredientes
 func bloquear_ingredientes() -> void:
