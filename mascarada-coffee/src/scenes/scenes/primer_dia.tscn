@@ -1,4 +1,4 @@
-[gd_scene load_steps=130 format=3 uid="uid://da60th8dtl6w0"]
+[gd_scene load_steps=131 format=3 uid="uid://da60th8dtl6w0"]
 
 [ext_resource type="Texture2D" uid="uid://dlljbchyxxuo6" path="res://_assets/art/cafe_prov.png" id="1_gq1js"]
 [ext_resource type="Script" uid="uid://cdmer3oqcj5ha" path="res://src/scripts/scenes/primer_dia.gd" id="1_hvo4p"]
@@ -26,6 +26,7 @@
 [ext_resource type="Texture2D" uid="uid://cnj3fpfi8nggs" path="res://_assets/effects/ezgif-split/frame_005_delay-0.1s.png" id="13_w2ihm"]
 [ext_resource type="Texture2D" uid="uid://chopcnntve3wv" path="res://_assets/effects/ezgif-split/frame_006_delay-0.1s.png" id="14_g6cnc"]
 [ext_resource type="Texture2D" uid="uid://dxx7wwbvii7k2" path="res://_assets/effects/ezgif-split/frame_007_delay-0.1s.png" id="15_wksqk"]
+[ext_resource type="FontFile" uid="uid://dcvupmvcn68sx" path="res://_assets/fonts/Noto_Serif/NotoSerif-Bold.ttf" id="16_drsg6"]
 [ext_resource type="Texture2D" uid="uid://c3jcv0e1fpmim" path="res://_assets/effects/ezgif-split/frame_008_delay-0.1s.png" id="16_pxoab"]
 [ext_resource type="Texture2D" uid="uid://d7e6r3oxcymt" path="res://_assets/effects/ezgif-split/frame_009_delay-0.1s.png" id="17_ht87q"]
 [ext_resource type="Texture2D" uid="uid://dpiney1bxp5vw" path="res://_assets/effects/ezgif-split/frame_010_delay-0.1s.png" id="18_hspcs"]
@@ -584,10 +585,13 @@ texture = ExtResource("2_bjgu6")
 position = Vector2(1915, -15)
 
 [node name="Ir a hacer trago" type="Button" parent="Fondo"]
-offset_left = 1603.9231
-offset_top = 909.77246
-offset_right = 1774.4231
-offset_bottom = 1002.77246
+custom_minimum_size = Vector2(300, 70)
+offset_left = 1460.0
+offset_top = 976.918
+offset_right = 1760.0
+offset_bottom = 1046.918
+theme_override_fonts/font = ExtResource("16_drsg6")
+theme_override_font_sizes/font_size = 40
 text = "Hacer Trago
 "
 
