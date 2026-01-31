@@ -219,7 +219,7 @@ func _input(event: InputEvent) -> void:
 		next(dialogue_line.next_id)
 
 func _on_responses_menu_response_selected(response: DialogueResponse) -> void:
-	var sonido = preload("uid://b2t236bqmwhf4")
+	var sonido = preload("res://_assets/audio/sfx/UI/UI_Boton_Confirmar.mp3")
 	AudioController.play_sfx(sonido,"UI")
 	next(response.next_id)
 
