@@ -26,14 +26,13 @@
 [ext_resource type="Texture2D" uid="uid://c883hhetqafxr" path="res://_assets/art/Hielo.png" id="9_rynp6"]
 [ext_resource type="Texture2D" uid="uid://c5hqj61qpmgfy" path="res://_assets/art/Vodka.png" id="10_fctxn"]
 [ext_resource type="Texture2D" uid="uid://cgyij3d7s1q3t" path="res://_assets/art/Cafe.png" id="13_0xp47"]
-[ext_resource type="PackedScene" uid="uid://b02gtxy6xnaul" path="res://src/scenes/minijuego/drink_recipes.tscn" id="14_hanw1"]
-[ext_resource type="PackedScene" uid="uid://dbhwvh4108od5" path="res://src/scenes/minijuego/drink_recipes_big.tscn" id="15_rynp6"]
+[ext_resource type="PackedScene" path="res://src/scenes/minijuego/drink_recipes.tscn" id="14_hanw1"]
+[ext_resource type="PackedScene" uid="uid://bswprasig0an1" path="res://src/scenes/minijuego/drink_recipes_big.tscn" id="15_rynp6"]
 [ext_resource type="Texture2D" uid="uid://bsu10yv0hvnue" path="res://_assets/art/Encendedor.png" id="16_302xy"]
 [ext_resource type="Texture2D" uid="uid://cj4xsfm3jvsev" path="res://_assets/art/Bidon de Nafta.png" id="17_x6kjh"]
 [ext_resource type="Texture2D" uid="uid://cum6je34qyh7h" path="res://_assets/art/Frasco de Polvo.png" id="18_fctho"]
 [ext_resource type="Texture2D" uid="uid://dsbs0jod0knmv" path="res://_assets/art/Orbe de Olvido.png" id="20_fpmlp"]
 [ext_resource type="Texture2D" uid="uid://bhivbr5ugm6mc" path="res://_assets/art/Nieve.png" id="28_fpmlp"]
-[ext_resource type="FontFile" uid="uid://dcvupmvcn68sx" path="res://_assets/fonts/Noto_Serif/NotoSerif-Bold.ttf" id="32_boryd"]
 
 [sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_65yhh"]
 streams_count = 4
@@ -82,6 +81,10 @@ stream_1/stream = ExtResource("7_0ujc4")
 stream_2/stream = ExtResource("8_3qxy1")
 stream_3/stream = ExtResource("6_65yhh")
 
+[sub_resource type="LabelSettings" id="LabelSettings_flx1p"]
+font_size = 30
+font_color = Color(0, 0, 0, 1)
+
 [sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_gbkwa"]
 streams_count = 4
 stream_0/stream = ExtResource("9_74kqp")
@@ -120,166 +123,185 @@ stream_2/stream = ExtResource("8_0ujc4")
 [node name="Minijuego" type="Node2D"]
 script = ExtResource("1_c0qpf")
 
-[node name="CanvasLayer" type="CanvasLayer" parent="."]
-
-[node name="Fondo" type="Sprite2D" parent="CanvasLayer"]
+[node name="Fondo" type="Sprite2D" parent="."]
 position = Vector2(964, 548)
 texture = ExtResource("2_ul5xp")
 
-[node name="MarginContainer" type="MarginContainer" parent="CanvasLayer"]
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-theme_override_constants/margin_left = 48
-theme_override_constants/margin_top = 48
-theme_override_constants/margin_right = 48
-theme_override_constants/margin_bottom = 48
-metadata/_edit_use_anchors_ = true
+[node name="ColorRect" type="ColorRect" parent="."]
+visible = false
+z_index = -2
+offset_right = 960.0
+offset_bottom = 1080.0
+mouse_filter = 2
 
-[node name="HBoxContainer" type="HBoxContainer" parent="CanvasLayer/MarginContainer"]
-layout_mode = 2
-size_flags_horizontal = 8
-size_flags_vertical = 8
-theme_override_constants/separation = 16
-
-[node name="Entrega" type="Button" parent="CanvasLayer/MarginContainer/HBoxContainer"]
-custom_minimum_size = Vector2(300, 60)
-layout_mode = 2
-size_flags_horizontal = 8
-size_flags_vertical = 8
-theme_override_fonts/font = ExtResource("32_boryd")
-theme_override_font_sizes/font_size = 48
-text = "Entregar"
-
-[node name="New_try" type="Button" parent="CanvasLayer/MarginContainer/HBoxContainer"]
-custom_minimum_size = Vector2(300, 70)
-layout_mode = 2
-size_flags_horizontal = 8
-size_flags_vertical = 8
-size_flags_stretch_ratio = 0.0
-theme_override_fonts/font = ExtResource("32_boryd")
-theme_override_font_sizes/font_size = 48
-text = "Reintentar"
-
-[node name="Ingredients" type="Node2D" parent="CanvasLayer"]
+[node name="Ingredients" type="Node2D" parent="."]
 script = ExtResource("2_g46x8")
 
-[node name="Alcoholic_drinks" type="Node2D" parent="CanvasLayer/Ingredients"]
+[node name="Alcoholic_drinks" type="Node2D" parent="Ingredients"]
 script = ExtResource("3_wd58g")
 
-[node name="Fernet" parent="CanvasLayer/Ingredients/Alcoholic_drinks" instance=ExtResource("4_8fdfx")]
+[node name="ColorRect" type="ColorRect" parent="Ingredients/Alcoholic_drinks"]
+visible = false
+z_index = -1
+offset_right = 960.0
+offset_bottom = 383.0
+mouse_filter = 2
+color = Color(0.99994427, 0.53262216, 0.4770221, 1)
+
+[node name="Fernet" parent="Ingredients/Alcoholic_drinks" instance=ExtResource("4_8fdfx")]
 position = Vector2(205, 240)
 ingredient_sound = SubResource("AudioStreamRandomizer_65yhh")
 drink_id = 1
 drink_name = "Fernet"
 imagen = ExtResource("6_gbkwa")
 
-[node name="Ron" parent="CanvasLayer/Ingredients/Alcoholic_drinks" instance=ExtResource("4_8fdfx")]
+[node name="Ron" parent="Ingredients/Alcoholic_drinks" instance=ExtResource("4_8fdfx")]
 position = Vector2(361, 242)
 ingredient_sound = SubResource("AudioStreamRandomizer_0ujc4")
 drink_id = 2
 drink_name = "Ron"
 imagen = ExtResource("7_dqeu8")
 
-[node name="Whisky" parent="CanvasLayer/Ingredients/Alcoholic_drinks" instance=ExtResource("4_8fdfx")]
+[node name="Whisky" parent="Ingredients/Alcoholic_drinks" instance=ExtResource("4_8fdfx")]
 position = Vector2(510, 241)
 ingredient_sound = SubResource("AudioStreamRandomizer_3qxy1")
 drink_id = 3
 drink_name = "Whisky"
 imagen = ExtResource("8_w6gkg")
 
-[node name="Tequila" parent="CanvasLayer/Ingredients/Alcoholic_drinks" instance=ExtResource("4_8fdfx")]
+[node name="Tequila" parent="Ingredients/Alcoholic_drinks" instance=ExtResource("4_8fdfx")]
 position = Vector2(208, 396)
 ingredient_sound = SubResource("AudioStreamRandomizer_74kqp")
 drink_id = 4
 drink_name = "Tequila"
 imagen = ExtResource("9_53naw")
 
-[node name="Vodka" parent="CanvasLayer/Ingredients/Alcoholic_drinks" instance=ExtResource("4_8fdfx")]
+[node name="Vodka" parent="Ingredients/Alcoholic_drinks" instance=ExtResource("4_8fdfx")]
 position = Vector2(394, 390)
 ingredient_sound = SubResource("AudioStreamRandomizer_0okdv")
 drink_id = 5
 drink_name = "Vodka"
 imagen = ExtResource("10_fctxn")
 
-[node name="Drinks" type="Node2D" parent="CanvasLayer/Ingredients"]
+[node name="Label" type="Label" parent="Ingredients/Alcoholic_drinks"]
+visible = false
+offset_right = 285.0
+offset_bottom = 42.0
+text = "Bebibas Alcoholicas"
+label_settings = SubResource("LabelSettings_flx1p")
+
+[node name="Drinks" type="Node2D" parent="Ingredients"]
 position = Vector2(0, 766)
 script = ExtResource("5_7x535")
 
-[node name="Gaseosa" parent="CanvasLayer/Ingredients/Drinks" instance=ExtResource("4_8fdfx")]
+[node name="ColorRect" type="ColorRect" parent="Ingredients/Drinks"]
+visible = false
+z_index = -1
+offset_right = 551.0
+offset_bottom = 314.0
+mouse_filter = 2
+color = Color(0.99985284, 0.33392486, 0.2852997, 1)
+
+[node name="Gaseosa" parent="Ingredients/Drinks" instance=ExtResource("4_8fdfx")]
 position = Vector2(1523, -334)
 ingredient_sound = SubResource("AudioStreamRandomizer_gbkwa")
 drink_id = 12
 drink_name = "Gaseosa"
 imagen = ExtResource("7_hanw1")
 
-[node name="Cafe" parent="CanvasLayer/Ingredients/Drinks" instance=ExtResource("4_8fdfx")]
+[node name="Cafe" parent="Ingredients/Drinks" instance=ExtResource("4_8fdfx")]
 position = Vector2(1555, -595)
 ingredient_sound = SubResource("AudioStreamRandomizer_dqeu8")
 drink_id = 13
 drink_name = "Cafe"
 imagen = ExtResource("13_0xp47")
 
-[node name="Jugo" parent="CanvasLayer/Ingredients/Drinks" instance=ExtResource("4_8fdfx")]
+[node name="Jugo" parent="Ingredients/Drinks" instance=ExtResource("4_8fdfx")]
 position = Vector2(1518, -188)
 ingredient_sound = SubResource("AudioStreamRandomizer_w6gkg")
 drink_id = 14
 drink_name = "Jugo"
 imagen = ExtResource("6_s3uup")
 
-[node name="Miscellaneous" type="Node2D" parent="CanvasLayer/Ingredients"]
+[node name="Label" type="Label" parent="Ingredients/Drinks"]
+visible = false
+offset_right = 337.0
+offset_bottom = 42.0
+text = "Bebibas No-Alcoholicas"
+label_settings = SubResource("LabelSettings_flx1p")
+
+[node name="Miscellaneous" type="Node2D" parent="Ingredients"]
 position = Vector2(0, 383)
 script = ExtResource("6_g46x8")
 
-[node name="Encendedor" parent="CanvasLayer/Ingredients/Miscellaneous" instance=ExtResource("4_8fdfx")]
+[node name="ColorRect" type="ColorRect" parent="Ingredients/Miscellaneous"]
+visible = false
+z_index = -1
+offset_right = 960.0
+offset_bottom = 383.0
+mouse_filter = 2
+color = Color(0.21917343, 0.66817695, 0.7070192, 1)
+
+[node name="Encendedor" parent="Ingredients/Miscellaneous" instance=ExtResource("4_8fdfx")]
 position = Vector2(337, 258)
 ingredient_sound = SubResource("AudioStreamRandomizer_53naw")
 drink_id = 6
 drink_name = "Encendedor"
 imagen = ExtResource("16_302xy")
 
-[node name="Bidon_Nafta" parent="CanvasLayer/Ingredients/Miscellaneous" instance=ExtResource("4_8fdfx")]
+[node name="Bidon_Nafta" parent="Ingredients/Miscellaneous" instance=ExtResource("4_8fdfx")]
 position = Vector2(233, 464)
 ingredient_sound = SubResource("AudioStreamRandomizer_fctxn")
 drink_id = 7
 drink_name = "Nafta"
 imagen = ExtResource("17_x6kjh")
 
-[node name="Frasco_polvo" parent="CanvasLayer/Ingredients/Miscellaneous" instance=ExtResource("4_8fdfx")]
+[node name="Frasco_polvo" parent="Ingredients/Miscellaneous" instance=ExtResource("4_8fdfx")]
 position = Vector2(660, 192)
 drink_id = 8
 drink_name = "Frasco_polvo"
 imagen = ExtResource("18_fctho")
 
-[node name="Hielo" parent="CanvasLayer/Ingredients/Miscellaneous" instance=ExtResource("4_8fdfx")]
+[node name="Hielo" parent="Ingredients/Miscellaneous" instance=ExtResource("4_8fdfx")]
 position = Vector2(1640, 306)
 ingredient_sound = SubResource("AudioStreamRandomizer_0xp47")
 drink_id = 9
 drink_name = "Hielo"
 imagen = ExtResource("9_rynp6")
 
-[node name="Nieve" parent="CanvasLayer/Ingredients/Miscellaneous" instance=ExtResource("4_8fdfx")]
+[node name="Nieve" parent="Ingredients/Miscellaneous" instance=ExtResource("4_8fdfx")]
 position = Vector2(1653, 138)
 drink_id = 10
 drink_name = "Nieve"
 imagen = ExtResource("28_fpmlp")
 
-[node name="Orbe_olvido" parent="CanvasLayer/Ingredients/Miscellaneous" instance=ExtResource("4_8fdfx")]
+[node name="Orbe_olvido" parent="Ingredients/Miscellaneous" instance=ExtResource("4_8fdfx")]
 position = Vector2(1302, 427)
 drink_id = 11
 drink_name = "Orbe_olvido"
 imagen = ExtResource("20_fpmlp")
 
-[node name="Drink_station" type="Node2D" parent="CanvasLayer"]
+[node name="Label" type="Label" parent="Ingredients/Miscellaneous"]
+visible = false
+offset_right = 337.0
+offset_bottom = 42.0
+text = "Miscelaneos"
+label_settings = SubResource("LabelSettings_flx1p")
+
+[node name="Drink_station" type="Node2D" parent="."]
 position = Vector2(550, 766)
 script = ExtResource("6_of52y")
 
-[node name="Shaker" parent="CanvasLayer/Drink_station" instance=ExtResource("7_d5yvv")]
+[node name="ColorRect" type="ColorRect" parent="Drink_station"]
+visible = false
+offset_right = 410.0
+offset_bottom = 314.0
+color = Color(9.024516e-08, 0.35962066, 0.040591933, 1)
+
+[node name="Shaker" parent="Drink_station" instance=ExtResource("7_d5yvv")]
 position = Vector2(418, -13)
 
-[node name="Coctail_ingredients" type="VBoxContainer" parent="CanvasLayer/Drink_station"]
+[node name="Coctail_ingredients" type="VBoxContainer" parent="Drink_station"]
 offset_left = -199.37056
 offset_top = -89.35632
 offset_right = -75.37056
@@ -287,28 +309,42 @@ offset_bottom = 222.64368
 rotation = -0.2617994
 alignment = 1
 
-[node name="Label" type="Label" parent="CanvasLayer/Drink_station/Coctail_ingredients"]
+[node name="Label" type="Label" parent="Drink_station/Coctail_ingredients"]
 layout_mode = 2
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 text = "Bidon de Nafta"
 
-[node name="Label2" type="Label" parent="CanvasLayer/Drink_station/Coctail_ingredients"]
+[node name="Label2" type="Label" parent="Drink_station/Coctail_ingredients"]
 layout_mode = 2
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 text = "Orbe del olvido"
 
-[node name="Label3" type="Label" parent="CanvasLayer/Drink_station/Coctail_ingredients"]
+[node name="Label3" type="Label" parent="Drink_station/Coctail_ingredients"]
 layout_mode = 2
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 text = "Jose"
 
-[node name="Drink_recipes_small" parent="CanvasLayer" instance=ExtResource("14_hanw1")]
+[node name="Entrega" type="Button" parent="Drink_station"]
+offset_left = 1098.0
+offset_top = 221.0
+offset_right = 1197.0
+offset_bottom = 275.0
+text = "Entregar"
+
+[node name="New_try" type="Button" parent="Drink_station"]
+offset_left = 1228.0
+offset_top = 222.0
+offset_right = 1327.0
+offset_bottom = 277.0
+text = "Reintentar"
+
+[node name="Drink_recipes_small" parent="." instance=ExtResource("14_hanw1")]
 position = Vector2(1189, 170)
 
-[node name="Drink_recipes_big" parent="CanvasLayer" instance=ExtResource("15_rynp6")]
+[node name="Drink_recipes_big" parent="." instance=ExtResource("15_rynp6")]
 position = Vector2(1032, 1567)
 
-[connection signal="pressed" from="CanvasLayer/MarginContainer/HBoxContainer/Entrega" to="." method="_on_entrega_pressed"]
-[connection signal="pressed" from="CanvasLayer/MarginContainer/HBoxContainer/New_try" to="." method="_on_new_try_pressed"]
-[connection signal="show_recipes" from="CanvasLayer/Drink_recipes_small" to="CanvasLayer/Drink_recipes_big" method="_on_drink_recipes_small_show_recipes"]
-[connection signal="hide_recipes" from="CanvasLayer/Drink_recipes_big" to="CanvasLayer/Drink_recipes_small" method="_on_drink_recipes_big_hide_recipes"]
+[connection signal="pressed" from="Drink_station/Entrega" to="." method="_on_entrega_pressed"]
+[connection signal="pressed" from="Drink_station/New_try" to="." method="_on_new_try_pressed"]
+[connection signal="show_recipes" from="Drink_recipes_small" to="Drink_recipes_big" method="_on_drink_recipes_small_show_recipes"]
+[connection signal="hide_recipes" from="Drink_recipes_big" to="Drink_recipes_small" method="_on_drink_recipes_big_hide_recipes"]

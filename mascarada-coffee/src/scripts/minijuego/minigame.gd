@@ -1,8 +1,7 @@
 extends Node2D
 
-@onready var ingredients: Node2D = $CanvasLayer/Ingredients
-@onready var drink_station: Node2D = $CanvasLayer/Drink_station
-
+@onready var ingredients: Node2D = $Ingredients
+@onready var drink_station: Node = $Drink_station
 var actual_coctail: Trago
 
 signal served_coctail(trago: Trago)
