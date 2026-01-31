@@ -6,7 +6,7 @@ signal transition_finished
 @onready var label: Label = $CanvasLayer/Label
 
 var fade_time := 1.0
-var hold_time := 1.0
+var hold_time := 4.5
 
 var day_1 : String = "Día 1"
 var day_2 : String = "Día 2"
@@ -18,6 +18,8 @@ func _ready():
 	label.modulate.a = 0
 
 func play_day_transition(day_text: String):
+	var sonido = preload("res://_assets/audio/sfx/inicio_dia_1.mp3")
+	AudioController.play_sfx(sonido,"SFX")
 	label.text = day_text
 	background.visible = true
 	label.modulate.a = 0
