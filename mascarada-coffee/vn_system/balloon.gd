@@ -2,6 +2,7 @@ extends CanvasLayer
 class_name DialogueBalloon
 ## A basic dialogue balloon for use with Dialogue Manager.
 
+@onready var dialogue_sound: AudioStreamPlayer = $DialogueSound
 
 ## The dialogue resource
 @export var dialogue_resource: DialogueResource
@@ -223,5 +224,10 @@ func _on_responses_menu_response_selected(response: DialogueResponse) -> void:
 	AudioController.play_sfx(sonido,"UI")
 	next(response.next_id)
 
+func _on_dialogue_label_spoke(letter: String, letter_index: int, speed: float) -> void:
+	if not letter in ["."," "]:
+		dialogue_sound.pitch_scale = randf_range(0.9,1.1)
+		dialogue_sound.bus = "Dialogue"
+		dialogue_sound.play()
 
 #endregion

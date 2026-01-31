@@ -1,9 +1,10 @@
-[gd_scene load_steps=11 format=3 uid="uid://bvgoq2nsc4laf"]
+[gd_scene load_steps=13 format=3 uid="uid://bvgoq2nsc4laf"]
 
 [ext_resource type="Script" uid="uid://csajbhck1wy4f" path="res://vn_system/balloon.gd" id="1_36de5"]
 [ext_resource type="PackedScene" uid="uid://ckvgyvclnwggo" path="res://addons/dialogue_manager/dialogue_label.tscn" id="2_a8ve6"]
 [ext_resource type="FontFile" uid="uid://bhb83sl8oq67" path="res://_assets/fonts/Noto_Serif/NotoSerif-Regular.ttf" id="2_icmes"]
 [ext_resource type="Script" uid="uid://bb52rsfwhkxbn" path="res://addons/dialogue_manager/dialogue_responses_menu.gd" id="3_72ixx"]
+[ext_resource type="AudioStream" uid="uid://pb3n3jenwx8n" path="res://_assets/audio/sfx/dialogue/dialogue-002.mp3" id="5_icmes"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_fgj0i"]
 content_margin_left = 0.0
@@ -66,6 +67,10 @@ corner_radius_top_right = 3
 corner_radius_bottom_right = 3
 corner_radius_bottom_left = 3
 corner_detail = 5
+
+[sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_cm583"]
+streams_count = 1
+stream_0/stream = ExtResource("5_icmes")
 
 [node name="Dialogue_Balloon" type="CanvasLayer"]
 layer = 100
@@ -181,6 +186,10 @@ text = "Response example"
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
 unique_name_in_owner = true
 
+[node name="DialogueSound" type="AudioStreamPlayer" parent="."]
+stream = SubResource("AudioStreamRandomizer_cm583")
+
 [connection signal="gui_input" from="Balloon" to="." method="_on_balloon_gui_input"]
 [connection signal="gui_input" from="Balloon/MarginContainer/VBoxContainer/PanelContainer2" to="." method="_on_balloon_gui_input"]
+[connection signal="spoke" from="Balloon/MarginContainer/VBoxContainer/PanelContainer2/PanelContainer/MarginContainer/HBoxContainer/VBoxContainer/DialogueLabel" to="." method="_on_dialogue_label_spoke"]
 [connection signal="response_selected" from="Balloon/MarginContainer/VBoxContainer/PanelContainer/ResponsesMenu" to="." method="_on_responses_menu_response_selected"]
