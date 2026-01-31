@@ -41,7 +41,7 @@ Mujer de la Media Mascara: Al final no somos tan distintos, ¿no crees?
 	Mujer de la Media Mascara: …
 	Mujer de la Media Mascara: Mentira ajaja.
 	Mujer de la Media Mascara: Me refería a que ambos estamos diseñados para existir, viste. No voy a ponerme filosófica ahora.
-- Mis receptores de temperatura no son los que eran antes,\n ¿podría contarme sobre el clima allá afuera?
+- Mis receptores de temperatura no son los que eran antes,\n ¿hace frio allá afuera?
 	set locals.preguntaste_si_hace_frio = true
 	Mujer de la Media Mascara: Un poco, creo.
 	Mujer de la Media Mascara: …¿o no? No.
@@ -113,7 +113,7 @@ Mujer de la Media Mascara: ...
 
 ~ quintas_preguntas
 Mujer de la Media Mascara: ...
-- ¿Cómo se siente el frío estando vivo? vivo
+- ¿Cómo se siente el frío estando vivo?
 	set locals.preguntaste_como_se_siente_frio = true
 	Mujer de la Media Mascara: Como una canción de amor sin remitente.
 	Mujer de la Media Mascara: Como una noche oscura sin un compañero tibio al lado tuyo.
