@@ -1,9 +1,9 @@
 extends Node2D
 class_name Ingrediente
 
+@export var ingredient_sound : AudioStream
 @export var drink_id:int
 @export var drink_name:String
-@export var audio_list: Array = []
 @export var imagen: Texture2D:
 	set(value):
 		imagen = value
@@ -13,7 +13,6 @@ class_name Ingrediente
 @onready var sprite: Sprite2D = $Sprite2D
 @onready var area: Area2D = $Area2D
 @onready var collision: CollisionShape2D = $Area2D/CollisionShape2D
-@onready var audio_stream_player_2d: AudioStreamPlayer2D = $AudioStreamPlayer2D
 
 
 var origen: Vector2
@@ -89,17 +88,9 @@ func _on_area_2d_mouse_exited() -> void:
 #endregion
 
 #region Audio
-
-func _random_container():
-	var audio = audio_list.pick_random()
-	audio_stream_player_2d.stream = audio
 	
 func reproducirAudio() -> void:
-	if audio_list.size() > 0 :
-		_random_container()
-		audio_stream_player_2d.play()
-	else:
-		print("Falto agregar audios")
+	AudioController.play_sfx(ingredient_sound)
 
 #endregion
 
