@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dpqbac7vtsclw"
-path="res://.godot/imported/pixilart-drawing.png-2ad12ae2cb3ff22b7a3dc7a4cec055fe.ctex"
+uid="uid://c5hqj61qpmgfy"
+path="res://.godot/imported/Vodka.png-4e7cba8364a681a886ce84196f6d67fd.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://_assets/art/pixilart-drawing.png"
-dest_files=["res://.godot/imported/pixilart-drawing.png-2ad12ae2cb3ff22b7a3dc7a4cec055fe.ctex"]
+source_file="res://_assets/art/minigame/Vodka.png"
+dest_files=["res://.godot/imported/Vodka.png-4e7cba8364a681a886ce84196f6d67fd.ctex"]
 
 [params]
 

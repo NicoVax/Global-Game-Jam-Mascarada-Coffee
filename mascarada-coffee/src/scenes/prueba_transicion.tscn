@@ -1,8 +1,8 @@
 [gd_scene load_steps=111 format=3 uid="uid://frl6ddc121xc"]
 
-[ext_resource type="Script" path="res://src/scenes/prueba_transicion.gd" id="1_c3ole"]
-[ext_resource type="Texture2D" uid="uid://dlljbchyxxuo6" path="res://_assets/art/cafe_prov.png" id="2_6smhe"]
-[ext_resource type="Texture2D" uid="uid://c7blf6gcu8qyl" path="res://_assets/art/Gotica_Boceto_Sin_Fondo.png" id="3_c22ak"]
+[ext_resource type="Script" uid="uid://d15rnlq7erq3k" path="res://src/scenes/prueba_transicion.gd" id="1_c3ole"]
+[ext_resource type="Texture2D" uid="uid://dlljbchyxxuo6" path="res://_assets/art/background/cafe_prov.png" id="2_6smhe"]
+[ext_resource type="Texture2D" uid="uid://c7blf6gcu8qyl" path="res://_assets/art/npc/Gotica_Boceto_Sin_Fondo.png" id="3_c22ak"]
 [ext_resource type="PackedScene" uid="uid://cfqt0512ubay6" path="res://src/scenes/scenes/minigame.tscn" id="4_i4xxi"]
 [ext_resource type="Texture2D" uid="uid://dq1lg7dbvky5p" path="res://_assets/effects/ezgif-split/frame_000_delay-0.1s.png" id="5_mebwv"]
 [ext_resource type="Texture2D" uid="uid://13sr11vndrxp" path="res://_assets/effects/ezgif-split/frame_001_delay-0.1s.png" id="6_kymem"]

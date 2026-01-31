@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://jpf0gwibsssf"
-path="res://.godot/imported/Ron.png-d2b6c74685b1e38c575900e312251f7b.ctex"
+uid="uid://b228e7skl6kt0"
+path="res://.godot/imported/Fernet.png-cec2d06d9b7ae02541750db0670708a9.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://_assets/art/Ron.png"
-dest_files=["res://.godot/imported/Ron.png-d2b6c74685b1e38c575900e312251f7b.ctex"]
+source_file="res://_assets/art/minigame/Fernet.png"
+dest_files=["res://.godot/imported/Fernet.png-cec2d06d9b7ae02541750db0670708a9.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://4m3neouimd6h"
-path="res://.godot/imported/_drink_recipes_big.png-e0cd79780da92890bc5d55ebb89591bf.ctex"
+uid="uid://cj4xsfm3jvsev"
+path="res://.godot/imported/Bidon de Nafta.png-9718e327f6271a859b764387fd14ed0d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://_assets/art/_drink_recipes_big.png"
-dest_files=["res://.godot/imported/_drink_recipes_big.png-e0cd79780da92890bc5d55ebb89591bf.ctex"]
+source_file="res://_assets/art/minigame/Bidon de Nafta.png"
+dest_files=["res://.godot/imported/Bidon de Nafta.png-9718e327f6271a859b764387fd14ed0d.ctex"]
 
 [params]
 

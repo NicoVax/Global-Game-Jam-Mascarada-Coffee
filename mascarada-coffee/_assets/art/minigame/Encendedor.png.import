@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c4gpox58yscoc"
-path="res://.godot/imported/Jugo.png-f53b6f50bdbd4e3309813169490499c1.ctex"
+uid="uid://bsu10yv0hvnue"
+path="res://.godot/imported/Encendedor.png-dd080a9485930e10dfe3f6516c723127.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://_assets/art/Jugo.png"
-dest_files=["res://.godot/imported/Jugo.png-f53b6f50bdbd4e3309813169490499c1.ctex"]
+source_file="res://_assets/art/minigame/Encendedor.png"
+dest_files=["res://.godot/imported/Encendedor.png-dd080a9485930e10dfe3f6516c723127.ctex"]
 
 [params]
 

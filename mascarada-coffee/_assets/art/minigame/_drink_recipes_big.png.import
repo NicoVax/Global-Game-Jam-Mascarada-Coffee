@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cdyaup3rt7ado"
-path="res://.godot/imported/_drink_recipes.png-5bfea9cd4058db1e2703fc7c55cadecf.ctex"
+uid="uid://4m3neouimd6h"
+path="res://.godot/imported/_drink_recipes_big.png-0addc607a2533812366e8bd5f401330c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://_assets/art/_drink_recipes.png"
-dest_files=["res://.godot/imported/_drink_recipes.png-5bfea9cd4058db1e2703fc7c55cadecf.ctex"]
+source_file="res://_assets/art/minigame/_drink_recipes_big.png"
+dest_files=["res://.godot/imported/_drink_recipes_big.png-0addc607a2533812366e8bd5f401330c.ctex"]
 
 [params]
 

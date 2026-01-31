@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://qqbxf5226uwb"
-path="res://.godot/imported/_milk.png-f5aed8b85b1bb87a44772f139bc6718a.ctex"
+uid="uid://bhvuy5ci0juk5"
+path="res://.godot/imported/inspectora.png-66291d5382fc5007cc1d47794df1aa8f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://_assets/art/_milk.png"
-dest_files=["res://.godot/imported/_milk.png-f5aed8b85b1bb87a44772f139bc6718a.ctex"]
+source_file="res://_assets/art/npc/inspectora.png"
+dest_files=["res://.godot/imported/inspectora.png-66291d5382fc5007cc1d47794df1aa8f.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c5wxh342ihtd4"
-path="res://.godot/imported/arrow-pointing-to-right.png-2ea979c71a4c2304dea193efdd7d2389.ctex"
+uid="uid://dsbs0jod0knmv"
+path="res://.godot/imported/Orbe de Olvido.png-907a0cf9af07454241dde7be5adefbf9.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://_assets/art/arrow-pointing-to-right.png"
-dest_files=["res://.godot/imported/arrow-pointing-to-right.png-2ea979c71a4c2304dea193efdd7d2389.ctex"]
+source_file="res://_assets/art/minigame/Orbe de Olvido.png"
+dest_files=["res://.godot/imported/Orbe de Olvido.png-907a0cf9af07454241dde7be5adefbf9.ctex"]
 
 [params]
 
