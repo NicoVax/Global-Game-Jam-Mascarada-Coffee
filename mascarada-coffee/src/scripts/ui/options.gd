@@ -8,6 +8,8 @@ extends CanvasLayer
 @onready var dialogue_slider: HSlider = $MarginContainer/MarginContainer/GridContainer/DialogueSlider
 @onready var ui_slider: HSlider = $MarginContainer/MarginContainer/GridContainer/UISlider
 
+const UI_BOTON_DENEGAR = preload("res://_assets/audio/sfx/UI/UI_Boton_Denegar.mp3")
+
 func _ready():
 	music_slider.value = AudioController.get_volume("Music")
 	sfx_slider.value = AudioController.get_volume("SFX")
@@ -27,5 +29,6 @@ func _on_ui_slider_value_changed(value: float) -> void:
 	AudioController.set_ui_volume(value)
 
 func _on_back_menu_pressed() -> void:
+	AudioController.play_sfx(UI_BOTON_DENEGAR, "UI")
 	main.show()
 	options.hide()
