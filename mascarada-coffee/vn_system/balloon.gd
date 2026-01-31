@@ -219,8 +219,8 @@ func _input(event: InputEvent) -> void:
 		next(dialogue_line.next_id)
 
 func _on_responses_menu_response_selected(response: DialogueResponse) -> void:
-	var sonido = preload("uid://ck3fks4b7glvn")
-	AudioController.play_sfx(sonido,"SFX")
+	var sonido = preload("uid://di3bb6bncenis")
+	AudioController.play_sfx(sonido,"UI")
 	next(response.next_id)
 
 
