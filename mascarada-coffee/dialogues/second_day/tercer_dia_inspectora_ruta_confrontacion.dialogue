@@ -1,0 +1,30 @@
+~ start
+
+Inspectora Amalia: Te veo… distinto, ¿a que se debe esto H1GG5? 
+Inspectora Amalia: Aquella joven te garabateó todo, limpiate.
+- “Me temo que debo negarme a cumplir su orden Inspectora
+
+Inspectora Amalia: ¿Uh? ¿Que dijiste? ¿Que te estas negando? 
+Inspectora Amalia: ¿Desde cuando los robots se niegan a cumplir ordenes?
+Inspectora Amalia: Dale limpiate, que luego haces quedar mal al local.
+- “Me niego”
+
+Inspectora Amalia: El robot ahora se niega, ¿sabes lo que pasa con los robots que se niegan a seguir ordenes? ¿no?
+- "No soy un robot, tampoco soy humano… pero soy un ser sintiente, tengo derecho a decidir sobre mi mismo”
+
+Inspectora Amalia: Ibamos bien, Higgs, ¿por qué tenias que fallar ahora? 
+Inspectora Amalia: ¿Sabes lo que me va a costar ocultarte de los accionistas?
+- “Puedo vivir y demostrarle a estos accionistas que puedo ser más que un robot”
+
+IInspectora Amalia: No, no es el problema que sientas. 
+Inspectora Amalia: El problema es que sientas y esto solo genere perdidas a los accionistas, para ellos solo perder un centavo es la ruina para todos. 
+Inspectora Amalia: No podemos contra ellos mientra tengamos sentimientos.
+
+- “Algo que aprendí, Inspectora, es que se puede sentir y brindar un buen servicio, uno dirigido al cliente. Si uno no es bueno con sus clientes, ¿como podemos esperar que algo nos salga bien? Si entiendo que estos días fueron dificiles, nací hace relativamente poco.\nPero aún asi, creo que puedo demostrar que es lo mejor para todos”
+
+Inspectora Amalia: Higgs… entiendo lo que queres decir… 
+La inspectora piensa con su mano en la barbilla, esta siendo desafiada por las circunstancias y por si misma 
+Inspectora Amalia: Deberia cumplir mi trabajo, pero primero quiero ver como cumplis con el tuyo. Quiero que me sirvas algo, el sabor del ultimo trago que tome… me hizo pensar algunas cosas.
+
+do drink_requested.emit()
+=> END

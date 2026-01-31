@@ -1,0 +1,11 @@
+~ start
+Inspectora Amalia: Buenos días, H1GG5. ¿Alguna novedad?
+- "¿Que hace tan temprano acá?"
+	Vine temprano, quiero ver como servis y tratas a los clientes
+	Inspectora Amalia: La inspectora se prende un cigarrillo y lo gira alrededor de la cara del automata.
+- "Sin novedades, señora"
+	Inspectora Amalia: Perfecto, es lo que queria escuchar. Este lugar es muy bonito como para tirarlo abajo, ¿no te parece?
+	- "Ya lo creo, señora. Este lugar es acogedor"
+		Inspectora Amalia: Me alegro que estemos en sintonía
+
+=> END

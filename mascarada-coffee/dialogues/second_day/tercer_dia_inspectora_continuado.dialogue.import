@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://ddu7xh3kq0ght"
+path="res://.godot/imported/tercer_dia_inspectora_continuado.dialogue-b444a9f0b190353715ef76c48030f315.tres"
+
+[deps]
+
+source_file="res://dialogues/second_day/tercer_dia_inspectora_continuado.dialogue"
+dest_files=["res://.godot/imported/tercer_dia_inspectora_continuado.dialogue-b444a9f0b190353715ef76c48030f315.tres"]
+
+[params]
+
+defaults=true
