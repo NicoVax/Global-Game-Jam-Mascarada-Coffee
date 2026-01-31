@@ -1,10 +1,13 @@
-[gd_scene load_steps=13 format=3 uid="uid://bvgoq2nsc4laf"]
+[gd_scene load_steps=16 format=3 uid="uid://bvgoq2nsc4laf"]
 
 [ext_resource type="Script" uid="uid://csajbhck1wy4f" path="res://vn_system/balloon.gd" id="1_36de5"]
 [ext_resource type="PackedScene" uid="uid://ckvgyvclnwggo" path="res://addons/dialogue_manager/dialogue_label.tscn" id="2_a8ve6"]
 [ext_resource type="FontFile" uid="uid://bhb83sl8oq67" path="res://_assets/fonts/Noto_Serif/NotoSerif-Regular.ttf" id="2_icmes"]
 [ext_resource type="Script" uid="uid://bb52rsfwhkxbn" path="res://addons/dialogue_manager/dialogue_responses_menu.gd" id="3_72ixx"]
+[ext_resource type="FontFile" uid="uid://dcvupmvcn68sx" path="res://_assets/fonts/Noto_Serif/NotoSerif-Bold.ttf" id="4_ggflb"]
 [ext_resource type="AudioStream" uid="uid://pb3n3jenwx8n" path="res://_assets/audio/sfx/dialogue/dialogue-002.mp3" id="5_icmes"]
+[ext_resource type="FontFile" uid="uid://5op7yh7bn55p" path="res://_assets/fonts/Noto_Serif/NotoSerif-BoldItalic.ttf" id="5_vhtrh"]
+[ext_resource type="FontFile" uid="uid://bmgbiq5qpc5ky" path="res://_assets/fonts/Noto_Serif/NotoSerif-Italic.ttf" id="6_vhtrh"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_fgj0i"]
 content_margin_left = 0.0
@@ -145,7 +148,13 @@ unique_name_in_owner = true
 layout_mode = 2
 size_flags_vertical = 3
 theme_override_fonts/normal_font = ExtResource("2_icmes")
+theme_override_fonts/bold_font = ExtResource("4_ggflb")
+theme_override_fonts/bold_italics_font = ExtResource("5_vhtrh")
+theme_override_fonts/italics_font = ExtResource("6_vhtrh")
 theme_override_font_sizes/normal_font_size = 40
+theme_override_font_sizes/bold_font_size = 40
+theme_override_font_sizes/bold_italics_font_size = 40
+theme_override_font_sizes/italics_font_size = 40
 text = "Dialogue..."
 
 [node name="Control" type="Control" parent="Balloon/MarginContainer/VBoxContainer/PanelContainer2/PanelContainer/MarginContainer/HBoxContainer"]
