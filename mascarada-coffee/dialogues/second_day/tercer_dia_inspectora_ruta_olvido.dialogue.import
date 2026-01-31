@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://b6nddvbywvxbc"
+path="res://.godot/imported/tercer_dia_inspectora_ruta_olvido.dialogue-61d5aab0a379e15449613dc65a030811.tres"
+
+[deps]
+
+source_file="res://dialogues/second_day/tercer_dia_inspectora_ruta_olvido.dialogue"
+dest_files=["res://.godot/imported/tercer_dia_inspectora_ruta_olvido.dialogue-61d5aab0a379e15449613dc65a030811.tres"]
+
+[params]
+
+defaults=true

@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://c8mfbbdj46lel"
+path="res://.godot/imported/tercer_dia_inspectora_ruta_confrontacion.dialogue-a1449b4528d60d02f3d7af584c721209.tres"
+
+[deps]
+
+source_file="res://dialogues/second_day/tercer_dia_inspectora_ruta_confrontacion.dialogue"
+dest_files=["res://.godot/imported/tercer_dia_inspectora_ruta_confrontacion.dialogue-a1449b4528d60d02f3d7af584c721209.tres"]
+
+[params]
+
+defaults=true

@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://dag2xv7jc7y7c"
+path="res://.godot/imported/segundo_dia_inspectora_entrada.dialogue-e6999a091debd0a1e3cebf898a66443e.tres"
+
+[deps]
+
+source_file="res://dialogues/second_day/segundo_dia_inspectora_entrada.dialogue"
+dest_files=["res://.godot/imported/segundo_dia_inspectora_entrada.dialogue-e6999a091debd0a1e3cebf898a66443e.tres"]
+
+[params]
+
+defaults=true
