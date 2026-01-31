@@ -3,7 +3,7 @@ extends Node2D
 var origen = Vector2(1010.0,1578.0)
 var destino = Vector2(1004.0,552.0)
 var velocidad := 1600.0
-
+var animacion_en_proceso := false
 
 @onready var sprite_2d: Sprite2D = $Sprite2D
 signal hide_recipes()
@@ -14,11 +14,20 @@ func _ready():
 
 
 func mover(des):
+	if animacion_en_proceso:
+		return
+
+	animacion_en_proceso = true
+
 	var distancia := position.distance_to(des)
 	var duracion := distancia / velocidad
+
 	var tween := create_tween()
 	tween.tween_property(self, "position", des, duracion)
-	tween.finished.connect(_al_llegar)
+	tween.finished.connect(func():
+		animacion_en_proceso = false
+		_al_llegar()
+	)
 
 
 func _on_drink_recipes_small_show_recipes() -> void:

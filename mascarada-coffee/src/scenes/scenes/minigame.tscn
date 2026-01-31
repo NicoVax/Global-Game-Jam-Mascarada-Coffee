@@ -14,7 +14,7 @@
 [ext_resource type="Texture2D" uid="uid://c883hhetqafxr" path="res://_assets/art/_ice.png" id="9_rynp6"]
 [ext_resource type="Texture2D" uid="uid://qqbxf5226uwb" path="res://_assets/art/_milk.png" id="10_sh7h6"]
 [ext_resource type="PackedScene" path="res://src/scenes/minijuego/drink_recipes.tscn" id="14_hanw1"]
-[ext_resource type="PackedScene" path="res://src/scenes/minijuego/drink_recipes_big.tscn" id="15_rynp6"]
+[ext_resource type="PackedScene" uid="uid://bswprasig0an1" path="res://src/scenes/minijuego/drink_recipes_big.tscn" id="15_rynp6"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_flx1p"]
 font_size = 30
@@ -191,22 +191,26 @@ color = Color(9.024516e-08, 0.35962066, 0.040591933, 1)
 position = Vector2(418, -13)
 
 [node name="Coctail_ingredients" type="VBoxContainer" parent="Drink_station"]
-offset_left = -152.0
-offset_top = -100.0
-offset_right = -28.0
-offset_bottom = 212.0
+offset_left = -199.37056
+offset_top = -89.35632
+offset_right = -75.37056
+offset_bottom = 222.64368
+rotation = -0.2617994
 alignment = 1
 
 [node name="Label" type="Label" parent="Drink_station/Coctail_ingredients"]
 layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
 text = "Bidon de Nafta"
 
 [node name="Label2" type="Label" parent="Drink_station/Coctail_ingredients"]
 layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
 text = "Orbe del olvido"
 
 [node name="Label3" type="Label" parent="Drink_station/Coctail_ingredients"]
 layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
 text = "Jose"
 
 [node name="Entrega" type="Button" parent="Drink_station"]

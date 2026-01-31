@@ -16,10 +16,14 @@ class_name Ingrediente
 @onready var audio_stream_player_2d: AudioStreamPlayer2D = $AudioStreamPlayer2D
 
 
+var velocidad: float = 1800.0
+var animation_in_progress: bool = false
+
 signal ingrediente_seleccionado(drink_id,drink_name)
 var activo: bool = true
 
 func _ready() -> void:
+	origen = global_position
 	_actualizar_sprite_y_colision()
 
 #region Visuales Imagen
@@ -61,9 +65,9 @@ func _on_area_2d_input_event(_viewport, event: InputEvent, _shape_idx) -> void:
 	if not activo:
 		return
 	
-	if event is InputEventMouseButton and event.pressed and event.button_index == MOUSE_BUTTON_LEFT:
+	if event is InputEventMouseButton and event.pressed and event.button_index == MOUSE_BUTTON_LEFT and !animation_in_progress:
 		emit_signal("ingrediente_seleccionado",drink_id,drink_name)
-		reproducirAudio()
+		mover()
 		print("mouse hizo click")
 
 
@@ -97,3 +101,35 @@ func reproducirAudio() -> void:
 		print("Falto agregar audios")
 
 #endregion
+
+func mover() -> void:
+	animation_in_progress = true
+	var destino := Vector2(840.0, 570.0)
+
+	var rotacion_origen: float = rotation
+
+	var distancia: float = global_position.distance_to(destino)
+	var duracion: float = distancia / velocidad
+
+	var tween := create_tween()
+	tween.tween_property(self, "global_position", destino, duracion)
+	await tween.finished
+
+	tween = create_tween()
+	tween.tween_property(self, "rotation", rotacion_origen + PI / 2, 0.1)
+	await tween.finished
+
+	reproducirAudio()
+
+	tween = create_tween()
+	tween.tween_property(self, "rotation", rotacion_origen, 0.1)
+	await tween.finished
+
+	
+	distancia = global_position.distance_to(origen)
+	duracion = distancia / velocidad
+
+	tween = create_tween()
+	tween.tween_property(self, "global_position", origen, duracion)
+	await tween.finished
+	animation_in_progress = false
