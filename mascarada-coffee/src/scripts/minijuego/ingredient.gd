@@ -16,6 +16,7 @@ class_name Ingrediente
 @onready var audio_stream_player_2d: AudioStreamPlayer2D = $AudioStreamPlayer2D
 
 
+var origen: Vector2
 var velocidad: float = 1800.0
 var animation_in_progress: bool = false
 
