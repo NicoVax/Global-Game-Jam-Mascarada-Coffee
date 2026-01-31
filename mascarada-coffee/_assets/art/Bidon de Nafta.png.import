@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c883hhetqafxr"
-path="res://.godot/imported/_ice.png-6be2336ebf2abfa29a265488c32ac5df.ctex"
+uid="uid://cj4xsfm3jvsev"
+path="res://.godot/imported/Bidon de Nafta.png-ec3efd192dc239475c49c655e8d2dc14.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://_assets/art/_ice.png"
-dest_files=["res://.godot/imported/_ice.png-6be2336ebf2abfa29a265488c32ac5df.ctex"]
+source_file="res://_assets/art/Bidon de Nafta.png"
+dest_files=["res://.godot/imported/Bidon de Nafta.png-ec3efd192dc239475c49c655e8d2dc14.ctex"]
 
 [params]
 

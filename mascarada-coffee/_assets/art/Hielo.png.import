@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://e7hs31r37c86"
-path="res://.godot/imported/_bottle2.png-aaf209d54db39b2ed8ab34b1ba87c944.ctex"
+uid="uid://c883hhetqafxr"
+path="res://.godot/imported/Hielo.png-56831ceeeb8ccca71b29eb6658af4f5f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://_assets/art/_bottle2.png"
-dest_files=["res://.godot/imported/_bottle2.png-aaf209d54db39b2ed8ab34b1ba87c944.ctex"]
+source_file="res://_assets/art/Hielo.png"
+dest_files=["res://.godot/imported/Hielo.png-56831ceeeb8ccca71b29eb6658af4f5f.ctex"]
 
 [params]
 

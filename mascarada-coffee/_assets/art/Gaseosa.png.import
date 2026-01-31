@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c4gpox58yscoc"
-path="res://.godot/imported/_bottle1.png-a9ceec470ace00b10f70ebc295ca6bad.ctex"
+uid="uid://e7hs31r37c86"
+path="res://.godot/imported/Gaseosa.png-a8ae1c128ac667b5fbabdb2f83226b38.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://_assets/art/_bottle1.png"
-dest_files=["res://.godot/imported/_bottle1.png-a9ceec470ace00b10f70ebc295ca6bad.ctex"]
+source_file="res://_assets/art/Gaseosa.png"
+dest_files=["res://.godot/imported/Gaseosa.png-a8ae1c128ac667b5fbabdb2f83226b38.ctex"]
 
 [params]
 
