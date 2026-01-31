@@ -104,6 +104,7 @@ func reproducirAudio() -> void:
 #endregion
 
 func mover() -> void:
+	origen = global_position
 	animation_in_progress = true
 	var destino := Vector2(840.0, 570.0)
 

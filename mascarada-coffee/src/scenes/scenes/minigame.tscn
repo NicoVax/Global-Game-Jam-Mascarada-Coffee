@@ -49,31 +49,31 @@ mouse_filter = 2
 color = Color(0.99994427, 0.53262216, 0.4770221, 1)
 
 [node name="Fernet" parent="Ingredients/Alcoholic_drinks" instance=ExtResource("4_8fdfx")]
-position = Vector2(201, 94)
+position = Vector2(205, 240)
 drink_id = 1
 drink_name = "Fernet"
 imagen = ExtResource("6_s3uup")
 
 [node name="Ron" parent="Ingredients/Alcoholic_drinks" instance=ExtResource("4_8fdfx")]
-position = Vector2(351, 100)
+position = Vector2(361, 242)
 drink_id = 2
 drink_name = "Ron"
 imagen = ExtResource("7_hanw1")
 
 [node name="Whisky" parent="Ingredients/Alcoholic_drinks" instance=ExtResource("4_8fdfx")]
-position = Vector2(502, 87)
+position = Vector2(510, 241)
 drink_id = 3
 drink_name = "Whisky"
 imagen = ExtResource("6_s3uup")
 
 [node name="Tequila" parent="Ingredients/Alcoholic_drinks" instance=ExtResource("4_8fdfx")]
-position = Vector2(224, 269)
+position = Vector2(208, 396)
 drink_id = 4
 drink_name = "Tequila"
 imagen = ExtResource("6_s3uup")
 
 [node name="Vodka" parent="Ingredients/Alcoholic_drinks" instance=ExtResource("4_8fdfx")]
-position = Vector2(388, 269)
+position = Vector2(394, 390)
 drink_id = 5
 drink_name = "Vodka"
 imagen = ExtResource("7_hanw1")
