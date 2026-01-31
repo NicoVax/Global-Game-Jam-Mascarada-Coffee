@@ -11,6 +11,7 @@ size = Vector2(536, 842)
 script = ExtResource("1_8xeqw")
 
 [node name="Sprite2D" type="Sprite2D" parent="."]
+scale = Vector2(1.2, 1)
 texture = ExtResource("1_yrng8")
 
 [node name="Area2D" type="Area2D" parent="."]
@@ -29,37 +30,37 @@ theme_override_constants/separation = 100
 [node name="Recipe" parent="VBoxContainer" instance=ExtResource("3_1u6ik")]
 layout_mode = 2
 title = "La Primera Llama"
-ingredients = "(Whisky - Vodka)"
+ingredients = "(Whisky - Vodka - ?)"
 desc = "Al enlazarlo con tu cuerpo notas como arde vida en tu interior"
 
 [node name="Recipe2" parent="VBoxContainer" instance=ExtResource("3_1u6ik")]
 layout_mode = 2
 title = "La Sputnik"
-ingredients = "(Vodka - Hielo)"
+ingredients = "(Vodka - Hielo - ?)"
 desc = "Tan fria como el espacio exterior"
 
 [node name="Recipe3" parent="VBoxContainer" instance=ExtResource("3_1u6ik")]
 layout_mode = 2
 title = "El Amargo Porteño"
-ingredients = "(Fernet - Gaseosa )"
+ingredients = "(Fernet - Gaseosa - ?)"
 desc = "Siempre hay un porteño amargado"
 
 [node name="Recipe4" parent="VBoxContainer" instance=ExtResource("3_1u6ik")]
 layout_mode = 2
 title = "3er Regimiento"
-ingredients = "(Whisky - Ron)"
+ingredients = "(Whisky - Ron - ?)"
 desc = "Te libera hasta llegar al 7mo"
 
 [node name="Recipe5" parent="VBoxContainer" instance=ExtResource("3_1u6ik")]
 layout_mode = 2
 title = "Be Quiet and Drive"
-ingredients = "(Café - Tequila)"
+ingredients = "(Café - Tequila - ?)"
 desc = "Para empezar un viaje largo hacia algún lugar"
 
 [node name="Recipe6" parent="VBoxContainer" instance=ExtResource("3_1u6ik")]
 layout_mode = 2
 title = "Raphael Ambrosius Du Cousteau"
-ingredients = "(Tequila - Whisky)"
+ingredients = "(Tequila - Whisky - ?)"
 desc = "Aquel hombre que lo olvidó todo y aún así siguió adelante"
 
 [connection signal="input_event" from="Area2D" to="." method="_on_area_2d_input_event"]

@@ -26,6 +26,10 @@ func _on_misc_selected(drink_id:int,drink_name:String):
 
 #region Ingredientes
 
+func habilitar_ingredientes_iniciales() -> void:
+	_set_ingredientes_activos_de_(alcohols,true)
+	_set_ingredientes_activos_de_(drinks,true)
+
 func habilitar_todos() -> void:
 	_set_ingredientes_activos(true)
 
@@ -35,6 +39,11 @@ func bloquear_todos() -> void:
 func _set_ingredientes_activos(activo: bool) -> void:
 	for categoria in [alcohols, drinks, miscellaneous]:
 		for ingrediente in categoria.get_children():
+			if ingrediente is Ingrediente:
+				ingrediente.set_activo(activo)
+
+func _set_ingredientes_activos_de_(categoria:Node2D, activo:bool) -> void:
+	for ingrediente in categoria.get_children():
 			if ingrediente is Ingrediente:
 				ingrediente.set_activo(activo)
 

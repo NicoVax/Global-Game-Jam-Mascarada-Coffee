@@ -1,7 +1,7 @@
 [gd_scene load_steps=5 format=3 uid="uid://t4p2nx60840c"]
 
 [ext_resource type="Script" uid="uid://brh5th5wh8jrf" path="res://src/scripts/minijuego/ingredient.gd" id="1_0yrix"]
-[ext_resource type="Texture2D" uid="uid://b1v35jne7i0bs" path="res://icon.svg" id="2_367a8"]
+[ext_resource type="Texture2D" uid="uid://b228e7skl6kt0" path="res://_assets/art/minigame/Fernet.png" id="2_d7c0h"]
 [ext_resource type="AudioStream" uid="uid://ck3fks4b7glvn" path="res://_assets/audio/sfx/minigame/bebida/Liquido 1.mp3" id="3_d7c0h"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_aux5b"]
@@ -9,13 +9,11 @@ size = Vector2(128, 128)
 
 [node name="Ingrediente" type="Node2D"]
 script = ExtResource("1_0yrix")
-drink_id = null
-drink_name = null
-audio_list = null
 
 [node name="Sprite2D" type="Sprite2D" parent="."]
 texture_filter = 1
-texture = ExtResource("2_367a8")
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("2_d7c0h")
 
 [node name="Area2D" type="Area2D" parent="."]
 
