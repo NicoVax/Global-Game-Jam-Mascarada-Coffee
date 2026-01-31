@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cj4xsfm3jvsev"
-path="res://.godot/imported/Bidon de Nafta.png-ec3efd192dc239475c49c655e8d2dc14.ctex"
+uid="uid://c0c3s5g4p1pdv"
+path="res://.godot/imported/Tequila.png-9ae09d7f12c232b16a340efa9cf11982.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://_assets/art/Bidon de Nafta.png"
-dest_files=["res://.godot/imported/Bidon de Nafta.png-ec3efd192dc239475c49c655e8d2dc14.ctex"]
+source_file="res://_assets/art/minigame/Tequila.png"
+dest_files=["res://.godot/imported/Tequila.png-9ae09d7f12c232b16a340efa9cf11982.ctex"]
 
 [params]
 

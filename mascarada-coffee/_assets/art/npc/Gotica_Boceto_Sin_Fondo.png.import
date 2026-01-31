@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bssvlggm0f7el"
-path="res://.godot/imported/Fondo_atras.png-b5f3316bc391b9728587ee65ca43c812.ctex"
+uid="uid://c7blf6gcu8qyl"
+path="res://.godot/imported/Gotica_Boceto_Sin_Fondo.png-6aa7e1bc351105af4ac59af0963af937.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://_assets/art/Fondo_atras.png"
-dest_files=["res://.godot/imported/Fondo_atras.png-b5f3316bc391b9728587ee65ca43c812.ctex"]
+source_file="res://_assets/art/npc/Gotica_Boceto_Sin_Fondo.png"
+dest_files=["res://.godot/imported/Gotica_Boceto_Sin_Fondo.png-6aa7e1bc351105af4ac59af0963af937.ctex"]
 
 [params]
 

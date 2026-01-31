@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bhivbr5ugm6mc"
-path="res://.godot/imported/Nieve.png-6c01254366cfd5f3d4820077b614a9ce.ctex"
+uid="uid://cum6je34qyh7h"
+path="res://.godot/imported/Frasco de Polvo.png-e9510b37f10b0d86e5ac2687818a703d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://_assets/art/Nieve.png"
-dest_files=["res://.godot/imported/Nieve.png-6c01254366cfd5f3d4820077b614a9ce.ctex"]
+source_file="res://_assets/art/minigame/Frasco de Polvo.png"
+dest_files=["res://.godot/imported/Frasco de Polvo.png-e9510b37f10b0d86e5ac2687818a703d.ctex"]
 
 [params]
 

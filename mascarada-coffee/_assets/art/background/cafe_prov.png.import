@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dqn742qu8fjhe"
-path="res://.godot/imported/vaso-removebg-preview.png-5517b636ea6919bea81f1554a7f69b50.ctex"
+uid="uid://dlljbchyxxuo6"
+path="res://.godot/imported/cafe_prov.png-19a4fd272ec879437091b0f6e0966379.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://_assets/art/vaso-removebg-preview.png"
-dest_files=["res://.godot/imported/vaso-removebg-preview.png-5517b636ea6919bea81f1554a7f69b50.ctex"]
+source_file="res://_assets/art/background/cafe_prov.png"
+dest_files=["res://.godot/imported/cafe_prov.png-19a4fd272ec879437091b0f6e0966379.ctex"]
 
 [params]
 

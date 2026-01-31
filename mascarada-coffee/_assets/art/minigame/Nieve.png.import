@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c0c3s5g4p1pdv"
-path="res://.godot/imported/Tequila.png-391e2eb5289982dbb48f60f7b3f77715.ctex"
+uid="uid://bhivbr5ugm6mc"
+path="res://.godot/imported/Nieve.png-82474a79075c5f0d04faa7cb585ba2f4.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://_assets/art/Tequila.png"
-dest_files=["res://.godot/imported/Tequila.png-391e2eb5289982dbb48f60f7b3f77715.ctex"]
+source_file="res://_assets/art/minigame/Nieve.png"
+dest_files=["res://.godot/imported/Nieve.png-82474a79075c5f0d04faa7cb585ba2f4.ctex"]
 
 [params]
 

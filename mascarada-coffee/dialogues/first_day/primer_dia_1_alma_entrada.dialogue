@@ -1,48 +1,48 @@
 ~ start
-Mujer de la Media Mascara: Buenaaas...¡buenos días!
-Mujer de la Media Mascara: ...Uf
-Mujer de la Media Mascara: ¡Este lugar si se puede ver! Como dirían los jóvenes, ya sabés.
-Mujer de la Media Mascara: Hmm... o tal vez no.
-Mujer de la Media Mascara: ¿Qué edad tenés? Por tus pintas creo que podrías ser hasta abuelo de mi abuelo. Que en paz descanse.
-Mujer de la Media Mascara: ...Uy, me re fuí, perdón.
+Mujer de Media Mascara: Buenaaas...¡buenos días!
+Mujer de Media Mascara: ...Uf
+Mujer de Media Mascara: ¡Este lugar si se puede ver! Como dirían los jóvenes, ya sabés.
+Mujer de Media Mascara: Hmm... o tal vez no.
+Mujer de Media Mascara: ¿Qué edad tenés? Por tus pintas creo que podrías ser hasta abuelo de mi abuelo. Que en paz descanse.
+Mujer de Media Mascara: ...Uy, me re fuí, perdón.
 El Automata: ...
-Mujer de la Media Mascara: Escuche que en este novedoso local el bartender te sirve lo que [b]realmente necesitas[/b]
-Mujer de la Media Mascara: Y sin tener que pedírselo, ¡que lujo!
-Mujer de la Media Mascara: Dios perdone a una chica a la que le da paja explicar todo lo que quiere.
-Mujer de la Media Mascara: Soy un tanto complicada, ¿sabés?
-Mujer de la Media Mascara: Por si no se nota con estas fachas.
+Mujer de Media Mascara: Escuche que en este novedoso local el bartender te sirve lo que [b]realmente necesitas[/b]
+Mujer de Media Mascara: Y sin tener que pedírselo, ¡que lujo!
+Mujer de Media Mascara: Dios perdone a una chica a la que le da paja explicar todo lo que quiere.
+Mujer de Media Mascara: Soy un tanto complicada, ¿sabés?
+Mujer de Media Mascara: Por si no se nota con estas fachas.
 El Automata: ...
-Mujer de la Media Mascara: Eeeeen fin.
-Mujer de la Media Mascara: Supongo que vos sos el bartender...
+Mujer de Media Mascara: Eeeeen fin.
+Mujer de Media Mascara: Supongo que vos sos el bartender...
 ... El Automata asiente con la cabeza, lentamente.
-Mujer de la Media Mascara: ¡Copado!
-Mujer de la Media Mascara: Me gusta, sí. Te queda muy bien ese trajesuli.
-Mujer de la Media Mascara: Sos un poco alto, lo único.
-Mujer de la Media Mascara: Me vas a hacer peor a la cervical, querido.
-Mujer de la Media Mascara: Literalmente acabo de salir de la guardia recién por eso mismo.
+Mujer de Media Mascara: ¡Copado!
+Mujer de Media Mascara: Me gusta, sí. Te queda muy bien ese trajesuli.
+Mujer de Media Mascara: Sos un poco alto, lo único.
+Mujer de Media Mascara: Me vas a hacer peor a la cervical, querido.
+Mujer de Media Mascara: Literalmente acabo de salir de la guardia recién por eso mismo.
 El Automata: ...
-Mujer de la Media Mascara: ¿Me estás escuchando, no?
-Mujer de la Media Mascara: ¿Podés hablar?
-Mujer de la Media Mascara: Por ahí no podés hablar y acá estoy yo siendo una ridícula...
-Mujer de la Media Mascara: ¿Me escuchás?
+Mujer de Media Mascara: ¿Me estás escuchando, no?
+Mujer de Media Mascara: ¿Podés hablar?
+Mujer de Media Mascara: Por ahí no podés hablar y acá estoy yo siendo una ridícula...
+Mujer de Media Mascara: ¿Me escuchás?
 - Si
-	Mujer de la Media Mascara: ¡Ja, yo sabía!
+	Mujer de Media Mascara: ¡Ja, yo sabía!
 - No
-	Mujer de la Media Mascara: ¡Ja!
-	Mujer de la Media Mascara: ¡Así te quería agarrar!
-	Mujer de la Media Mascara: Asi que sí podés hablar.
+	Mujer de Media Mascara: ¡Ja!
+	Mujer de Media Mascara: ¡Así te quería agarrar!
+	Mujer de Media Mascara: Asi que sí podés hablar.
 
-Mujer de la Media Mascara: No estoy loca al final.
-Mujer de la Media Mascara: ¡En tu cara persona que me está mirando con asco desde esa esquina!
-Mujer de la Media Mascara: Sí, a vos te estoy hablando.
-Mujer de la Media Mascara: ¡Estaré ciega de un ojo pero todavía veoooo!
-Mujer de la Media Mascara: Boludo.
-Mujer de la Media Mascara: Volviendooo...
-Mujer de la Media Mascara: ¿Qué le vas a servir hoy a esta damisela en apuros con la cervical hecha teta?
-Mujer de la Media Mascara: …Uf.
-Mujer de la Media Mascara: ¿Hace frío acá o soy yo?
-Mujer de la Media Mascara: Parecés un poco perdido, ¿necesitás ayuda?
-Mujer de la Media Mascara: Las botellas están detrás tuyo.
-Mujer de la Media Mascara: Apretá Click Izquierdo sobre la flecha de abajo para darte vuelta.
+Mujer de Media Mascara: No estoy loca al final.
+Mujer de Media Mascara: ¡En tu cara persona que me está mirando con asco desde esa esquina!
+Mujer de Media Mascara: Sí, a vos te estoy hablando.
+Mujer de Media Mascara: ¡Estaré ciega de un ojo pero todavía veoooo!
+Mujer de Media Mascara: Boludo.
+Mujer de Media Mascara: Volviendooo...
+Mujer de Media Mascara: ¿Qué le vas a servir hoy a esta damisela en apuros con la cervical hecha teta?
+Mujer de Media Mascara: …Uf.
+Mujer de Media Mascara: ¿Hace frío acá o soy yo?
+Mujer de Media Mascara: Parecés un poco perdido, ¿necesitás ayuda?
+Mujer de Media Mascara: Las botellas están detrás tuyo.
+Mujer de Media Mascara: Apretá Click Izquierdo sobre la flecha de abajo para darte vuelta.
 do drink_requested.emit()
 => END

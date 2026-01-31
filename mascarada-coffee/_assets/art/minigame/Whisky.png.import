@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c7blf6gcu8qyl"
-path="res://.godot/imported/Gotica_Boceto_Sin_Fondo.png-e9768f0d8aac6b89fbb8e7dc3156e684.ctex"
+uid="uid://dasjkihaqel8r"
+path="res://.godot/imported/Whisky.png-ead521d99f11c400076adeec6837c83f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://_assets/art/Gotica_Boceto_Sin_Fondo.png"
-dest_files=["res://.godot/imported/Gotica_Boceto_Sin_Fondo.png-e9768f0d8aac6b89fbb8e7dc3156e684.ctex"]
+source_file="res://_assets/art/minigame/Whisky.png"
+dest_files=["res://.godot/imported/Whisky.png-ead521d99f11c400076adeec6837c83f.ctex"]
 
 [params]
 

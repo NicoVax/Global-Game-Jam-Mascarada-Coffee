@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dlljbchyxxuo6"
-path="res://.godot/imported/cafe_prov.png-21e9088e7693c6ddad3a58d9938a728f.ctex"
+uid="uid://qqbxf5226uwb"
+path="res://.godot/imported/_milk.png-cd229bd3efef25c292f99fc47a5ba547.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://_assets/art/cafe_prov.png"
-dest_files=["res://.godot/imported/cafe_prov.png-21e9088e7693c6ddad3a58d9938a728f.ctex"]
+source_file="res://_assets/art/minigame/_milk.png"
+dest_files=["res://.godot/imported/_milk.png-cd229bd3efef25c292f99fc47a5ba547.ctex"]
 
 [params]
 

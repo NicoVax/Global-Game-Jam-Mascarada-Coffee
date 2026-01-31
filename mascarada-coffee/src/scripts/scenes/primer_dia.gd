@@ -1,5 +1,7 @@
 extends Level
 
+@onready var npc: Sprite2D = $Fondo/NPC
+
 @onready var dialogue_system = $VN_System
 @export var alma_enter_dialogue : DialogueResource
 @export var tutorial_begin_dialogue : DialogueResource
@@ -10,6 +12,7 @@ extends Level
 @export var correct_drink_dialogue  : DialogueResource
 @export var wrong_drink_dialogue : DialogueResource
 @export var final_dialogue : DialogueResource
+@export var inspectora_dialogue : DialogueResource
 #@onready var shaders: CanvasLayer = $Shaders
 @export var force_restart := false
 @onready var minigame = $Fondo/Minijuego
@@ -30,14 +33,14 @@ func _ready():
 	initialize_scene()
 	audio_stream_player.play()
 	playback = audio_stream_player.get_stream_playback()
-	dialogue_system.start_dialogue(alma_enter_dialogue)
-	await switched_to_minigame
-	dialogue_system.start_dialogue(tutorial_begin_dialogue)
-	await minigame.cocktail_complete
-	dialogue_system.start_dialogue(tutorial_serve_dialogue)
-	await switched_to_bar
-	dialogue_system.start_dialogue(tutorial_drink_dialogue)
-	await dialogue_system.dialogue_finished
+	#dialogue_system.start_dialogue(alma_enter_dialogue)
+	#await switched_to_minigame
+	#dialogue_system.start_dialogue(tutorial_begin_dialogue)
+	#await minigame.cocktail_complete
+	#dialogue_system.start_dialogue(tutorial_serve_dialogue)
+	#await switched_to_bar
+	#dialogue_system.start_dialogue(tutorial_drink_dialogue)
+	#await dialogue_system.dialogue_finished
 	dialogue_system.start_dialogue(alma_continued_dialogue)
 	await switched_to_bar
 	playback.switch_to_clip(2)
@@ -50,7 +53,13 @@ func _ready():
 		playback.switch_to_clip(1)
 		dialogue_system.start_dialogue(wrong_drink_dialogue)
 	await dialogue_system.dialogue_finished
+	_npc_leave()
 	dialogue_system.start_dialogue(final_dialogue)
+	await dialogue_system.dialogue_finished
+	_change_npc_image("res://_assets/art/npc/inspectora.png")
+	_npc_arrive()
+	await get_tree().create_timer(1).timeout
+	dialogue_system.start_dialogue(inspectora_dialogue)
 	await dialogue_system.dialogue_finished
 	day_finished.emit()
 	
@@ -77,3 +86,14 @@ func _make_drink_button_clicked():
 	animation_player.play("new_animation")
 	await animation_player.animation_finished
 	switched_to_minigame.emit()
+	
+func _npc_leave():
+	animation_player.play("change_npc")
+	await animation_player.animation_finished
+	
+func _npc_arrive():
+	animation_player.play_backwards("change_npc")
+	
+func _change_npc_image(npc_texture):
+	npc.texture = load(npc_texture)
+	

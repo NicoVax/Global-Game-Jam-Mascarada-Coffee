@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bsu10yv0hvnue"
-path="res://.godot/imported/Encendedor.png-2a09627fcf26f1e86455d5b8cb7f8003.ctex"
+uid="uid://c883hhetqafxr"
+path="res://.godot/imported/Hielo.png-69ad4542b2dd1f5d82f3d5240cad4124.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://_assets/art/Encendedor.png"
-dest_files=["res://.godot/imported/Encendedor.png-2a09627fcf26f1e86455d5b8cb7f8003.ctex"]
+source_file="res://_assets/art/minigame/Hielo.png"
+dest_files=["res://.godot/imported/Hielo.png-69ad4542b2dd1f5d82f3d5240cad4124.ctex"]
 
 [params]
 

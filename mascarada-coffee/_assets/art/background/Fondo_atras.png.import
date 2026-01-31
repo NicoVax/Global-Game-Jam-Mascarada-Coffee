@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b228e7skl6kt0"
-path="res://.godot/imported/Fernet.png-bb3567482ce499fc2deb527c72fcb0c1.ctex"
+uid="uid://bssvlggm0f7el"
+path="res://.godot/imported/Fondo_atras.png-9b0886e8e8f4da4bc06f47e51b0efef1.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://_assets/art/Fernet.png"
-dest_files=["res://.godot/imported/Fernet.png-bb3567482ce499fc2deb527c72fcb0c1.ctex"]
+source_file="res://_assets/art/background/Fondo_atras.png"
+dest_files=["res://.godot/imported/Fondo_atras.png-9b0886e8e8f4da4bc06f47e51b0efef1.ctex"]
 
 [params]
 

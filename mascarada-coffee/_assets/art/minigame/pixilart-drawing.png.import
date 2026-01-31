@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c883hhetqafxr"
-path="res://.godot/imported/Hielo.png-56831ceeeb8ccca71b29eb6658af4f5f.ctex"
+uid="uid://dpqbac7vtsclw"
+path="res://.godot/imported/pixilart-drawing.png-dfc92eb50175f3340939044cb4e199bc.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://_assets/art/Hielo.png"
-dest_files=["res://.godot/imported/Hielo.png-56831ceeeb8ccca71b29eb6658af4f5f.ctex"]
+source_file="res://_assets/art/minigame/pixilart-drawing.png"
+dest_files=["res://.godot/imported/pixilart-drawing.png-dfc92eb50175f3340939044cb4e199bc.ctex"]
 
 [params]
 
