@@ -73,7 +73,7 @@ func _ready():
 	await get_tree().create_timer(1).timeout
 	dialogue_system.start_dialogue(alma_continued_dialogue)
 	minigame.cambiar_a_un_solo_uso()
-	minigame.inicializar_con_ingredientes()
+	minigame.inicializar_con_ingredientes(ingredientes_disponibles)
 	await switched_to_minigame
 	_bar_de_noche()
 	await switched_to_bar
@@ -141,14 +141,17 @@ func _make_drink_button_clicked():
 func _bar_de_dia():
 	fondo.texture = load("res://_assets/art/background/Esc_Cafe_Día_A.png")
 	barra.texture = load("res://_assets/art/background/Esc_Cafe_Día_B.png")
+	minigame.cambiar_fondo(load("res://_assets/art/background/Fondo_Mini1.png"))
 	
 func _bar_de_tarde():
 	fondo.texture = load("res://_assets/art/background/Esc_Cafe_Tarde_A.png")
 	barra.texture = load("res://_assets/art/background/Esc_Cafe_Tarde_B.png")
+	minigame.cambiar_fondo(load("res://_assets/art/background/Fondo_Mini2.png"))
 	
 func _bar_de_noche():
 	fondo.texture = load("res://_assets/art/background/Esc_Cafe_Noche_A.png")
 	barra.texture = load("res://_assets/art/background/Esc_Cafe_Noche_B.png")
+	minigame.cambiar_fondo(load("res://_assets/art/background/Fondo_Mini3.png"))
 	
 
 func _on_ir_a_hacer_trago_mouse_entered() -> void:

@@ -3,6 +3,7 @@ extends Node2D
 @onready var ingredients: Node2D = $Ingredients
 @onready var drink_station: Node = $Drink_station
 @export var ingredientes_disponibles: Array[IngredientesDB.Ingredientes] = []
+@onready var fondo: Sprite2D = $Fondo
 
 var actual_coctail: Trago
 var modo_un_solo_uso: bool = false
@@ -195,5 +196,8 @@ func _on_new_try_pressed() -> void:
 func _on_entrega_pressed() -> void:
 	entregar_trago()
 	AudioController.play_sfx(UI_BOTON_CONFIRMAR, "UI")
+	
+func cambiar_fondo(textura) -> void:
+	fondo.texture = textura
 
 #endregion

@@ -126,15 +126,17 @@ func _change_npc_image(npc_texture):
 func _bar_de_dia():
 	fondo.texture = load("res://_assets/art/background/Esc_Cafe_Día_A.png")
 	barra.texture = load("res://_assets/art/background/Esc_Cafe_Día_B.png")
+	minigame.cambiar_fondo(load("res://_assets/art/background/Fondo_Mini1.png"))
 	
 func _bar_de_tarde():
 	fondo.texture = load("res://_assets/art/background/Esc_Cafe_Tarde_A.png")
 	barra.texture = load("res://_assets/art/background/Esc_Cafe_Tarde_B.png")
+	minigame.cambiar_fondo(load("res://_assets/art/background/Fondo_Mini2.png"))
 	
 func _bar_de_noche():
 	fondo.texture = load("res://_assets/art/background/Esc_Cafe_Noche_A.png")
 	barra.texture = load("res://_assets/art/background/Esc_Cafe_Noche_B.png")
-	
+	minigame.cambiar_fondo(load("res://_assets/art/background/Fondo_Mini3.png"))
 
 
 func _on_ir_a_hacer_trago_mouse_entered() -> void:
