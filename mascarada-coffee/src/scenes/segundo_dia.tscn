@@ -1,6 +1,6 @@
 [gd_scene load_steps=131 format=3 uid="uid://dervrffweaxx7"]
 
-[ext_resource type="Script" path="res://_assets/art/segundo_dia.gd" id="1_bbrcl"]
+[ext_resource type="Script" uid="uid://b8xf5ut5y5ncd" path="res://src/scripts/scenes/segundo_dia.gd" id="1_bbrcl"]
 [ext_resource type="Texture2D" uid="uid://dlljbchyxxuo6" path="res://_assets/art/background/cafe_prov.png" id="1_suc6l"]
 [ext_resource type="Texture2D" uid="uid://f2hi2rds6647" path="res://_assets/art/npc/Aka_boceto.png" id="2_bbrcl"]
 [ext_resource type="Script" uid="uid://bbgyg0rb3jvpv" path="res://src/scripts/minijuego/coctail.gd" id="2_igmjl"]

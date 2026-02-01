@@ -71,10 +71,9 @@ func limpiar_trago() -> void:
 	actual_coctail.reset()
 	clean_ui()
 	
-	if actual_coctail.get_cantidad() == 1 && !modo_un_solo_uso && ingredientes_disponibles.is_empty():
+	if ingredientes_disponibles.is_empty():
 		habilitar_ingredientes_iniciales()
-	
-	if modo_un_solo_uso:
+	else:
 		inicializar_con_ingredientes(ingredientes_disponibles)
 		
 	deshabilitar_boton_entregar()
