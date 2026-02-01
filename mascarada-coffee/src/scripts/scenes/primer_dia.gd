@@ -1,5 +1,8 @@
 extends Level
 
+@onready var fondo: Sprite2D = $Fondo
+@onready var barra: Sprite2D = $Fondo/Barra
+
 @onready var npc: Sprite2D = $Fondo/NPC
 
 @onready var dialogue_system = $VN_System
@@ -13,6 +16,7 @@ extends Level
 @export var wrong_drink_dialogue : DialogueResource
 @export var final_dialogue : DialogueResource
 @export var inspectora_dialogue : DialogueResource
+@export var final_del_dia : DialogueResource
 #@onready var shaders: CanvasLayer = $Shaders
 @export var force_restart := false
 @onready var minigame = $Fondo/Minijuego
@@ -30,37 +34,43 @@ signal day_finished
 var served_drink: Trago
 
 func _ready():
+	_bar_de_dia()
 	initialize_scene()
 	audio_stream_player.play()
 	playback = audio_stream_player.get_stream_playback()
-	dialogue_system.start_dialogue(alma_enter_dialogue)
-	await switched_to_minigame
-	dialogue_system.start_dialogue(tutorial_begin_dialogue)
-	await minigame.cocktail_complete
-	dialogue_system.start_dialogue(tutorial_serve_dialogue)
-	await switched_to_bar
-	dialogue_system.start_dialogue(tutorial_drink_dialogue)
-	await dialogue_system.dialogue_finished
-	dialogue_system.start_dialogue(alma_continued_dialogue)
-	await switched_to_bar
-	playback.switch_to_clip(2)
-	dialogue_system.start_dialogue(alma_bebiendo)
-	await dialogue_system.dialogue_finished
-	if (served_drink.coincide_con(correct_drink)):
-		playback.switch_to_clip(3)
-		dialogue_system.start_dialogue(correct_drink_dialogue)
-	else:
-		playback.switch_to_clip(1)
-		dialogue_system.start_dialogue(wrong_drink_dialogue)
-	await dialogue_system.dialogue_finished
-	_npc_leave()
-	dialogue_system.start_dialogue(final_dialogue)
-	await dialogue_system.dialogue_finished
+	#dialogue_system.start_dialogue(alma_enter_dialogue)
+	#await switched_to_minigame
+	#dialogue_system.start_dialogue(tutorial_begin_dialogue)
+	#await minigame.cocktail_complete
+	#dialogue_system.start_dialogue(tutorial_serve_dialogue)
+	#_bar_de_tarde()
+	#await switched_to_bar
+	#dialogue_system.start_dialogue(tutorial_drink_dialogue)
+	#await dialogue_system.dialogue_finished
+	#dialogue_system.start_dialogue(alma_continued_dialogue)
+	#await switched_to_minigame
+	#_bar_de_noche()
+	#await switched_to_bar
+	#playback.switch_to_clip(2)
+	#dialogue_system.start_dialogue(alma_bebiendo)
+	#await dialogue_system.dialogue_finished
+	#if (served_drink.coincide_con(correct_drink)):
+		#playback.switch_to_clip(3)
+		#dialogue_system.start_dialogue(correct_drink_dialogue)
+	#else:
+		#playback.switch_to_clip(1)
+		#dialogue_system.start_dialogue(wrong_drink_dialogue)
+	#await dialogue_system.dialogue_finished
+	#_npc_leave()
+	#dialogue_system.start_dialogue(final_dialogue)
+	#await dialogue_system.dialogue_finished
 	_change_npc_image("res://_assets/art/npc/inspectora.png")
 	_npc_arrive()
 	await get_tree().create_timer(1).timeout
 	dialogue_system.start_dialogue(inspectora_dialogue)
 	await dialogue_system.dialogue_finished
+	_npc_leave()
+	dialogue_system.start_dialogue(final_del_dia)
 	day_finished.emit()
 	
 func initialize_scene():
@@ -96,4 +106,17 @@ func _npc_arrive():
 	
 func _change_npc_image(npc_texture):
 	npc.texture = load(npc_texture)
+	
+func _bar_de_dia():
+	fondo.texture = load("res://_assets/art/background/Esc_Cafe_Día_A.png")
+	barra.texture = load("res://_assets/art/background/Esc_Cafe_Día_B.png")
+	
+
+func _bar_de_tarde():
+	fondo.texture = load("res://_assets/art/background/Esc_Cafe_Tarde_A.png")
+	barra.texture = load("res://_assets/art/background/Esc_Cafe_Tarde_B.png")
+	
+func _bar_de_noche():
+	fondo.texture = load("res://_assets/art/background/Esc_Cafe_Noche_A.png")
+	barra.texture = load("res://_assets/art/background/Esc_Cafe_Noche_B.png")
 	
