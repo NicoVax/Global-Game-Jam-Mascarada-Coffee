@@ -25,6 +25,7 @@ const SFX_UI_ENTER := preload("res://_assets/audio/sfx/UI/UI_Boton_Confirmar.mp3
 @onready var minigame = $Fondo/Minijuego
 @onready var make_drink_button: Button = $"Fondo/Ir a hacer trago"
 @onready var animation_player = $AnimationPlayer
+@onready var screen_fade: Control = $ScreenFade
 
 @onready var audio_stream_player: AudioStreamPlayer = $AudioStreamPlayer
 @onready var interactive: AudioStreamInteractive = audio_stream_player.stream
@@ -75,7 +76,16 @@ func _ready():
 	await dialogue_system.dialogue_finished
 	_npc_leave()
 	dialogue_system.start_dialogue(final_del_dia)
+	await dialogue_system.dialogue_finished
 	day_finished.emit()
+	audio_stream_player.stop()
+	screen_fade.transition_finished.connect(
+		func():
+			LevelManager.load_level(2),
+		CONNECT_ONE_SHOT
+	)
+
+	screen_fade.play_day_transition("Día 2")
 	
 func initialize_scene():
 	make_drink_button.pressed.connect(_make_drink_button_clicked)
@@ -116,7 +126,6 @@ func _bar_de_dia():
 	fondo.texture = load("res://_assets/art/background/Esc_Cafe_Día_A.png")
 	barra.texture = load("res://_assets/art/background/Esc_Cafe_Día_B.png")
 	
-
 func _bar_de_tarde():
 	fondo.texture = load("res://_assets/art/background/Esc_Cafe_Tarde_A.png")
 	barra.texture = load("res://_assets/art/background/Esc_Cafe_Tarde_B.png")

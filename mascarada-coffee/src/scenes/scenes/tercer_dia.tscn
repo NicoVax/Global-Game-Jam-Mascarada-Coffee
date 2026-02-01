@@ -1,6 +1,6 @@
 [gd_scene load_steps=138 format=3 uid="uid://dsgt4ejvu6ym3"]
 
-[ext_resource type="Script" uid="uid://b8lkhkiw4u03k" path="res://src/scenes/scenes/tercer_dia.gd" id="1_4803e"]
+[ext_resource type="Script" uid="uid://b8lkhkiw4u03k" path="res://src/scripts/scenes/tercer_dia.gd" id="1_4803e"]
 [ext_resource type="Resource" uid="uid://dvodmigp1a5hy" path="res://dialogues/third_day/tercer_dia_1_inspectora_entrada.dialogue" id="2_8tqnp"]
 [ext_resource type="Resource" uid="uid://dmoj7cu700hj0" path="res://dialogues/third_day/tercer_dia_2_alma_entrada.dialogue" id="3_7gdsb"]
 [ext_resource type="Resource" uid="uid://dsak13v3slx5k" path="res://dialogues/third_day/tercer_dia_3_alma_primer_trago.dialogue" id="4_d3dce"]
@@ -18,7 +18,7 @@
 [ext_resource type="Texture2D" uid="uid://dlljbchyxxuo6" path="res://_assets/art/background/cafe_prov.png" id="14_rdwon"]
 [ext_resource type="Texture2D" uid="uid://c7blf6gcu8qyl" path="res://_assets/art/npc/Gotica_Boceto_Sin_Fondo.png" id="15_t0wma"]
 [ext_resource type="PackedScene" uid="uid://cfqt0512ubay6" path="res://src/scenes/scenes/minigame.tscn" id="16_hjcef"]
-[ext_resource type="PackedScene" uid="uid://bkuwjh32xvadl" path="res://src/scenes/scenes/boton_ir_a_hacer_trago.tscn" id="17_cd58m"]
+[ext_resource type="PackedScene" path="res://src/scenes/scenes/boton_ir_a_hacer_trago.tscn" id="17_cd58m"]
 [ext_resource type="PackedScene" uid="uid://dogylvttxndjp" path="res://vn_system/dialogue_system.tscn" id="18_x4qbn"]
 [ext_resource type="Texture2D" uid="uid://dq1lg7dbvky5p" path="res://_assets/effects/ezgif-split/frame_000_delay-0.1s.png" id="19_4hmyt"]
 [ext_resource type="Texture2D" uid="uid://b0qb63gucrx4m" path="res://_assets/effects/ezgif-split/frame_002_delay-0.1s.png" id="20_lkn0d"]
@@ -137,6 +137,8 @@ metadata/_custom_type_script = "uid://bbgyg0rb3jvpv"
 
 [sub_resource type="Resource" id="Resource_r7y27"]
 script = ExtResource("13_2chh1")
+level_id = 3
+level_name = "tercer_dia"
 metadata/_custom_type_script = "uid://do7aowwgc2uad"
 
 [sub_resource type="Gradient" id="Gradient_mebwv"]
