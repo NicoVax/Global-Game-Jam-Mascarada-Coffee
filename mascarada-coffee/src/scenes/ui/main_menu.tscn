@@ -1,4 +1,4 @@
-[gd_scene load_steps=16 format=3 uid="uid://kkxrnrwxbat8"]
+[gd_scene load_steps=19 format=3 uid="uid://kkxrnrwxbat8"]
 
 [ext_resource type="Script" uid="uid://db0cfxx56e330" path="res://src/scripts/ui/main_menu.gd" id="1_loxbe"]
 [ext_resource type="Shader" uid="uid://eskvsdfglr4a" path="res://shaders/main_menu.gdshader" id="2_yl70w"]
@@ -7,7 +7,8 @@
 [ext_resource type="Script" uid="uid://037kbgry38pv" path="res://src/scripts/ui/credits.gd" id="4_x2oeq"]
 [ext_resource type="PackedScene" uid="uid://byoae3175t3tc" path="res://src/scenes/ui/screen_fade.tscn" id="5_x2oeq"]
 [ext_resource type="PackedScene" uid="uid://c2vd4gdvojtnm" path="res://src/scenes/ui/options.tscn" id="6_bpdy7"]
-[ext_resource type="StyleBox" uid="uid://cf3sp2e43v60r" path="res://_assets/art/ui/caja_textura_9_slice.tres" id="6_tgi66"]
+[ext_resource type="Theme" uid="uid://c0uessg4dgix8" path="res://src/scenes/ui/tema_botones.tres" id="6_tgi66"]
+[ext_resource type="Texture2D" uid="uid://bgwusr0cugrkd" path="res://_assets/art/UI Global.png" id="7_kw0eb"]
 [ext_resource type="FontFile" uid="uid://1fj04lwua2gj" path="res://_assets/fonts/Playwrite_NZ_Basic/PlaywriteNZBasic-Regular.ttf" id="7_w4ql8"]
 [ext_resource type="AudioStream" uid="uid://ck0fa6e5vuq3t" path="res://_assets/audio/music/main_menu/menu_intro.mp3" id="10_s2t38"]
 [ext_resource type="AudioStream" uid="uid://dj0x4owkqgrub" path="res://_assets/audio/music/main_menu/menu_loop.mp3" id="11_tgi66"]
@@ -19,6 +20,21 @@ shader_parameter/blur_size = 5.0
 [sub_resource type="LabelSettings" id="LabelSettings_loxbe"]
 font = ExtResource("7_w4ql8")
 font_size = 64
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_y43py"]
+texture = ExtResource("7_kw0eb")
+texture_margin_left = 25.0
+texture_margin_top = 25.0
+texture_margin_right = 25.0
+texture_margin_bottom = 25.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_eol2s"]
+texture = ExtResource("7_kw0eb")
+texture_margin_left = 25.0
+texture_margin_top = 25.0
+texture_margin_right = 25.0
+texture_margin_bottom = 25.0
+modulate_color = Color(0.85490197, 0.85490197, 0.85490197, 1)
 
 [sub_resource type="LabelSettings" id="LabelSettings_dd50b"]
 font = ExtResource("7_w4ql8")
@@ -104,9 +120,11 @@ custom_minimum_size = Vector2(512, 0)
 layout_mode = 2
 size_flags_horizontal = 0
 size_flags_vertical = 4
+theme = ExtResource("6_tgi66")
 theme_override_fonts/font = ExtResource("7_w4ql8")
 theme_override_font_sizes/font_size = 64
-theme_override_styles/normal = ExtResource("6_tgi66")
+theme_override_styles/normal = SubResource("StyleBoxTexture_y43py")
+theme_override_styles/hover = SubResource("StyleBoxTexture_eol2s")
 text = "Jugar"
 
 [node name="OptionsButton" type="Button" parent="Main/MarginContainer/VBoxContainer/MarginContainer/VBoxContainer"]
@@ -114,9 +132,11 @@ custom_minimum_size = Vector2(512, 0)
 layout_mode = 2
 size_flags_horizontal = 0
 size_flags_vertical = 4
+theme = ExtResource("6_tgi66")
 theme_override_fonts/font = ExtResource("7_w4ql8")
 theme_override_font_sizes/font_size = 64
-theme_override_styles/normal = ExtResource("6_tgi66")
+theme_override_styles/normal = SubResource("StyleBoxTexture_y43py")
+theme_override_styles/hover = SubResource("StyleBoxTexture_eol2s")
 text = "Opciones"
 
 [node name="CreditsButton" type="Button" parent="Main/MarginContainer/VBoxContainer/MarginContainer/VBoxContainer"]
@@ -124,9 +144,11 @@ custom_minimum_size = Vector2(512, 0)
 layout_mode = 2
 size_flags_horizontal = 0
 size_flags_vertical = 4
+theme = ExtResource("6_tgi66")
 theme_override_fonts/font = ExtResource("7_w4ql8")
 theme_override_font_sizes/font_size = 64
-theme_override_styles/normal = ExtResource("6_tgi66")
+theme_override_styles/normal = SubResource("StyleBoxTexture_y43py")
+theme_override_styles/hover = SubResource("StyleBoxTexture_eol2s")
 text = "Créditos"
 
 [node name="ExitButton" type="Button" parent="Main/MarginContainer/VBoxContainer/MarginContainer/VBoxContainer"]
@@ -134,9 +156,11 @@ custom_minimum_size = Vector2(512, 0)
 layout_mode = 2
 size_flags_horizontal = 0
 size_flags_vertical = 4
+theme = ExtResource("6_tgi66")
 theme_override_fonts/font = ExtResource("7_w4ql8")
 theme_override_font_sizes/font_size = 64
-theme_override_styles/normal = ExtResource("6_tgi66")
+theme_override_styles/normal = SubResource("StyleBoxTexture_y43py")
+theme_override_styles/hover = SubResource("StyleBoxTexture_eol2s")
 text = "Salir"
 
 [node name="Options" parent="." instance=ExtResource("6_bpdy7")]

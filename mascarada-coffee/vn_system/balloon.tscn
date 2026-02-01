@@ -8,7 +8,7 @@
 [ext_resource type="AudioStream" uid="uid://pb3n3jenwx8n" path="res://_assets/audio/sfx/dialogue/dialogue-002.mp3" id="5_icmes"]
 [ext_resource type="FontFile" uid="uid://5op7yh7bn55p" path="res://_assets/fonts/Noto_Serif/NotoSerif-BoldItalic.ttf" id="5_vhtrh"]
 [ext_resource type="FontFile" uid="uid://bmgbiq5qpc5ky" path="res://_assets/fonts/Noto_Serif/NotoSerif-Italic.ttf" id="6_vhtrh"]
-[ext_resource type="StyleBox" uid="uid://cf3sp2e43v60r" path="res://_assets/art/ui/caja_textura_9_slice.tres" id="9_x8bm4"]
+[ext_resource type="StyleBox" uid="uid://cf3sp2e43v60r" path="res://_assets/art/ui/estilo_caja_dialogos.tres" id="9_x8bm4"]
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_5q8qc"]
 
