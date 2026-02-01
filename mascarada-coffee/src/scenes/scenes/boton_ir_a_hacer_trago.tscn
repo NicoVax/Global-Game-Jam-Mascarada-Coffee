@@ -1,0 +1,14 @@
+[gd_scene load_steps=2 format=3 uid="uid://bkuwjh32xvadl"]
+
+[ext_resource type="FontFile" uid="uid://dcvupmvcn68sx" path="res://_assets/fonts/Noto_Serif/NotoSerif-Bold.ttf" id="1_c7k81"]
+
+[node name="Ir a hacer trago" type="Button"]
+custom_minimum_size = Vector2(300, 70)
+offset_left = 1460.0
+offset_top = 976.918
+offset_right = 1760.0
+offset_bottom = 1046.918
+theme_override_fonts/font = ExtResource("1_c7k81")
+theme_override_font_sizes/font_size = 40
+text = "Hacer Trago
+"

@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://cdmytky3vvh4"
+path="res://.godot/imported/segundo_dia_3.2_aka_segundo_trago_incorrecto.dialogue-c413a5aec1cef5349e7c7a9bae69a0ab.tres"
+
+[deps]
+
+source_file="res://dialogues/second_day/segundo_dia_3.2_aka_segundo_trago_incorrecto.dialogue"
+dest_files=["res://.godot/imported/segundo_dia_3.2_aka_segundo_trago_incorrecto.dialogue-c413a5aec1cef5349e7c7a9bae69a0ab.tres"]
+
+[params]
+
+defaults=true

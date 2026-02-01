@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://gk41ivw41pjw"
+path="res://.godot/imported/tercer_dia_inspectora_interyeccion.dialogue-491c6624483c493ffafe04590714e722.tres"
+
+[deps]
+
+source_file="res://dialogues/third_day/tercer_dia_inspectora_interyeccion.dialogue"
+dest_files=["res://.godot/imported/tercer_dia_inspectora_interyeccion.dialogue-491c6624483c493ffafe04590714e722.tres"]
+
+[params]
+
+defaults=true

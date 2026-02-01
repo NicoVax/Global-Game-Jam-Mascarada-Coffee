@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://c81oiy4mqjodg"
+path="res://.godot/imported/segundo_dia_5_inspectora_trago.dialogue-f62e98266678a2a92463733fc1b7c983.tres"
+
+[deps]
+
+source_file="res://dialogues/second_day/segundo_dia_5_inspectora_trago.dialogue"
+dest_files=["res://.godot/imported/segundo_dia_5_inspectora_trago.dialogue-f62e98266678a2a92463733fc1b7c983.tres"]
+
+[params]
+
+defaults=true

@@ -27,8 +27,8 @@
 [ext_resource type="Texture2D" uid="uid://cnj3fpfi8nggs" path="res://_assets/effects/ezgif-split/frame_005_delay-0.1s.png" id="13_w2ihm"]
 [ext_resource type="Texture2D" uid="uid://chopcnntve3wv" path="res://_assets/effects/ezgif-split/frame_006_delay-0.1s.png" id="14_g6cnc"]
 [ext_resource type="Texture2D" uid="uid://dxx7wwbvii7k2" path="res://_assets/effects/ezgif-split/frame_007_delay-0.1s.png" id="15_wksqk"]
-[ext_resource type="FontFile" uid="uid://dcvupmvcn68sx" path="res://_assets/fonts/Noto_Serif/NotoSerif-Bold.ttf" id="16_drsg6"]
 [ext_resource type="Texture2D" uid="uid://c3jcv0e1fpmim" path="res://_assets/effects/ezgif-split/frame_008_delay-0.1s.png" id="16_pxoab"]
+[ext_resource type="PackedScene" uid="uid://bkuwjh32xvadl" path="res://src/scenes/scenes/boton_ir_a_hacer_trago.tscn" id="17_61r3g"]
 [ext_resource type="Texture2D" uid="uid://d7e6r3oxcymt" path="res://_assets/effects/ezgif-split/frame_009_delay-0.1s.png" id="17_ht87q"]
 [ext_resource type="Texture2D" uid="uid://dpiney1bxp5vw" path="res://_assets/effects/ezgif-split/frame_010_delay-0.1s.png" id="18_hspcs"]
 [ext_resource type="Texture2D" uid="uid://bedil2445flhg" path="res://_assets/effects/ezgif-split/frame_011_delay-0.1s.png" id="19_4i07h"]
@@ -638,16 +638,7 @@ texture = ExtResource("2_bjgu6")
 [node name="Minijuego" parent="Fondo" instance=ExtResource("5_dnp22")]
 position = Vector2(1915, -15)
 
-[node name="Ir a hacer trago" type="Button" parent="Fondo"]
-custom_minimum_size = Vector2(300, 70)
-offset_left = 1460.0
-offset_top = 976.918
-offset_right = 1760.0
-offset_bottom = 1046.918
-theme_override_fonts/font = ExtResource("16_drsg6")
-theme_override_font_sizes/font_size = 40
-text = "Hacer Trago
-"
+[node name="Ir a hacer trago" parent="Fondo" instance=ExtResource("17_61r3g")]
 
 [node name="VN_System" parent="." instance=ExtResource("3_i12gh")]
 

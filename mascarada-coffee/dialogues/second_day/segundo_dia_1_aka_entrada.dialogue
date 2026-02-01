@@ -13,13 +13,13 @@ El hombre cesa su jadeo, con ello las nubes de vapor que salian de su boca tambi
 El hombre mantiene la cabeza agachada
 Hombre Enorme: Dame algo, lo que sea que tengas.
 
-~ primeras_preguntas
 set locals.nombre_del_cliente = "Hombre Enorme"
+~ primeras_preguntas
 El hombre mueve su mano en gesto para que te alejes.
 - "Señor, no puedo servirle algo así sin más debe pedirme algo más especifico."
 	set locals.pediste_algo_especifico = true
 	{{locals.nombre_del_cliente}}: ¿Por qué no? ¿Para que sos un barman entonces? ¿Uno no puede solo pedir un trago despues de un largo viaje de tres días¡
-- El robot ANALIZA al hombre enorme.
+- El automata ANALIZA al hombre enorme.
 	set locals.analizaste_al_hombre = true
 	Tu vista se agudiza, ves las heridas en las manos del corpulento hombre.
 	Ejecutas un analisis basico de tu firmware de primeros auxilios, no puedes notar los latidos de su corazón pero tampoco es que este totalmente muerto. Hay algo raro en él.

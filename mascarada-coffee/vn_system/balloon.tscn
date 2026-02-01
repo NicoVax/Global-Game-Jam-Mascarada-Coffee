@@ -190,7 +190,9 @@ hide_failed_responses = true
 layout_mode = 2
 theme_override_fonts/font = ExtResource("2_icmes")
 theme_override_font_sizes/font_size = 40
-text = "Response example"
+text = "Example Response
+"
+autowrap_mode = 3
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
 unique_name_in_owner = true
