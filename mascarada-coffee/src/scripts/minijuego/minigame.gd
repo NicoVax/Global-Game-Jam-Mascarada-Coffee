@@ -2,7 +2,10 @@ extends Node2D
 
 @onready var ingredients: Node2D = $Ingredients
 @onready var drink_station: Node = $Drink_station
+@export var ingredientes_disponibles: Array[IngredientesDB.Ingredientes] = []
+
 var actual_coctail: Trago
+var modo_un_solo_uso: bool = false
 
 const UI_BOTON_NEUTRO = preload("res://_assets/audio/sfx/UI/UI_Boton_Neutro.mp3")
 const UI_BOTON_CONFIRMAR = preload("res://_assets/audio/sfx/UI/UI_Boton_Confirmar.mp3")
@@ -10,6 +13,12 @@ const UI_BOTON_CONFIRMAR = preload("res://_assets/audio/sfx/UI/UI_Boton_Confirma
 signal served_coctail(trago: Trago)
 signal ingredient_selected
 signal cocktail_complete
+
+#var ingredientes_disponibles2:Array[IngredientesDB.Ingredientes] = []
+#var ingredientes_disponibles:Array[IngredientesDB.Ingredientes] = [IngredientesDB.Ingredientes.FERNET,IngredientesDB.Ingredientes.WHISKY,
+#IngredientesDB.Ingredientes.GASEOSA,IngredientesDB.Ingredientes.JUGO,IngredientesDB.Ingredientes.RON,
+#IngredientesDB.Ingredientes.HIELO,IngredientesDB.Ingredientes.NIEVE]
+
 #region Inicialización
 
 func _ready() -> void:
@@ -20,7 +29,12 @@ func _ready() -> void:
 func _init_new_coctail() -> void:
 	actual_coctail = Trago.new()
 	clean_ui()
-	habilitar_ingredientes_iniciales()
+	
+	if ingredientes_disponibles.is_empty():
+		habilitar_ingredientes_iniciales()
+	else:
+		_aplicar_filtro_ingredientes()
+		
 	deshabilitar_boton_entregar()
 	
 
@@ -28,13 +42,18 @@ func _init_new_coctail() -> void:
 
 #region Coctail functions
 
-func _on_ingrediente_seleccionado(id: int, nombre: String) -> void:
+
+func _on_ingrediente_seleccionado(id: IngredientesDB.Ingredientes) -> void:
 	ingredient_selected.emit()
-	if not actual_coctail.add_ingrediente(id, nombre):
+	if not actual_coctail.add_ingrediente(id):
 		return
 	
-	if actual_coctail.get_cantidad() == 1:
+	if actual_coctail.get_cantidad() == 1 && !modo_un_solo_uso && ingredientes_disponibles.is_empty():
 		habilitar_ingredientes()
+	
+	if modo_un_solo_uso:
+		ingredients.bloquear_ingrediente(id)
+		
 	
 	actualizar_ui()
 		
@@ -51,7 +70,13 @@ func _on_trago_completo() -> void:
 func limpiar_trago() -> void:
 	actual_coctail.reset()
 	clean_ui()
-	habilitar_ingredientes_iniciales()
+	
+	if actual_coctail.get_cantidad() == 1 && !modo_un_solo_uso && ingredientes_disponibles.is_empty():
+		habilitar_ingredientes_iniciales()
+	
+	if modo_un_solo_uso:
+		inicializar_con_ingredientes(ingredientes_disponibles)
+		
 	deshabilitar_boton_entregar()
 
 func entregar_trago() -> void:
@@ -76,6 +101,28 @@ func habilitar_ingredientes_iniciales() -> void:
 ## Bloquea todos los ingredientes
 func bloquear_ingredientes() -> void:
 	ingredients.bloquear_todos()
+
+## Inicializa el minijuego con una lista específica de ingredientes
+func inicializar_con_ingredientes(ingredientes: Array[IngredientesDB.Ingredientes] = []) -> void:
+	ingredientes_disponibles = ingredientes
+	_aplicar_filtro_ingredientes()
+
+## Bloquea todos los ingredientes excepto los de la lista disponible
+func _aplicar_filtro_ingredientes() -> void:
+	if ingredientes_disponibles.is_empty():
+		# Si no hay filtro, habilitar todos
+		ingredients.habilitar_todos()
+		return
+	
+	# Deshabilitar todos primero
+	ingredients.bloquear_todos()
+	
+	# Habilitar solo los disponibles
+	for ingrediente_id in ingredientes_disponibles:
+		ingredients.habilitar_ingrediente(ingrediente_id)
+
+func cambiar_a_un_solo_uso() -> void:
+	modo_un_solo_uso = !modo_un_solo_uso
 
 #endregion
 
@@ -123,6 +170,14 @@ func deshabilitar_boton_entregar() -> void:
 	if drink_station.has_node("Entrega"):
 		drink_station.entrega.disabled = true
 
+
+func _on_entrega_mouse_entered() -> void:
+	AudioController.play_sfx(UI_BOTON_NEUTRO, "UI")
+
+
+func _on_new_try_mouse_entered() -> void:
+	AudioController.play_sfx(UI_BOTON_NEUTRO, "UI")
+
 #endregion
 
 #region Manejo del Minijuego
@@ -143,11 +198,3 @@ func _on_entrega_pressed() -> void:
 	AudioController.play_sfx(UI_BOTON_CONFIRMAR, "UI")
 
 #endregion
-
-
-func _on_entrega_mouse_entered() -> void:
-	AudioController.play_sfx(UI_BOTON_NEUTRO, "UI")
-
-
-func _on_new_try_mouse_entered() -> void:
-	AudioController.play_sfx(UI_BOTON_NEUTRO, "UI")

@@ -13,14 +13,14 @@ func _ready() -> void:
 
 #region Signals
 
-func _on_selected_alcohol(drink_id:int,drink_name:String):
-	emit_signal("used_ingrdient",drink_id,drink_name)
+func _on_selected_alcohol(drink_id:IngredientesDB.Ingredientes):
+	emit_signal("used_ingrdient",drink_id)
 	
-func _on_selected_drink(drink_id:int,drink_name:String):
-	emit_signal("used_ingrdient",drink_id,drink_name)
+func _on_selected_drink(drink_id:IngredientesDB.Ingredientes):
+	emit_signal("used_ingrdient",drink_id)
 
-func _on_misc_selected(drink_id:int,drink_name:String):
-	emit_signal("used_ingrdient",drink_id,drink_name)
+func _on_misc_selected(drink_id:IngredientesDB.Ingredientes):
+	emit_signal("used_ingrdient",drink_id)
 
 #endregion
 
@@ -35,6 +35,24 @@ func habilitar_todos() -> void:
 
 func bloquear_todos() -> void:
 	_set_ingredientes_activos(false)
+
+func habilitar_ingrediente(id: IngredientesDB.Ingredientes) -> void:
+	var ingrediente = _buscar_ingrediente_por_id(id)
+	if ingrediente:
+		ingrediente.set_activo(true)
+
+## Bloquea un ingrediente específico por su ID
+func bloquear_ingrediente(id: IngredientesDB.Ingredientes) -> void:
+	var ingrediente = _buscar_ingrediente_por_id(id)
+	if ingrediente:
+		ingrediente.set_activo(false)
+		
+func _buscar_ingrediente_por_id(id: IngredientesDB.Ingredientes) -> Ingrediente:
+	for categoria in [alcohols, drinks, miscellaneous]:
+		for ingrediente in categoria.get_children():
+			if ingrediente is Ingrediente and ingrediente.drink_id == id:
+				return ingrediente
+	return null
 
 func _set_ingredientes_activos(activo: bool) -> void:
 	for categoria in [alcohols, drinks, miscellaneous]:
