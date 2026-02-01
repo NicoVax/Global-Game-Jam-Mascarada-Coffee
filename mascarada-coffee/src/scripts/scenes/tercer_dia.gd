@@ -115,7 +115,7 @@ func _ready():
 			LevelManager.load_level(4),
 		CONNECT_ONE_SHOT
 	)
-	screen_fade.play_day_transition("finish_day")
+	screen_fade.play_day_transition("Fin del Juego")
 	
 func initialize_scene():
 
