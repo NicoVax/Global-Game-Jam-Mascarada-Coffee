@@ -28,8 +28,8 @@ func _on_back_to_game_button_pressed() -> void:
 
 func _on_options_button_pressed() -> void:
 	AudioController.play_sfx(SFX_UI_ENTER, "UI")
-	#menu.hide()
-	#options.show()	
+	menu.hide()
+	options.show()	
 	
 
 func _on_exit_button_pressed() -> void:
