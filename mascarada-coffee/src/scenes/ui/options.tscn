@@ -1,0 +1,124 @@
+[gd_scene load_steps=5 format=3 uid="uid://c2vd4gdvojtnm"]
+
+[ext_resource type="Script" uid="uid://kpth33nt4md4" path="res://src/scripts/ui/options.gd" id="1_sdved"]
+[ext_resource type="FontFile" uid="uid://bhb83sl8oq67" path="res://_assets/fonts/Noto_Serif/NotoSerif-Regular.ttf" id="2_kx8bn"]
+[ext_resource type="FontFile" uid="uid://1fj04lwua2gj" path="res://_assets/fonts/Playwrite_NZ_Basic/PlaywriteNZBasic-Regular.ttf" id="3_ot1hp"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_bpdy7"]
+font = ExtResource("3_ot1hp")
+font_size = 64
+
+[node name="Options" type="CanvasLayer"]
+layer = 2
+visible = false
+script = ExtResource("1_sdved")
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 128
+theme_override_constants/margin_top = 128
+theme_override_constants/margin_right = 128
+theme_override_constants/margin_bottom = 128
+
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer"]
+layout_mode = 2
+theme_override_constants/margin_left = 64
+theme_override_constants/margin_top = 16
+theme_override_constants/margin_right = 64
+theme_override_constants/margin_bottom = 16
+
+[node name="GridContainer" type="GridContainer" parent="MarginContainer/MarginContainer"]
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_constants/h_separation = 16
+theme_override_constants/v_separation = 16
+columns = 2
+
+[node name="MusicLabel" type="Label" parent="MarginContainer/MarginContainer/GridContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_fonts/font = ExtResource("2_kx8bn")
+theme_override_font_sizes/font_size = 64
+text = "Música"
+label_settings = SubResource("LabelSettings_bpdy7")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="MusicSlider" type="HSlider" parent="MarginContainer/MarginContainer/GridContainer"]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+theme_override_constants/center_grabber = 16
+max_value = 1.0
+step = 0.05
+value = 1.0
+
+[node name="SFXLabel" type="Label" parent="MarginContainer/MarginContainer/GridContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+text = "SFX"
+label_settings = SubResource("LabelSettings_bpdy7")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="SFXSlider" type="HSlider" parent="MarginContainer/MarginContainer/GridContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+theme_override_constants/center_grabber = 16
+max_value = 1.0
+step = 0.05
+value = 1.0
+
+[node name="DialogueLabel" type="Label" parent="MarginContainer/MarginContainer/GridContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+text = "Diálogos"
+label_settings = SubResource("LabelSettings_bpdy7")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="DialogueSlider" type="HSlider" parent="MarginContainer/MarginContainer/GridContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+theme_override_constants/center_grabber = 16
+max_value = 1.0
+step = 0.05
+value = 1.0
+
+[node name="UILabel" type="Label" parent="MarginContainer/MarginContainer/GridContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+text = "UI"
+label_settings = SubResource("LabelSettings_bpdy7")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="UISlider" type="HSlider" parent="MarginContainer/MarginContainer/GridContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+theme_override_constants/center_grabber = 16
+max_value = 1.0
+step = 0.05
+value = 1.0
+
+[node name="BackMenu" type="Button" parent="MarginContainer"]
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 8
+theme_override_fonts/font = ExtResource("3_ot1hp")
+theme_override_font_sizes/font_size = 64
+text = "Volver al Menú"
+
+[connection signal="value_changed" from="MarginContainer/MarginContainer/GridContainer/MusicSlider" to="." method="_on_music_slider_value_changed"]
+[connection signal="value_changed" from="MarginContainer/MarginContainer/GridContainer/SFXSlider" to="." method="_on_sfx_slider_value_changed"]
+[connection signal="value_changed" from="MarginContainer/MarginContainer/GridContainer/DialogueSlider" to="." method="_on_dialogue_slider_value_changed"]
+[connection signal="value_changed" from="MarginContainer/MarginContainer/GridContainer/UISlider" to="." method="_on_ui_slider_value_changed"]
+[connection signal="pressed" from="MarginContainer/BackMenu" to="." method="_on_back_menu_pressed"]
