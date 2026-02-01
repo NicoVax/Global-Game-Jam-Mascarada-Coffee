@@ -29,6 +29,7 @@ func _on_misc_selected(drink_id:IngredientesDB.Ingredientes):
 func habilitar_ingredientes_iniciales() -> void:
 	_set_ingredientes_activos_de_(alcohols,true)
 	_set_ingredientes_activos_de_(drinks,true)
+	_set_ingredientes_activos_de_(miscellaneous,false)
 
 func habilitar_todos() -> void:
 	_set_ingredientes_activos(true)

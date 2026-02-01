@@ -37,6 +37,11 @@ signal switched_to_bar
 signal day_finished
 var served_drink: Trago
 
+var ingredientes_disponibles:Array[IngredientesDB.Ingredientes] = [IngredientesDB.Ingredientes.FERNET,
+IngredientesDB.Ingredientes.VODKA,
+IngredientesDB.Ingredientes.GASEOSA,IngredientesDB.Ingredientes.FRASCO_POLVO,
+IngredientesDB.Ingredientes.HIELO,IngredientesDB.Ingredientes.NIEVE]
+
 @export var confrontation_ending_drink: Trago
 @export var oblivion_ending_drink: Trago
 
@@ -67,6 +72,8 @@ func _ready():
 	animation_player.play_backwards("amalia_interruption")
 	await get_tree().create_timer(1).timeout
 	dialogue_system.start_dialogue(alma_continued_dialogue)
+	minigame.cambiar_a_un_solo_uso()
+	minigame.inicializar_con_ingredientes()
 	await switched_to_minigame
 	_bar_de_noche()
 	await switched_to_bar
