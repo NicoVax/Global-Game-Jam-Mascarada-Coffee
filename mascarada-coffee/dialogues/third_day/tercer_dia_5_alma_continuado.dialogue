@@ -55,12 +55,11 @@ Alma: ¿Alguna vez perdiste a alguien?
 
 
 - "Afortunadamente no."
-	do score.add_to_forget_ending(1)
+	do PuntajeController.aumentar_puntaje()
 	Automata: …
 	Automata: Afortunadamente…no.
 	Automata: Nunca fui lo suficientemente cercano a nadie como para experimentar el dolor de la [i]muerte[/i].
 - "No puedo perder si no poseo."
-	do score.add_to_confront_ending(1)
 	Automata: El término “perder” significa que antes debo “poseer”, y yo no [i]poseo[/i] nada.
 	Automata: Solo tengo este cuerpo averiado con el cual me muevo, inundado de recuerdos y traumas ajenos.
 	Automata: Como los suyos.
@@ -69,7 +68,7 @@ Alma: ¿Nunca tuviste un amigo?
 Alma: Ya sabés…
 Alma: Al cual apreciar… y eso.
 - "Atiendo a muchos clientes, ninguno se ha interesado por mí antes."
-	do score.add_to_forget_ending(1)
+	do PuntajeController.aumentar_puntaje()
 	Automata: Infinidad de clientes van y vienen.
 	Automata: Todos en su mundo, todos ocupados, confundidos, ajetreados o estresados.
 	Automata: Pero ninguno se ha interesado en mí lo suficiente como para considerarme un…
@@ -78,7 +77,6 @@ Alma: Al cual apreciar… y eso.
 
 
 - "No tengo amigos, hay cosas más importantes que eso."
-	do score.add_to_confront_ending(1)
 	Automata: Nunca tuve la dicha de ser, tener, ni considerarme un amigo.
 	Automata: Esas son cosas que se escapan de mi minucioso control.
 	Automata: Y que tampoco me quitan el “sueño”.
