@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://yju3d0htolsr"
+path="res://.godot/imported/primer_dia_9_inspectora.dialogue-780dc72ddb2e2735983ac40b5ff39711.tres"
+
+[deps]
+
+source_file="res://dialogues/first_day/primer_dia_9_inspectora.dialogue"
+dest_files=["res://.godot/imported/primer_dia_9_inspectora.dialogue-780dc72ddb2e2735983ac40b5ff39711.tres"]
+
+[params]
+
+defaults=true
