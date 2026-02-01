@@ -1,8 +1,8 @@
-[gd_scene load_steps=52 format=4 uid="uid://cfqt0512ubay6"]
+[gd_scene load_steps=53 format=4 uid="uid://cfqt0512ubay6"]
 
 [ext_resource type="Script" uid="uid://b67u8qtav70fy" path="res://src/scripts/minijuego/minigame.gd" id="1_c0qpf"]
 [ext_resource type="Script" uid="uid://dedbdbhefqyr0" path="res://src/scripts/minijuego/ingredients.gd" id="2_g46x8"]
-[ext_resource type="Texture2D" uid="uid://bssvlggm0f7el" path="res://_assets/art/background/Fondo_atras.png" id="2_ul5xp"]
+[ext_resource type="Texture2D" uid="uid://sdxocwe5i252" path="res://_assets/art/background/Fondo_Mini3.png" id="2_k82jv"]
 [ext_resource type="Script" uid="uid://dt4frm85jxlrr" path="res://src/scripts/minijuego/alcohols.gd" id="3_wd58g"]
 [ext_resource type="PackedScene" uid="uid://t4p2nx60840c" path="res://src/scenes/minijuego/ingredient.tscn" id="4_8fdfx"]
 [ext_resource type="Script" uid="uid://cij8013bymbpg" path="res://src/scripts/minijuego/drinks.gd" id="5_7x535"]
@@ -35,6 +35,7 @@
 [ext_resource type="AudioStream" uid="uid://da1cv3vd1yrs2" path="res://_assets/audio/sfx/minigame/bebida/Orbe_del_Olvido.mp3" id="29_s5a6a"]
 [ext_resource type="Texture2D" uid="uid://dyc7hq5cgr5ms" path="res://_assets/art/minigame/Orbe.png" id="30_s5a6a"]
 [ext_resource type="FontFile" uid="uid://dcvupmvcn68sx" path="res://_assets/fonts/Noto_Serif/NotoSerif-Bold.ttf" id="32_boryd"]
+[ext_resource type="Texture2D" uid="uid://4m3neouimd6h" path="res://_assets/art/minigame/_drink_recipes_big.png" id="33_k82jv"]
 [ext_resource type="Theme" uid="uid://du1j5cqsmn7wo" path="res://src/scenes/ui/tema_botones.tres" id="33_qrkdy"]
 
 [sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_65yhh"]
@@ -123,8 +124,9 @@ stream_2/stream = ExtResource("8_0ujc4")
 script = ExtResource("1_c0qpf")
 
 [node name="Fondo" type="Sprite2D" parent="."]
-position = Vector2(964, 548)
-texture = ExtResource("2_ul5xp")
+position = Vector2(958.5, 540)
+scale = Vector2(0.7480468, 0.75)
+texture = ExtResource("2_k82jv")
 
 [node name="Ingredients" type="Node2D" parent="."]
 script = ExtResource("2_g46x8")
@@ -133,33 +135,37 @@ script = ExtResource("2_g46x8")
 script = ExtResource("3_wd58g")
 
 [node name="Fernet" parent="Ingredients/Alcoholic_drinks" instance=ExtResource("4_8fdfx")]
-position = Vector2(205, 240)
+position = Vector2(161, 207)
 ingredient_sound = SubResource("AudioStreamRandomizer_65yhh")
 escalado = Vector2(0.3, 0.3)
 drink_id = 1
 imagen = ExtResource("6_gbkwa")
 
 [node name="Ron" parent="Ingredients/Alcoholic_drinks" instance=ExtResource("4_8fdfx")]
-position = Vector2(361, 242)
+position = Vector2(278, 206)
 ingredient_sound = SubResource("AudioStreamRandomizer_0ujc4")
+escalado = Vector2(0.3, 0.3)
 drink_id = 2
 imagen = ExtResource("7_dqeu8")
 
 [node name="Whisky" parent="Ingredients/Alcoholic_drinks" instance=ExtResource("4_8fdfx")]
-position = Vector2(510, 241)
+position = Vector2(392, 205)
 ingredient_sound = SubResource("AudioStreamRandomizer_3qxy1")
+escalado = Vector2(0.3, 0.3)
 drink_id = 3
 imagen = ExtResource("8_w6gkg")
 
 [node name="Tequila" parent="Ingredients/Alcoholic_drinks" instance=ExtResource("4_8fdfx")]
-position = Vector2(208, 396)
+position = Vector2(516, 203)
 ingredient_sound = SubResource("AudioStreamRandomizer_74kqp")
+escalado = Vector2(0.3, 0.3)
 drink_id = 4
 imagen = ExtResource("9_53naw")
 
 [node name="Vodka" parent="Ingredients/Alcoholic_drinks" instance=ExtResource("4_8fdfx")]
-position = Vector2(394, 390)
+position = Vector2(200, 764)
 ingredient_sound = SubResource("AudioStreamRandomizer_0okdv")
+escalado = Vector2(0.3, 0.3)
 drink_id = 5
 imagen = ExtResource("10_fctxn")
 
@@ -168,20 +174,22 @@ position = Vector2(0, 766)
 script = ExtResource("5_7x535")
 
 [node name="Gaseosa" parent="Ingredients/Drinks" instance=ExtResource("4_8fdfx")]
-position = Vector2(1523, -334)
+position = Vector2(1447, -617)
 ingredient_sound = SubResource("AudioStreamRandomizer_gbkwa")
+escalado = Vector2(0.4, 0.4)
 drink_id = 12
 imagen = ExtResource("7_hanw1")
 
 [node name="Cafe" parent="Ingredients/Drinks" instance=ExtResource("4_8fdfx")]
-position = Vector2(1555, -595)
+position = Vector2(1082, -333)
 ingredient_sound = SubResource("AudioStreamRandomizer_dqeu8")
 drink_id = 13
 imagen = ExtResource("13_0xp47")
 
 [node name="Jugo" parent="Ingredients/Drinks" instance=ExtResource("4_8fdfx")]
-position = Vector2(1518, -188)
+position = Vector2(1590, -527)
 ingredient_sound = SubResource("AudioStreamRandomizer_w6gkg")
+escalado = Vector2(0.19, 0.19)
 drink_id = 14
 imagen = ExtResource("6_s3uup")
 
@@ -190,51 +198,60 @@ position = Vector2(0, 383)
 script = ExtResource("6_g46x8")
 
 [node name="Encendedor" parent="Ingredients/Miscellaneous" instance=ExtResource("4_8fdfx")]
-position = Vector2(337, 258)
+position = Vector2(151, 12)
 ingredient_sound = SubResource("AudioStreamRandomizer_53naw")
 drink_id = 6
 imagen = ExtResource("16_302xy")
 
 [node name="Bidon_Nafta" parent="Ingredients/Miscellaneous" instance=ExtResource("4_8fdfx")]
-position = Vector2(233, 464)
+position = Vector2(333, 183)
 ingredient_sound = SubResource("AudioStreamRandomizer_fctxn")
+escalado = Vector2(0.4, 0.4)
 drink_id = 7
 imagen = ExtResource("22_s5a6a")
 
 [node name="Frasco_polvo" parent="Ingredients/Miscellaneous" instance=ExtResource("4_8fdfx")]
-position = Vector2(660, 192)
+position = Vector2(312, 16)
 drink_id = 8
 imagen = ExtResource("18_fctho")
 
 [node name="Hielo" parent="Ingredients/Miscellaneous" instance=ExtResource("4_8fdfx")]
-position = Vector2(1640, 306)
+position = Vector2(1694, 355)
 ingredient_sound = SubResource("AudioStreamRandomizer_0xp47")
+escalado = Vector2(0.4, 0.4)
 drink_id = 9
 imagen = ExtResource("9_rynp6")
 
 [node name="Nieve" parent="Ingredients/Miscellaneous" instance=ExtResource("4_8fdfx")]
-position = Vector2(1653, 138)
+position = Vector2(1449, 407)
+escalado = Vector2(0.3, 0.3)
 drink_id = 10
 imagen = ExtResource("28_fpmlp")
 
 [node name="Orbe_olvido" parent="Ingredients/Miscellaneous" instance=ExtResource("4_8fdfx")]
-position = Vector2(1302, 427)
+position = Vector2(480, 10)
 ingredient_sound = ExtResource("29_s5a6a")
 drink_id = 11
 imagen = ExtResource("30_s5a6a")
 
 [node name="Drink_station" type="Node2D" parent="."]
-position = Vector2(550, 766)
+position = Vector2(545, 783)
 script = ExtResource("6_of52y")
 
 [node name="Shaker" parent="Drink_station" instance=ExtResource("7_d5yvv")]
-position = Vector2(418, -13)
+position = Vector2(401, -7)
+
+[node name="ColorRect" type="Sprite2D" parent="Drink_station"]
+position = Vector2(-62, 13)
+rotation = -0.2617994
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("33_k82jv")
 
 [node name="Coctail_ingredients" type="VBoxContainer" parent="Drink_station"]
-offset_left = -199.37056
-offset_top = -89.35632
-offset_right = -75.37056
-offset_bottom = 222.64368
+offset_left = -156.00002
+offset_top = -115.0
+offset_right = -32.000015
+offset_bottom = 197.0
 rotation = -0.2617994
 alignment = 1
 
@@ -278,7 +295,8 @@ theme_override_font_sizes/font_size = 36
 text = "Reintentar"
 
 [node name="Drink_recipes_small" parent="." instance=ExtResource("14_hanw1")]
-position = Vector2(1189, 170)
+position = Vector2(1202, 146)
+rotation = -0.2617994
 
 [node name="Drink_recipes_big" parent="." instance=ExtResource("15_rynp6")]
 position = Vector2(1032, 1567)
