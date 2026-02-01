@@ -44,6 +44,6 @@ Mujer de Media Mascara: …Uf.
 Mujer de Media Mascara: ¿Hace [b]frío[/b] acá o soy yo?
 Mujer de Media Mascara: Parecés un poco perdido, ¿necesitás ayuda?
 Mujer de Media Mascara: Las botellas están detrás tuyo.
-Mujer de Media Mascara: Apretá [b]Click Izquierdo[/b] sobre la flecha de abajo para darte vuelta.
+Mujer de Media Mascara: Apretá [b]Click Izquierdo[/b] sobre el boton de abajo para darte vuelta.
 do drink_requested.emit()
 => END

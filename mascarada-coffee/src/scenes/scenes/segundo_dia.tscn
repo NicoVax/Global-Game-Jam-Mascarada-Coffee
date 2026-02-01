@@ -1,4 +1,4 @@
-[gd_scene load_steps=133 format=3 uid="uid://ch4sl6mkwhrdl"]
+[gd_scene load_steps=134 format=3 uid="uid://ch4sl6mkwhrdl"]
 
 [ext_resource type="Script" uid="uid://b8xf5ut5y5ncd" path="res://src/scripts/scenes/segundo_dia.gd" id="1_bbrcl"]
 [ext_resource type="Texture2D" uid="uid://dlljbchyxxuo6" path="res://_assets/art/background/cafe_prov.png" id="1_suc6l"]
@@ -8,7 +8,8 @@
 [ext_resource type="Resource" uid="uid://bmotts6yumgtl" path="res://dialogues/second_day/segundo_dia_2.1_aka_primer_trago_correcto.dialogue" id="3_igmjl"]
 [ext_resource type="PackedScene" uid="uid://cfqt0512ubay6" path="res://src/scenes/scenes/minigame.tscn" id="3_qts07"]
 [ext_resource type="Resource" uid="uid://paur7ikp5jud" path="res://dialogues/second_day/segundo_dia_2.2_aka_primer_trago_incorrecto.dialogue" id="4_q1ase"]
-[ext_resource type="PackedScene" path="res://src/scenes/scenes/boton_ir_a_hacer_trago.tscn" id="4_suc6l"]
+[ext_resource type="Resource" uid="uid://duswp7i3gqh8d" path="res://dialogues/second_day/segundo_dia_1.1_aka_entrada_continuado.dialogue" id="4_qkw0t"]
+[ext_resource type="PackedScene" uid="uid://bkuwjh32xvadl" path="res://src/scenes/scenes/boton_ir_a_hacer_trago.tscn" id="4_suc6l"]
 [ext_resource type="Resource" uid="uid://dhitxp4q5unye" path="res://dialogues/second_day/segundo_dia_3.1_aka_segundo_trago_correcto.dialogue" id="5_fnbsb"]
 [ext_resource type="PackedScene" uid="uid://dogylvttxndjp" path="res://vn_system/dialogue_system.tscn" id="5_oxp2o"]
 [ext_resource type="Resource" uid="uid://cdmytky3vvh4" path="res://dialogues/second_day/segundo_dia_3.2_aka_segundo_trago_incorrecto.dialogue" id="6_fhict"]
@@ -456,30 +457,6 @@ animations = [{
 
 [sub_resource type="Animation" id="Animation_kymem"]
 length = 0.001
-tracks/0/type = "value"
-tracks/0/imported = false
-tracks/0/enabled = true
-tracks/0/path = NodePath("Fondo/NPC:position")
-tracks/0/interp = 1
-tracks/0/loop_wrap = true
-tracks/0/keys = {
-"times": PackedFloat32Array(0),
-"transitions": PackedFloat32Array(1),
-"update": 0,
-"values": [Vector2(943, 544)]
-}
-tracks/1/type = "value"
-tracks/1/imported = false
-tracks/1/enabled = true
-tracks/1/path = NodePath("Fondo/NPC:modulate")
-tracks/1/interp = 1
-tracks/1/loop_wrap = true
-tracks/1/keys = {
-"times": PackedFloat32Array(0),
-"transitions": PackedFloat32Array(1),
-"update": 0,
-"values": [Color(1, 1, 1, 1)]
-}
 
 [sub_resource type="Animation" id="Animation_drsg6"]
 resource_name = "change_npc"
@@ -625,6 +602,7 @@ script = ExtResource("1_bbrcl")
 first_correct_drink = SubResource("Resource_q1ase")
 second_correct_drink = SubResource("Resource_igmjl")
 aka_entry_dialogue = ExtResource("2_xpmtg")
+aka_entry_dialogue_continued = ExtResource("4_qkw0t")
 aka_first_drink_correct_dialogue = ExtResource("3_igmjl")
 aka_first_drink_wrong_dialogue = ExtResource("4_q1ase")
 aka_second_drink_correct_dialogue = ExtResource("5_fnbsb")
@@ -644,6 +622,7 @@ position = Vector2(963.67816, 535.2717)
 texture = ExtResource("12_od7mp")
 
 [node name="NPC" type="Sprite2D" parent="Fondo"]
+modulate = Color(1, 1, 1, 0)
 position = Vector2(943, 544)
 scale = Vector2(1.8594383, 1.8594383)
 texture = ExtResource("2_bbrcl")

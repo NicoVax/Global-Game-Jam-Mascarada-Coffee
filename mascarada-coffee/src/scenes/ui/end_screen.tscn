@@ -1,0 +1,238 @@
+[gd_scene load_steps=18 format=3 uid="uid://dlmxj3nfvr5fc"]
+
+[ext_resource type="Script" uid="uid://bkf87x3ikhmmd" path="res://src/scenes/ui/end_screen.gd" id="1_f8w0j"]
+[ext_resource type="Shader" uid="uid://eskvsdfglr4a" path="res://shaders/main_menu.gdshader" id="2_vvbvj"]
+[ext_resource type="Texture2D" uid="uid://cq1b0icymh1ie" path="res://_assets/art/background/Esc_Cafe_Noche_A.png" id="3_cff5b"]
+[ext_resource type="FontFile" uid="uid://1fj04lwua2gj" path="res://_assets/fonts/Playwrite_NZ_Basic/PlaywriteNZBasic-Regular.ttf" id="5_vkloj"]
+[ext_resource type="Theme" uid="uid://du1j5cqsmn7wo" path="res://src/scenes/ui/tema_botones.tres" id="6_5kpuc"]
+[ext_resource type="Texture2D" uid="uid://bgwusr0cugrkd" path="res://_assets/art/UI Global.png" id="7_vet8a"]
+[ext_resource type="PackedScene" uid="uid://c2vd4gdvojtnm" path="res://src/scenes/ui/options.tscn" id="8_veewk"]
+[ext_resource type="Script" uid="uid://037kbgry38pv" path="res://src/scripts/ui/credits.gd" id="9_1osc4"]
+[ext_resource type="PackedScene" uid="uid://byoae3175t3tc" path="res://src/scenes/ui/screen_fade.tscn" id="10_t3x6a"]
+[ext_resource type="AudioStream" uid="uid://ck0fa6e5vuq3t" path="res://_assets/audio/music/main_menu/menu_intro.mp3" id="11_37yoi"]
+[ext_resource type="AudioStream" uid="uid://dj0x4owkqgrub" path="res://_assets/audio/music/main_menu/menu_loop.mp3" id="12_87acw"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_yl70w"]
+shader = ExtResource("2_vvbvj")
+shader_parameter/blur_size = 5.0
+
+[sub_resource type="LabelSettings" id="LabelSettings_loxbe"]
+font = ExtResource("5_vkloj")
+font_size = 64
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_y43py"]
+texture = ExtResource("7_vet8a")
+texture_margin_left = 25.0
+texture_margin_top = 25.0
+texture_margin_right = 25.0
+texture_margin_bottom = 25.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_eol2s"]
+texture = ExtResource("7_vet8a")
+texture_margin_left = 25.0
+texture_margin_top = 25.0
+texture_margin_right = 25.0
+texture_margin_bottom = 25.0
+modulate_color = Color(0.85490197, 0.85490197, 0.85490197, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_dd50b"]
+font = ExtResource("5_vkloj")
+font_size = 48
+
+[sub_resource type="AudioStreamInteractive" id="AudioStreamInteractive_kw0eb"]
+clip_count = 2
+clip_0/name = &"Menu Intro"
+clip_0/stream = ExtResource("11_37yoi")
+clip_0/auto_advance = 1
+clip_0/next_clip = 1
+clip_1/name = &"Menu Loop"
+clip_1/stream = ExtResource("12_87acw")
+clip_1/auto_advance = 0
+
+[node name="EndScreen" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_f8w0j")
+
+[node name="Background" type="CanvasLayer" parent="."]
+
+[node name="TextureRect" type="TextureRect" parent="Background"]
+material = SubResource("ShaderMaterial_yl70w")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("3_cff5b")
+metadata/_edit_use_anchors_ = true
+
+[node name="CanvasModulate" type="CanvasModulate" parent="Background"]
+color = Color(0.07284262, 0.072842635, 0.072842605, 1)
+
+[node name="Main" type="CanvasLayer" parent="."]
+
+[node name="MarginContainer" type="MarginContainer" parent="Main"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 128
+theme_override_constants/margin_top = 128
+theme_override_constants/margin_right = 128
+theme_override_constants/margin_bottom = 128
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Main/MarginContainer"]
+layout_mode = 2
+theme_override_constants/separation = 64
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Main/MarginContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/separation = 64
+alignment = 1
+
+[node name="Titulo" type="Label" parent="Main/MarginContainer/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+text = "Fin"
+label_settings = SubResource("LabelSettings_loxbe")
+
+[node name="Titulo" type="Label" parent="Main/MarginContainer/VBoxContainer"]
+layout_mode = 2
+text = "¡Muchas gracias por jugar!"
+label_settings = SubResource("LabelSettings_loxbe")
+horizontal_alignment = 1
+
+[node name="PlayButton" type="Button" parent="Main/MarginContainer/VBoxContainer"]
+custom_minimum_size = Vector2(512, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 6
+theme = ExtResource("6_5kpuc")
+theme_override_fonts/font = ExtResource("5_vkloj")
+theme_override_font_sizes/font_size = 64
+theme_override_styles/normal = SubResource("StyleBoxTexture_y43py")
+theme_override_styles/hover = SubResource("StyleBoxTexture_eol2s")
+text = "Ir al Menu Principal
+"
+
+[node name="Options" parent="." instance=ExtResource("8_veewk")]
+
+[node name="Credits" type="CanvasLayer" parent="."]
+visible = false
+script = ExtResource("9_1osc4")
+
+[node name="MarginContainer" type="MarginContainer" parent="Credits"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 128
+theme_override_constants/margin_top = 128
+theme_override_constants/margin_right = 128
+theme_override_constants/margin_bottom = 128
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Credits/MarginContainer"]
+layout_mode = 2
+theme_override_constants/separation = 64
+
+[node name="Team" type="Label" parent="Credits/MarginContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 48
+text = "Mad Rabbit Team"
+label_settings = SubResource("LabelSettings_dd50b")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Credits/MarginContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme_override_constants/separation = 64
+
+[node name="Label" type="Label" parent="Credits/MarginContainer/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+theme_override_font_sizes/font_size = 48
+text = "Producción
+
+Nicolás"
+label_settings = SubResource("LabelSettings_dd50b")
+horizontal_alignment = 1
+
+[node name="Label2" type="Label" parent="Credits/MarginContainer/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+theme_override_font_sizes/font_size = 48
+text = "Arte 2D
+
+Luna
+Mel
+"
+label_settings = SubResource("LabelSettings_dd50b")
+horizontal_alignment = 1
+
+[node name="Label3" type="Label" parent="Credits/MarginContainer/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+theme_override_font_sizes/font_size = 48
+text = "Audio
+
+Kichi
+Lucas
+"
+label_settings = SubResource("LabelSettings_dd50b")
+horizontal_alignment = 1
+
+[node name="Label4" type="Label" parent="Credits/MarginContainer/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+theme_override_font_sizes/font_size = 48
+text = "Narrativa
+
+Mel
+Luna
+Nicolás
+Mariano
+"
+label_settings = SubResource("LabelSettings_dd50b")
+horizontal_alignment = 1
+
+[node name="Label5" type="Label" parent="Credits/MarginContainer/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+theme_override_font_sizes/font_size = 48
+text = "Programación
+
+Lautaro
+Mariano
+Martín
+Miguel"
+label_settings = SubResource("LabelSettings_dd50b")
+horizontal_alignment = 1
+
+[node name="BackMenu2" type="Button" parent="Credits/MarginContainer"]
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 8
+theme_override_fonts/font = ExtResource("5_vkloj")
+theme_override_font_sizes/font_size = 64
+text = "Volver al Menú"
+
+[node name="ScreenFade" parent="." instance=ExtResource("10_t3x6a")]
+layout_mode = 1
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
+stream = SubResource("AudioStreamInteractive_kw0eb")
+autoplay = true
+bus = &"Music"
+
+[connection signal="pressed" from="Main/MarginContainer/VBoxContainer/PlayButton" to="." method="_go_to_main_menu"]
+[connection signal="pressed" from="Credits/MarginContainer/BackMenu2" to="Credits" method="_on_back_menu_2_pressed"]

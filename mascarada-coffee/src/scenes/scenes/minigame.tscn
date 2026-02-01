@@ -228,7 +228,6 @@ position = Vector2(550, 766)
 script = ExtResource("6_of52y")
 
 [node name="Shaker" parent="Drink_station" instance=ExtResource("7_d5yvv")]
-z_index = 4
 position = Vector2(418, -13)
 
 [node name="Coctail_ingredients" type="VBoxContainer" parent="Drink_station"]

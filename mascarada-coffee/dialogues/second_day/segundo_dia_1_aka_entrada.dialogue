@@ -1,84 +1,14 @@
 ~ start
-set locals.pediste_algo_especifico = false
-set locals.analizaste_al_hombre = false
-set locals.preguntaste_que_quiere = false
-set locals.preguntaste_si_quiere_algo_particular = false
-set locals.preguntaste_que_le_inquieta = false
-set locals.preguntaste_por_que_quiere_olvidar = false
-set locals.preguntaste_porque_quiere_dejar_de_ser = false
-set locals.dijiste_que_lo_escuchas = false
-set locals.dijiste_ni_muerto_ni_vivo = false
-
 Un hombre hace presencia en el local, llega agitado
 Al sentarse puede notarse una leve pero repetida respiración
 El hombre no dice nada, solo ves el humo de su casco
 - "Bienvenido señor, ¿en que puedo ayudarle?"
 Su mirada sigue cabizbaja, no piensa dirigirte la mirada.
-- "Buenas noches, ¿que le sirvo?"
+- "Buenas dias, ¿que le sirvo?"
 Levanta la cabeza y se te queda viendo por un largo rato.
 - "¿Hola?"
 El hombre vuelve a agachar su cabeza, sigue jadeando pero pone su mano sobre la barra
 
 El hombre cesa su jadeo, con ello las nubes de vapor que salian de su boca tambien se detienen
-El hombre mantiene la cabeza agachada
-Hombre Enorme: Dame algo, lo que sea que tengas.
-
-set locals.nombre_del_cliente = "Hombre Enorme"
-~ primeras_preguntas
-El hombre mueve su mano en gesto para que te alejes.
-- "Señor, no puedo servirle algo así sin más debe pedirme algo más especifico."
-	set locals.pediste_algo_especifico = true
-	{{locals.nombre_del_cliente}}: ¿Por qué no? ¿Para que sos un barman entonces? ¿Uno no puede solo pedir un trago despues de un largo viaje de [b][i]tres[/b][/i] días?
-- El automata ANALIZA al hombre enorme.
-	set locals.analizaste_al_hombre = true
-	Tu vista se agudiza, ves las heridas en las manos del corpulento hombre.
-	Ejecutas un analisis basico de tu firmware de primeros auxilios, no puedes notar los latidos de su corazón pero tampoco es que este totalmente muerto. Hay algo raro en él.
-	{{locals.nombre_del_cliente}}: Eh eh eh! ¿Que haces? Te pedí algo no hace falta mirarme tanto.
-- "Señor, espero que no le moleste, pero me gustaria que me cuente más sobre lo que quiere para darle mi mejor bebida"
-	set locals.preguntaste_que_quiere = true
-	{{locals.nombre_del_cliente}}: Solo soy un hombre que viene desde muy lejos, con una sed muy grande que quiere olvidarse de cosas muy importantes.
-	{{locals.nombre_del_cliente}}: Pero como insistis, solo te voy a decir una cosa, tengo muchos nombres, pero prefiero ser A-Ka. Ese es el nombre que alguna vez me han llegado a poner unos [b]GUERREROS[/b], unos [b]HERMANOS[/b].
-	set locals.nombre_del_cliente = "A-Ka"
-- "¿Quiere algo en particular? Tenemos todo tipo de licores."
-	set locals.preguntaste_si_quiere_algo_particular = true
-	{{locals.nombre_del_cliente}}: Al parecer ahora los robots vienen más idiotas que antes, te ayudo un poco, quiero algo fuerte.
-	El hombre empieza a perder su paciencia y agita su mano con violencia.
-- Seguir [if locals.pediste_algo_especifico and locals.analizaste_al_hombre and locals.preguntaste_que_quiere and locals.preguntaste_si_quiere_algo_particular]
-	=> despues_de_primeras_preguntas
-=> primeras_preguntas
-~ despues_de_primeras_preguntas
-El hombre se reposiciona y vuelve su pose anterior.
-A-Ka: Come te dije, quiero lo que sea, pero si me insistis tanto...
-
-A-Ka: Quiero dos cosas, la primera; es que quiero algo que sepa a [i]olvido[/i].
-A-Ka: La segunda; quiero que [b]escuches mis pasos[/b].
-
-~ segundas_preguntas
-A-Ka: ...
-- "¿Que es lo que le inquieta señor?"
-	set locals.preguntaste_que_le_inquieta = true
-	A-Ka: ...Me sorprende que entiendas el concepto de la inquietud, que puedas llamar al estado de mi alma.
-	El hombre alza su mirada tanto para simbolizar altura, pero tambien respeto.
-	A-Ka: Debido a la sorpresa que me brindaste voy a darte algunas palabras.
-	A-Ka: Me inquietan muchas cosas, pero sobretodo no hay nada mas pesao que [b]mi Tierra[/b], he dejado mis pagos y no tengo intención de volver, pa' que pensar en volver si solo tengo el verso por fortuna...
-- "¿Por qué quiere olvidar?"
-#Agregar a los botones richlables para poder hacer que "olvidar" sea italica
-	set locals.preguntaste_por_que_quiere_olvidar = true
-	A-Ka: Quiero dejar de ser quien soy, quien pretenden que sea...
-	- "¿Por qué un humano querría dejar de ser un rey? ¿No lo tiene todo?"
-		set locals.preguntaste_porque_quiere_dejar_de_ser = true
-		A-Ka: Tener todo lo que me obligaron a tener, nada de lo que tengo es [i]realmente[/i] mio, todo se me fue impuesto
-- "Lo escucho atentamente"
-	set locals.dijiste_que_lo_escuchas = true
-	A-Ka: Mira, soy un hombre viejo, con una misión tocada desde que la tierra solo servía para ser arada. Mi lengua está muriendo, no solo de sed, sino de ser el puente que comunique este último testamento... Gracioso ha de ser, que solo un robot sabrá que será de mí por última vez.
-- "No veo que usted esté a puertas de la muerte, pero tampoco este sobre el firmamento de la vida, señor" [if locals.preguntaste_porque_quiere_dejar_de_ser]
-	set locals.dijiste_ni_muerto_ni_vivo = true
-	A-Ka: Podria decirse que si, tenés razón. Por eso suplico al olvido para que tome mi mente y se lleve a quien soy ahora
-	- "¿Que hay de malo de ser usted? Reitero" 
-		A-Ka: ¿Por qué vive en la jaulilla quien reboza en su pelaje?
-- Seguir [if locals.preguntaste_que_le_inquieta and locals.preguntaste_por_que_quiere_olvidar and locals.dijiste_que_lo_escuchas and locals.dijiste_ni_muerto_ni_vivo]
-	=> despues_segundas_preguntas
-=> segundas_preguntas
-~ despues_segundas_preguntas
-do drink_requested.emit()
+El hombre mantiene la cabeza agachada mientras se sienta en la barra.
 => END

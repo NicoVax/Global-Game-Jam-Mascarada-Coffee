@@ -4,6 +4,7 @@ Mujer de Media Mascara: Oook, ahora estamos hablando.
 La mujer se baja el vaso entero de una sentada
 Mujer de Media Mascara: Uf, hace calor, ¿no?
 
+set PuntajeController.took_off_jacket = true
 La mujer se saca parte de la campera, dejándose puesto solamente el lado derecho de la misma
 El robot puede divisar un tatuaje de un perro con un corazón en su brazo izquierdo, parece reciente
 El robot se queda mirando dicho tatuaje

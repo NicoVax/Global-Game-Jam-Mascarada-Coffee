@@ -10,7 +10,6 @@ Mujer de Media Mascara: ¿Qué te pasó? ¿Estás bien?
 
 - "¿Cómo se encuentra usted?" 
 	Mujer de Media Mascara: Te hice una pregunta, pipi.
-	(Sonríe)
 	- "Me encuentro bien."
 	- "Me encuentro bien… pensativo."
 
@@ -54,7 +53,7 @@ La mujer sonríe, conmovida.
 Mujer de Media Mascara: Alma…ese es mi nombre.
 Alma: Qué lindo…ahora incluso preguntás como me llamo.
 Alma: ¿Qué bicho te picó hoy?
-Alma: Realmente parece que me extrañaste. (Sonrie)
+Alma: Realmente parece que me extrañaste.
 
 - "Es, sin duda, un nombre maravilloso que la representa a la perfección."
 	Alma: ¿Me ves como una persona muy “almatica”? 
@@ -67,8 +66,8 @@ Alma: Realmente parece que me extrañaste. (Sonrie)
 Alma sonríe nuevamente.
 
 Alma: Qué poético.
-Alma: Ajajaja (Sonríe)
-Alma: Igual prefiero que me hagan sonrojar con un buen trago. (Guiña un ojo)
+Alma: Ajajaja 
+Alma: Igual prefiero que me hagan sonrojar con un buen trago.
 Alma: ¿Cuál es el especial de hoy?
 
 Automata: El que usted prefiera.
@@ -82,14 +81,14 @@ Alma: Estuve pensando en muchas cosas recientemente.
 Alma ríe levemente
 
 Alma: En fin.
-Alma: Servime algo para empezar bien la noche.(Guiño)
+Alma: Servime algo para empezar bien la noche.
 
 - "¿Cómo está el clima?"
 	Alma: Está divino afuera.
 	Alma: Aunque me imagino que en [b]otro lugar[/b] hace el clima ideal.
 - "¿Qué la aflige?"
 	Alma: Muchas cosas…
-- "¿Se encuentra pensando en su amigo de cuatro patas?" (CONDICIONAL SI SE SACO LA CAMPERA)
+- "¿Se encuentra pensando en su amigo de cuatro patas?" [if PuntajeController.took_off_jacket]
 	Alma se sorprende y levanta ambas cejas.
 	Alma: ¿Pudiste deducir eso solo viendo mi tatuaje la primera vez?
 	Automata: Sin duda.

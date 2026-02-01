@@ -23,6 +23,7 @@ var playback: AudioStreamPlaybackInteractive
 @export var first_correct_drink: Trago
 @export var second_correct_drink: Trago
 @export var aka_entry_dialogue: DialogueResource
+@export var aka_entry_dialogue_continued: DialogueResource
 @export var aka_first_drink_correct_dialogue: DialogueResource
 @export var aka_first_drink_wrong_dialogue: DialogueResource
 @export var aka_second_drink_correct_dialogue: DialogueResource
@@ -41,6 +42,10 @@ func _ready():
 	audio_stream_player.play()
 	playback = audio_stream_player.get_stream_playback()
 	dialogue_system.start_dialogue(aka_entry_dialogue)
+	await dialogue_system.dialogue_finished
+	var tween = get_tree().create_tween()
+	await tween.tween_property(npc, "modulate", Color.WHITE, 1).finished
+	dialogue_system.start_dialogue(aka_entry_dialogue_continued)
 	await switched_to_bar
 	_bar_de_tarde()
 	if (served_drink.coincide_con(first_correct_drink)):
@@ -48,8 +53,9 @@ func _ready():
 		PuntajeController.aumentar_puntaje()
 	else:
 		dialogue_system.start_dialogue(aka_first_drink_wrong_dialogue)
-	await switched_to_bar
+	await switched_to_minigame
 	_bar_de_noche()
+	await switched_to_bar
 	playback.switch_to_clip(2)
 	#agregar dialogo del wacho probando merca
 	#await dialogue_system.dialogue_finished
