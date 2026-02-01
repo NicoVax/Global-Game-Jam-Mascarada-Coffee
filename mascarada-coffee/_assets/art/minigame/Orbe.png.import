@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dpqbac7vtsclw"
-path="res://.godot/imported/pixilart-drawing.png-dfc92eb50175f3340939044cb4e199bc.ctex"
+uid="uid://dyc7hq5cgr5ms"
+path="res://.godot/imported/Orbe.png-4dff9a1b8b2aef76065dd2328462f20d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://_assets/art/minigame/pixilart-drawing.png"
-dest_files=["res://.godot/imported/pixilart-drawing.png-dfc92eb50175f3340939044cb4e199bc.ctex"]
+source_file="res://_assets/art/minigame/Orbe.png"
+dest_files=["res://.godot/imported/Orbe.png-4dff9a1b8b2aef76065dd2328462f20d.ctex"]
 
 [params]
 
