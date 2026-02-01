@@ -134,7 +134,7 @@ func _apply_responses() -> void:
 				item.response = response
 			# Otherwise assume we can just set the text
 			else:
-				item.text = response.text
+				item.text = "[i]" + response.text + "[/i]"
 
 			item.set_meta("response", response)
 
