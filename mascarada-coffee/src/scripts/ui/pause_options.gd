@@ -2,6 +2,7 @@ extends CanvasLayer
 
 const SFX_UI_BACK := preload("res://_assets/audio/sfx/UI/UI_Boton_Denegar.mp3")
 const SFX_UI_HOVER := preload("res://_assets/audio/sfx/UI/UI_Boton_Neutro.mp3")
+@onready var pause_menu: CanvasLayer = $".."
 
 
 @onready var menu: CanvasLayer = $"../Menu"
@@ -10,6 +11,7 @@ const SFX_UI_HOVER := preload("res://_assets/audio/sfx/UI/UI_Boton_Neutro.mp3")
 func _on_back_to_pause_menu_button_pressed() -> void:
 	options.hide()
 	menu.show()
+	pause_menu.opciones_abierto = false
 	AudioController.play_sfx(SFX_UI_BACK,"UI")
 
 func _on_back_to_pause_menu_button_mouse_entered() -> void:
