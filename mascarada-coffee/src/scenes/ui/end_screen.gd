@@ -1,6 +1,6 @@
 extends Level
 
-const MAIN_MENU_SCENE = "res://addons/dialogue_manager/views/main_view.tscn"
+const MAIN_MENU_SCENE = "res://src/scenes/main.tscn"
 
 func _go_to_main_menu():
 	PuntajeController.reset()
