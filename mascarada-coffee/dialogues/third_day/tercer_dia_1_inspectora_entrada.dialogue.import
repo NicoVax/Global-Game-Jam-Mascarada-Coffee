@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://dvodmigp1a5hy"
+path="res://.godot/imported/tercer_dia_1_inspectora_entrada.dialogue-9f5c7f3a55c563658056756f43033d2a.tres"
+
+[deps]
+
+source_file="res://dialogues/third_day/tercer_dia_1_inspectora_entrada.dialogue"
+dest_files=["res://.godot/imported/tercer_dia_1_inspectora_entrada.dialogue-9f5c7f3a55c563658056756f43033d2a.tres"]
+
+[params]
+
+defaults=true

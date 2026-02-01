@@ -5,13 +5,13 @@ Mujer de Media Mascara: ¡Este lugar si se puede ver! Como dirían los jóvenes,
 Mujer de Media Mascara: Hmm... o tal vez no.
 Mujer de Media Mascara: ¿Qué edad tenés? Por tus pintas creo que podrías ser hasta abuelo de mi abuelo. Que en paz descanse.
 Mujer de Media Mascara: ...Uy, me re fuí, perdón.
-El Automata: ...
+Automata: ...
 Mujer de Media Mascara: Escuche que en este novedoso local el bartender te sirve lo que [b]realmente necesitas[/b]
 Mujer de Media Mascara: Y sin tener que pedírselo, ¡que lujo!
 Mujer de Media Mascara: Dios perdone a una chica a la que le da paja explicar todo lo que quiere.
 Mujer de Media Mascara: Soy un tanto complicada, ¿sabés?
 Mujer de Media Mascara: Por si no se nota con estas fachas.
-El Automata: ...
+Automata: ...
 Mujer de Media Mascara: Eeeeen fin.
 Mujer de Media Mascara: Supongo que vos sos el bartender...
 ... El Automata asiente con la cabeza, lentamente.
@@ -20,11 +20,12 @@ Mujer de Media Mascara: Me gusta, sí. Te queda muy bien ese trajesuli.
 Mujer de Media Mascara: Sos un poco alto, lo único.
 Mujer de Media Mascara: Me vas a hacer peor a la cervical, querido.
 Mujer de Media Mascara: Literalmente acabo de salir de la guardia recién por eso mismo.
-El Automata: ...
+Automata: ...
 Mujer de Media Mascara: ¿Me estás escuchando, no?
 Mujer de Media Mascara: ¿Podés hablar?
 Mujer de Media Mascara: Por ahí no podés hablar y acá estoy yo siendo una ridícula...
 Mujer de Media Mascara: ¿Me escuchás?
+MMujer de Media Mascara: Si podes hablar decime [b]SÍ[/b]. De lo contrario, decime [b]NO[/b].
 - Si
 	Mujer de Media Mascara: ¡Ja, yo sabía!
 - No
@@ -40,9 +41,9 @@ Mujer de Media Mascara: Boludo.
 Mujer de Media Mascara: Volviendooo...
 Mujer de Media Mascara: ¿Qué le vas a servir hoy a esta damisela en apuros con la cervical hecha teta?
 Mujer de Media Mascara: …Uf.
-Mujer de Media Mascara: ¿Hace frío acá o soy yo?
+Mujer de Media Mascara: ¿Hace [b]frío[/b] acá o soy yo?
 Mujer de Media Mascara: Parecés un poco perdido, ¿necesitás ayuda?
 Mujer de Media Mascara: Las botellas están detrás tuyo.
-Mujer de Media Mascara: Apretá Click Izquierdo sobre la flecha de abajo para darte vuelta.
+Mujer de Media Mascara: Apretá [b]Click Izquierdo[/b] sobre la flecha de abajo para darte vuelta.
 do drink_requested.emit()
 => END

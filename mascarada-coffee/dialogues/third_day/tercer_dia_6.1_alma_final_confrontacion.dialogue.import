@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://dc3wusyew6osv"
+path="res://.godot/imported/tercer_dia_6.1_alma_final_confrontacion.dialogue-85cd9bc201601a556d9cfd70df7aa593.tres"
+
+[deps]
+
+source_file="res://dialogues/third_day/tercer_dia_6.1_alma_final_confrontacion.dialogue"
+dest_files=["res://.godot/imported/tercer_dia_6.1_alma_final_confrontacion.dialogue-85cd9bc201601a556d9cfd70df7aa593.tres"]
+
+[params]
+
+defaults=true

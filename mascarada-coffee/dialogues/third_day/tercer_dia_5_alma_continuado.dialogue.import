@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://dbilxxayd5p6t"
+path="res://.godot/imported/tercer_dia_5_alma_continuado.dialogue-8def36d8f2cd3fa4cca2d161a7796d49.tres"
+
+[deps]
+
+source_file="res://dialogues/third_day/tercer_dia_5_alma_continuado.dialogue"
+dest_files=["res://.godot/imported/tercer_dia_5_alma_continuado.dialogue-8def36d8f2cd3fa4cca2d161a7796d49.tres"]
+
+[params]
+
+defaults=true

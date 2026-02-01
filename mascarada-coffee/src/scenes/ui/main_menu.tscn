@@ -1,12 +1,13 @@
-[gd_scene load_steps=15 format=3 uid="uid://kkxrnrwxbat8"]
+[gd_scene load_steps=16 format=3 uid="uid://kkxrnrwxbat8"]
 
 [ext_resource type="Script" uid="uid://db0cfxx56e330" path="res://src/scripts/ui/main_menu.gd" id="1_loxbe"]
-[ext_resource type="Texture2D" uid="uid://b1v35jne7i0bs" path="res://icon.svg" id="1_rwhmm"]
-[ext_resource type="Texture2D" uid="uid://dlljbchyxxuo6" path="res://_assets/art/background/cafe_prov.png" id="2_6trx7"]
 [ext_resource type="Shader" uid="uid://eskvsdfglr4a" path="res://shaders/main_menu.gdshader" id="2_yl70w"]
+[ext_resource type="Texture2D" uid="uid://7ayobn4mv3s8" path="res://_assets/art/background/Esc_Cafe_Día_A.png" id="3_s2t38"]
+[ext_resource type="Texture2D" uid="uid://cgyij3d7s1q3t" path="res://_assets/art/minigame/Cafe.png" id="4_s2t38"]
 [ext_resource type="Script" uid="uid://037kbgry38pv" path="res://src/scripts/ui/credits.gd" id="4_x2oeq"]
 [ext_resource type="PackedScene" uid="uid://byoae3175t3tc" path="res://src/scenes/ui/screen_fade.tscn" id="5_x2oeq"]
 [ext_resource type="PackedScene" uid="uid://c2vd4gdvojtnm" path="res://src/scenes/ui/options.tscn" id="6_bpdy7"]
+[ext_resource type="StyleBox" uid="uid://cf3sp2e43v60r" path="res://_assets/art/ui/caja_textura_9_slice.tres" id="6_tgi66"]
 [ext_resource type="FontFile" uid="uid://1fj04lwua2gj" path="res://_assets/fonts/Playwrite_NZ_Basic/PlaywriteNZBasic-Regular.ttf" id="7_w4ql8"]
 [ext_resource type="AudioStream" uid="uid://ck0fa6e5vuq3t" path="res://_assets/audio/music/main_menu/menu_intro.mp3" id="10_s2t38"]
 [ext_resource type="AudioStream" uid="uid://dj0x4owkqgrub" path="res://_assets/audio/music/main_menu/menu_loop.mp3" id="11_tgi66"]
@@ -51,7 +52,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-texture = ExtResource("2_6trx7")
+texture = ExtResource("3_s2t38")
 metadata/_edit_use_anchors_ = true
 
 [node name="CanvasModulate" type="CanvasModulate" parent="Background"]
@@ -81,7 +82,8 @@ theme_override_constants/separation = 64
 [node name="TextureRect" type="TextureRect" parent="Main/MarginContainer/VBoxContainer/HBoxContainer"]
 custom_minimum_size = Vector2(200, 200)
 layout_mode = 2
-texture = ExtResource("1_rwhmm")
+texture = ExtResource("4_s2t38")
+expand_mode = 3
 
 [node name="Titulo" type="Label" parent="Main/MarginContainer/VBoxContainer/HBoxContainer"]
 layout_mode = 2
@@ -104,6 +106,7 @@ size_flags_horizontal = 0
 size_flags_vertical = 4
 theme_override_fonts/font = ExtResource("7_w4ql8")
 theme_override_font_sizes/font_size = 64
+theme_override_styles/normal = ExtResource("6_tgi66")
 text = "Jugar"
 
 [node name="OptionsButton" type="Button" parent="Main/MarginContainer/VBoxContainer/MarginContainer/VBoxContainer"]
@@ -113,6 +116,7 @@ size_flags_horizontal = 0
 size_flags_vertical = 4
 theme_override_fonts/font = ExtResource("7_w4ql8")
 theme_override_font_sizes/font_size = 64
+theme_override_styles/normal = ExtResource("6_tgi66")
 text = "Opciones"
 
 [node name="CreditsButton" type="Button" parent="Main/MarginContainer/VBoxContainer/MarginContainer/VBoxContainer"]
@@ -122,6 +126,7 @@ size_flags_horizontal = 0
 size_flags_vertical = 4
 theme_override_fonts/font = ExtResource("7_w4ql8")
 theme_override_font_sizes/font_size = 64
+theme_override_styles/normal = ExtResource("6_tgi66")
 text = "Créditos"
 
 [node name="ExitButton" type="Button" parent="Main/MarginContainer/VBoxContainer/MarginContainer/VBoxContainer"]
@@ -131,6 +136,7 @@ size_flags_horizontal = 0
 size_flags_vertical = 4
 theme_override_fonts/font = ExtResource("7_w4ql8")
 theme_override_font_sizes/font_size = 64
+theme_override_styles/normal = ExtResource("6_tgi66")
 text = "Salir"
 
 [node name="Options" parent="." instance=ExtResource("6_bpdy7")]

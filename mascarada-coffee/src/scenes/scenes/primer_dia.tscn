@@ -30,7 +30,7 @@
 [ext_resource type="Texture2D" uid="uid://bq5qhw0vnmpdt" path="res://_assets/art/background/Esc_Cafe_Día_B.png" id="15_dlur1"]
 [ext_resource type="Texture2D" uid="uid://dxx7wwbvii7k2" path="res://_assets/effects/ezgif-split/frame_007_delay-0.1s.png" id="15_wksqk"]
 [ext_resource type="Texture2D" uid="uid://c3jcv0e1fpmim" path="res://_assets/effects/ezgif-split/frame_008_delay-0.1s.png" id="16_pxoab"]
-[ext_resource type="PackedScene" uid="uid://bkuwjh32xvadl" path="res://src/scenes/scenes/boton_ir_a_hacer_trago.tscn" id="17_61r3g"]
+[ext_resource type="PackedScene" path="res://src/scenes/scenes/boton_ir_a_hacer_trago.tscn" id="17_61r3g"]
 [ext_resource type="Texture2D" uid="uid://d7e6r3oxcymt" path="res://_assets/effects/ezgif-split/frame_009_delay-0.1s.png" id="17_ht87q"]
 [ext_resource type="Texture2D" uid="uid://dpiney1bxp5vw" path="res://_assets/effects/ezgif-split/frame_010_delay-0.1s.png" id="18_hspcs"]
 [ext_resource type="Texture2D" uid="uid://bedil2445flhg" path="res://_assets/effects/ezgif-split/frame_011_delay-0.1s.png" id="19_4i07h"]
@@ -592,15 +592,15 @@ Vector2i(3, 1): {
 "fade_beats": 4.0,
 "fade_mode": 3,
 "from_time": 2,
-"to_time": 0
+"to_time": 1
 }
 }
 
 [node name="PrimerDia" type="Node2D"]
 script = ExtResource("1_hvo4p")
+tutorial_serve_dialogue = ExtResource("4_hspcs")
 alma_enter_dialogue = ExtResource("2_pxoab")
 tutorial_begin_dialogue = ExtResource("3_ht87q")
-tutorial_serve_dialogue = ExtResource("4_hspcs")
 tutorial_drink_dialogue = ExtResource("5_4i07h")
 alma_continued_dialogue = ExtResource("6_fpyds")
 alma_bebiendo = ExtResource("7_fpyds")
@@ -608,8 +608,8 @@ correct_drink_dialogue = ExtResource("7_rnijl")
 wrong_drink_dialogue = ExtResource("8_drsg6")
 final_dialogue = ExtResource("9_61r3g")
 inspectora_dialogue = ExtResource("11_61r3g")
-force_restart = null
 final_del_dia = ExtResource("12_dlur1")
+force_restart = null
 correct_drink = SubResource("Resource_bff8r")
 level_data = SubResource("Resource_o2mn7")
 

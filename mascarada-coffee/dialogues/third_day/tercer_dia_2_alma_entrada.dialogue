@@ -1,0 +1,108 @@
+~ start
+
+La mujer de media máscara entra al local, en su rostro se muestra una mirada apenada. Se sienta en la barra frente al Autómata y lo saluda tímidamente.
+
+Mujer de Media Mascara: Vuelve el pesho ashepentido…
+La mujer ríe por lo bajo.
+Mujer de Media Mascara: …
+Mujer de Media Mascara: Apa.
+Mujer de Media Mascara: ¿Qué te pasó? ¿Estás bien?
+
+- "¿Cómo se encuentra usted?" 
+	Mujer de Media Mascara: Te hice una pregunta, pipi.
+	(Sonríe)
+	- "Me encuentro bien."
+	- "Me encuentro bien… pensativo."
+
+- "Me encuentro bien… la eché de menos ayer."
+	Mujer de Media Mascara: Awww…
+	Mujer de Media Mascara: ¿Me extrañaste?
+	Mujer de Media Mascara: Más chu…
+	Mujer de Media Mascara: Ajajaja
+	Mujer de Media Mascara: Bueno, me alegro que estés bien.
+	Mujer de Media Mascara: Aunque esas marcas son preocupantes.
+
+La mujer de media máscara sonríe satisfecha luego de una pausa observando al Autómata.
+
+Mujer de Media Mascara: Che…
+Mujer de Media Mascara: Esa sombreruda nos está mirando fijamente…
+Mujer de Media Mascara: ¿Es tu novia o algo así?
+Mujer de Media Mascara: No me digas que la estoy poniendo celosa…
+
+- "Es una inspectora, no le haga caso."
+- "No es nadie, no le preste atención."
+
+Mujer de Media Mascara: Uhm…
+Mujer de Media Mascara: Ta bien.
+La mujer mira alrededor, luego de eso, se voltea hacia el Autómata.
+Mujer de Media Mascara: Disculpame por no haber venido ayer…
+Mujer de Media Mascara: Estaba con… temas.
+
+- "No tiene por qué disculparse, comprendo."
+- "No estaba en mis expectativas volver a verla luego de cómo la hice sentir. Me disculpo."
+La mujer de media máscara sonríe con tristeza.
+Mujer de Media Mascara: Está bien… gracias.
+
+Algo dentro de vos se remueve cuando la ves sonreír de esa forma, un sentimiento de compasión, y tal vez de fraternidad\: ella y yo…¿somos iguales? 
+Tu inquietud solamente crece, hasta que finalmente hacés la pregunta.
+
+Automata: Señorita…¿puedo preguntar cuál es su nombre?
+
+La mujer sonríe, conmovida.
+
+
+Mujer de Media Mascara: Alma…ese es mi nombre.
+Alma: Qué lindo…ahora incluso preguntás como me llamo.
+Alma: ¿Qué bicho te picó hoy?
+Alma: Realmente parece que me extrañaste. (Sonrie)
+
+- "Es, sin duda, un nombre maravilloso que la representa a la perfección."
+	Alma: ¿Me ves como una persona muy “almatica”? 
+	Automata: Sin duda alguna.
+- "Dicen que el corazón alberga el alma, ¿es por eso que lleva un pin con esa forma?"
+	Alma: No lo había pensado así…
+	Alma: Huh.
+	Alma: Interesante…
+
+Alma sonríe nuevamente.
+
+Alma: Qué poético.
+Alma: Ajajaja (Sonríe)
+Alma: Igual prefiero que me hagan sonrojar con un buen trago. (Guiña un ojo)
+Alma: ¿Cuál es el especial de hoy?
+
+Automata: El que usted prefiera.
+Automata: ¿Cómo se siente esta noche?
+
+Alma: No sé…
+Alma: Como…
+Alma: Extraña, supongo.
+Alma: Estuve pensando en muchas cosas recientemente.
+
+Alma ríe levemente
+
+Alma: En fin.
+Alma: Servime algo para empezar bien la noche.(Guiño)
+
+- "¿Cómo está el clima?"
+	Alma: Está divino afuera.
+	Alma: Aunque me imagino que en [b]otro lugar[/b] hace el clima ideal.
+- "¿Qué la aflige?"
+	Alma: Muchas cosas…
+- "¿Se encuentra pensando en su amigo de cuatro patas?" (CONDICIONAL SI SE SACO LA CAMPERA)
+	Alma se sorprende y levanta ambas cejas.
+	Alma: ¿Pudiste deducir eso solo viendo mi tatuaje la primera vez?
+	Automata: Sin duda.
+
+Alma hace una breve pausa…
+Luego, sonríe amablemente.
+- "¿Cuáles son sus planes de ahora en más?"
+	Alma: No sé… [b]ir lejos[/b] a algún lugar, tal vez.
+- "¿Cuál es el sentimiento que más le inquieta ahora mismo?"
+	Alma: Solo quiero [b]escapar[/b] de todo lo que me está carcomiendo la cabeza ahora mismo.
+
+Sentís la mirada de la inspectora fijada en vos…
+Estás siendo analizado.
+Tal vez puedas despistarla sirviéndole un trago diferente a Alma.
+do drink_requested.emit()
+=> END

@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://dsak13v3slx5k"
+path="res://.godot/imported/tercer_dia_3_alma_primer_trago.dialogue-a01f628518836fbdfe0d6e56c8afbfd7.tres"
+
+[deps]
+
+source_file="res://dialogues/third_day/tercer_dia_3_alma_primer_trago.dialogue"
+dest_files=["res://.godot/imported/tercer_dia_3_alma_primer_trago.dialogue-a01f628518836fbdfe0d6e56c8afbfd7.tres"]
+
+[params]
+
+defaults=true
