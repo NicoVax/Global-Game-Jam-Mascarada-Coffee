@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://b2p0mlyo5em6r"
+path="res://.godot/imported/segundo_dia_1_aka_entrada.dialogue-2b954ec520bb4e0e6f7c874cbd1a7f2d.tres"
+
+[deps]
+
+source_file="res://dialogues/second_day/segundo_dia_1_aka_entrada.dialogue"
+dest_files=["res://.godot/imported/segundo_dia_1_aka_entrada.dialogue-2b954ec520bb4e0e6f7c874cbd1a7f2d.tres"]
+
+[params]
+
+defaults=true

@@ -1,4 +1,14 @@
 ~ start
+set locals.pediste_algo_especifico = false
+set locals.analizaste_al_hombre = false
+set locals.preguntaste_que_quiere = false
+set locals.preguntaste_si_quiere_algo_particular = false
+set locals.preguntaste_que_le_inquieta = false
+set locals.preguntaste_por_que_quiere_olvidar = false
+set locals.preguntaste_porque_quiere_dejar_de_ser = false
+set locals.dijiste_que_lo_escuchas = false
+set locals.dijiste_ni_muerto_ni_vivo = false
+
 Un hombre hace presencia en el local, llega agitado
 Al sentarse puede notarse una leve pero repetida respiración
 El hombre no dice nada, solo ves el humo de su casco
@@ -13,13 +23,13 @@ El hombre cesa su jadeo, con ello las nubes de vapor que salian de su boca tambi
 El hombre mantiene la cabeza agachada
 Hombre Enorme: Dame algo, lo que sea que tengas.
 
-~ primeras_preguntas
 set locals.nombre_del_cliente = "Hombre Enorme"
+~ primeras_preguntas
 El hombre mueve su mano en gesto para que te alejes.
 - "Señor, no puedo servirle algo así sin más debe pedirme algo más especifico."
 	set locals.pediste_algo_especifico = true
 	{{locals.nombre_del_cliente}}: ¿Por qué no? ¿Para que sos un barman entonces? ¿Uno no puede solo pedir un trago despues de un largo viaje de tres días¡
-- El robot ANALIZA al hombre enorme.
+- El automata ANALIZA al hombre enorme.
 	set locals.analizaste_al_hombre = true
 	Tu vista se agudiza, ves las heridas en las manos del corpulento hombre.
 	Ejecutas un analisis basico de tu firmware de primeros auxilios, no puedes notar los latidos de su corazón pero tampoco es que este totalmente muerto. Hay algo raro en él.
@@ -39,6 +49,7 @@ El hombre mueve su mano en gesto para que te alejes.
 ~ despues_de_primeras_preguntas
 El hombre se reposiciona y vuelve su pose anterior.
 A-Ka: Come te dije, quiero lo que sea, pero si me insistis tanto...
+
 A-Ka: Quiero dos cosas, la primera; es que quiero algo que sepa a [i]olvido[/i].
 A-Ka: La segunda; quiero que [b]escuches mis pasos[/b].
 
@@ -50,7 +61,8 @@ A-Ka: ...
 	El hombre alza su mirada tanto para simbolizar altura, pero tambien respeto.
 	A-Ka: Debido a la sorpresa que me brindaste voy a darte algunas palabras.
 	A-Ka: Me inquietan muchas cosas, pero sobretodo no hay nada mas pesao que [b]mi Tierra[/b], he dejado mis pagos y no tengo intención de volver, pa' que pensar en volver si solo tengo el verso por fortuna...
-- "¿Por qué quiere [i]olvidar[/i]?"
+- "¿Por qué quiere olvidar?"
+#Agregar a los botones richlables para poder hacer que "olvidar" sea italica
 	set locals.preguntaste_por_que_quiere_olvidar = true
 	A-Ka: Quiero dejar de ser quien soy, quien pretenden que sea...
 	- "¿Por qué un humano querría dejar de ser un rey? ¿No lo tiene todo?"

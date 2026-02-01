@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://bmotts6yumgtl"
+path="res://.godot/imported/segundo_dia_2.1_aka_primer_trago_correcto.dialogue-506fe39414329892934d667028ba4e18.tres"
+
+[deps]
+
+source_file="res://dialogues/second_day/segundo_dia_2.1_aka_primer_trago_correcto.dialogue"
+dest_files=["res://.godot/imported/segundo_dia_2.1_aka_primer_trago_correcto.dialogue-506fe39414329892934d667028ba4e18.tres"]
+
+[params]
+
+defaults=true
