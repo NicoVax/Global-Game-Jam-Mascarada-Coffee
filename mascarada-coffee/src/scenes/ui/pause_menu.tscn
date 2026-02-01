@@ -1,0 +1,191 @@
+[gd_scene load_steps=5 format=3 uid="uid://dum04hqrdrc20"]
+
+[ext_resource type="FontFile" uid="uid://1fj04lwua2gj" path="res://_assets/fonts/Playwrite_NZ_Basic/PlaywriteNZBasic-Regular.ttf" id="1_glk6x"]
+[ext_resource type="Script" uid="uid://cyw1r61gvre42" path="res://src/scripts/ui/pause_menu.gd" id="1_x5dnn"]
+[ext_resource type="Script" uid="uid://bda0xymftobpy" path="res://src/scripts/ui/pause_options.gd" id="3_3lwag"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_x5dnn"]
+font = ExtResource("1_glk6x")
+font_size = 48
+
+[node name="PauseMenu" type="CanvasLayer"]
+layer = 3
+script = ExtResource("1_x5dnn")
+metadata/_edit_use_anchors_ = true
+
+[node name="Menu" type="CanvasLayer" parent="."]
+process_mode = 3
+layer = 3
+visible = false
+
+[node name="PanelContainer" type="PanelContainer" parent="Menu"]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+metadata/_edit_use_anchors_ = true
+
+[node name="MarginContainer" type="MarginContainer" parent="Menu/PanelContainer"]
+layout_mode = 2
+theme_override_constants/margin_left = 48
+theme_override_constants/margin_top = 48
+theme_override_constants/margin_right = 48
+theme_override_constants/margin_bottom = 48
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Menu/PanelContainer/MarginContainer"]
+layout_mode = 2
+theme_override_constants/separation = 24
+
+[node name="BackToGameButton" type="Button" parent="Menu/PanelContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_glk6x")
+theme_override_font_sizes/font_size = 48
+text = "Volver"
+
+[node name="OptionsButton" type="Button" parent="Menu/PanelContainer/MarginContainer/VBoxContainer"]
+custom_minimum_size = Vector2(300, 70)
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_glk6x")
+theme_override_font_sizes/font_size = 48
+text = "Opciones
+"
+
+[node name="ExitButton" type="Button" parent="Menu/PanelContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_glk6x")
+theme_override_font_sizes/font_size = 48
+text = "Salir
+"
+
+[node name="Options" type="CanvasLayer" parent="."]
+layer = 3
+visible = false
+script = ExtResource("3_3lwag")
+
+[node name="MarginContainer" type="MarginContainer" parent="Options"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 700
+theme_override_constants/margin_top = 300
+theme_override_constants/margin_right = 700
+theme_override_constants/margin_bottom = 300
+
+[node name="PanelContainer" type="PanelContainer" parent="Options/MarginContainer"]
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="Options/MarginContainer/PanelContainer"]
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+theme_override_constants/margin_left = 48
+theme_override_constants/margin_top = 48
+theme_override_constants/margin_right = 48
+theme_override_constants/margin_bottom = 48
+
+[node name="GridContainer" type="GridContainer" parent="Options/MarginContainer/PanelContainer/MarginContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_constants/h_separation = 48
+theme_override_constants/v_separation = 16
+columns = 2
+
+[node name="MusicLabel" type="Label" parent="Options/MarginContainer/PanelContainer/MarginContainer/GridContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+text = "Música"
+label_settings = SubResource("LabelSettings_x5dnn")
+
+[node name="MusicSlider" type="HSlider" parent="Options/MarginContainer/PanelContainer/MarginContainer/GridContainer"]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+size_flags_vertical = 1
+max_value = 1.0
+step = 0.05
+value = 1.0
+
+[node name="SFXLabel" type="Label" parent="Options/MarginContainer/PanelContainer/MarginContainer/GridContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+text = "SFX"
+label_settings = SubResource("LabelSettings_x5dnn")
+
+[node name="SFXSlider" type="HSlider" parent="Options/MarginContainer/PanelContainer/MarginContainer/GridContainer"]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+size_flags_vertical = 1
+max_value = 1.0
+step = 0.05
+value = 1.0
+
+[node name="DialogueLabel" type="Label" parent="Options/MarginContainer/PanelContainer/MarginContainer/GridContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+text = "Diálogos"
+label_settings = SubResource("LabelSettings_x5dnn")
+
+[node name="DialogueSlider" type="HSlider" parent="Options/MarginContainer/PanelContainer/MarginContainer/GridContainer"]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+size_flags_vertical = 1
+max_value = 1.0
+step = 0.05
+value = 1.0
+
+[node name="UILabel" type="Label" parent="Options/MarginContainer/PanelContainer/MarginContainer/GridContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+text = "UI"
+label_settings = SubResource("LabelSettings_x5dnn")
+
+[node name="UISlider" type="HSlider" parent="Options/MarginContainer/PanelContainer/MarginContainer/GridContainer"]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+size_flags_vertical = 1
+max_value = 1.0
+step = 0.05
+value = 1.0
+
+[node name="MarginContainer2" type="MarginContainer" parent="Options"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 48
+theme_override_constants/margin_top = 48
+theme_override_constants/margin_right = 48
+theme_override_constants/margin_bottom = 48
+
+[node name="BackToPauseMenuButton" type="Button" parent="Options/MarginContainer2"]
+custom_minimum_size = Vector2(300, 70)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 8
+theme_override_fonts/font = ExtResource("1_glk6x")
+theme_override_font_sizes/font_size = 48
+text = "Volver"
+
+[connection signal="mouse_entered" from="Menu/PanelContainer/MarginContainer/VBoxContainer/BackToGameButton" to="." method="_on_back_to_game_button_mouse_entered"]
+[connection signal="pressed" from="Menu/PanelContainer/MarginContainer/VBoxContainer/BackToGameButton" to="." method="_on_back_to_game_button_pressed"]
+[connection signal="mouse_entered" from="Menu/PanelContainer/MarginContainer/VBoxContainer/OptionsButton" to="." method="_on_options_button_mouse_entered"]
+[connection signal="pressed" from="Menu/PanelContainer/MarginContainer/VBoxContainer/OptionsButton" to="." method="_on_options_button_pressed"]
+[connection signal="mouse_entered" from="Menu/PanelContainer/MarginContainer/VBoxContainer/ExitButton" to="." method="_on_exit_button_mouse_entered"]
+[connection signal="pressed" from="Menu/PanelContainer/MarginContainer/VBoxContainer/ExitButton" to="." method="_on_exit_button_pressed"]
+[connection signal="value_changed" from="Options/MarginContainer/PanelContainer/MarginContainer/GridContainer/MusicSlider" to="Options" method="_on_music_slider_value_changed"]
+[connection signal="value_changed" from="Options/MarginContainer/PanelContainer/MarginContainer/GridContainer/SFXSlider" to="Options" method="_on_sfx_slider_value_changed"]
+[connection signal="value_changed" from="Options/MarginContainer/PanelContainer/MarginContainer/GridContainer/DialogueSlider" to="Options" method="_on_dialogue_slider_value_changed"]
+[connection signal="value_changed" from="Options/MarginContainer/PanelContainer/MarginContainer/GridContainer/UISlider" to="Options" method="_on_ui_slider_value_changed"]
+[connection signal="mouse_entered" from="Options/MarginContainer2/BackToPauseMenuButton" to="Options" method="_on_back_to_pause_menu_button_mouse_entered"]
+[connection signal="pressed" from="Options/MarginContainer2/BackToPauseMenuButton" to="Options" method="_on_back_to_pause_menu_button_pressed"]

@@ -76,7 +76,7 @@ streams_count = 1
 stream_0/stream = ExtResource("5_icmes")
 
 [node name="Dialogue_Balloon" type="CanvasLayer"]
-layer = 100
+layer = 2
 script = ExtResource("1_36de5")
 
 [node name="Balloon" type="Control" parent="."]
