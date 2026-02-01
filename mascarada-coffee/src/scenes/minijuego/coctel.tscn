@@ -1,25 +1,9 @@
-[gd_scene load_steps=3 format=3 uid="uid://w6763pat6oox"]
+[gd_scene load_steps=2 format=3 uid="uid://w6763pat6oox"]
 
-[ext_resource type="Script" uid="uid://dqdfan2vofakq" path="res://src/scripts/minijuego/shaker.gd" id="1_b7dld"]
-[ext_resource type="Texture2D" uid="uid://dqn742qu8fjhe" path="res://_assets/art/minigame/vaso-removebg-preview.png" id="1_rjrwb"]
+[ext_resource type="Texture2D" uid="uid://bmw1gnqkc7bor" path="res://_assets/art/minigame/Vaso.png" id="2_a64q7"]
 
 [node name="Vaso" type="Node2D"]
-script = ExtResource("1_b7dld")
 
 [node name="Sprite2D" type="Sprite2D" parent="."]
-texture = ExtResource("1_rjrwb")
-
-[node name="PrimerLiquido" type="ColorRect" parent="."]
-visible = false
-offset_left = -52.0
-offset_right = 50.0
-offset_bottom = 89.0
-color = Color(0, 0.13333334, 0.78431374, 1)
-
-[node name="SegundoLiquido" type="ColorRect" parent="."]
-visible = false
-offset_left = -64.0
-offset_top = -98.0
-offset_right = 61.0
-offset_bottom = -2.0
-color = Color(1, 1, 0.09411765, 1)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("2_a64q7")

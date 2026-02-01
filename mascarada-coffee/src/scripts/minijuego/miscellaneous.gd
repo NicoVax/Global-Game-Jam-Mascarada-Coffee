@@ -12,9 +12,9 @@ func _ready() -> void:
 func _conectar_ingrediente(ingrediente: Ingrediente):
 	ingrediente.ingrediente_seleccionado.connect(_on_ingrediente_seleccionado)
 
-func _on_ingrediente_seleccionado(drink_id:int,drink_name:String):
-	emit_signal("misc_used",drink_id,drink_name)
-	print("Misc: ",drink_name)
+func _on_ingrediente_seleccionado(drink_id:IngredientesDB.Ingredientes):
+	emit_signal("misc_used",drink_id)
+	print("Misc: ",IngredientesDB.get_nombre(drink_id))
 
 func deshabilitar_ingredientes() -> void:
 	for ingrediente in get_children():

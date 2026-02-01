@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dsbs0jod0knmv"
-path="res://.godot/imported/Orbe de Olvido.png-907a0cf9af07454241dde7be5adefbf9.ctex"
+uid="uid://bmw1gnqkc7bor"
+path="res://.godot/imported/Vaso.png-37440bd6d722d36776dbab840348a3f0.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://_assets/art/minigame/Orbe de Olvido.png"
-dest_files=["res://.godot/imported/Orbe de Olvido.png-907a0cf9af07454241dde7be5adefbf9.ctex"]
+source_file="res://_assets/art/minigame/Vaso.png"
+dest_files=["res://.godot/imported/Vaso.png-37440bd6d722d36776dbab840348a3f0.ctex"]
 
 [params]
 

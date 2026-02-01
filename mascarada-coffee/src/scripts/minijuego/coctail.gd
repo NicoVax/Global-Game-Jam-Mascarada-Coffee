@@ -4,26 +4,22 @@ class_name Trago
 const MAX_INGREDIENTES: int = 3
 
 ## Lista de IDs de ingredientes agregados
-@export var ingredientes: Array[int] = []
-
-## Diccionario auxiliar: ID -> nombre del ingrediente
-var nombres_ingredientes: Dictionary = {}
+@export var ingredientes: Array[IngredientesDB.Ingredientes] = []
 
 #region Métodos Públicos
 
 ## Retorna true si se pudo agregar, false si el trago está lleno
-func add_ingrediente(id: int, nombre: String) -> bool:
+func add_ingrediente(id: IngredientesDB.Ingredientes) -> bool:
 	if is_completo():
 		push_warning("Trago completo, no se puede agregar más ingredientes")
 		return false
 	
+	if not IngredientesDB.existe(id):
+		return false
+	
 	ingredientes.append(id)
-	
-	# Guardar el nombre para referencia futura
-	if not nombres_ingredientes.has(id):
-		nombres_ingredientes[id] = nombre
-	
 	return true
+
 
 func is_completo() -> bool:
 	return ingredientes.size() >= MAX_INGREDIENTES
@@ -37,7 +33,6 @@ func get_cantidad() -> int:
 ## Reinicia el trago
 func reset() -> void:
 	ingredientes.clear()
-	nombres_ingredientes.clear()
 
 ## Retorna un diccionario con la cantidad de cada ingrediente
 func get_contadores() -> Dictionary:
@@ -50,14 +45,14 @@ func get_contadores() -> Dictionary:
 	return contadores
 
 ## Retorna la lista de ingredientes en el orden en que fueron agregados
-func get_ingredientes() -> Array[int]:
+func get_ingredientes() -> Array[IngredientesDB.Ingredientes]:
 	return ingredientes.duplicate()
 
 ## Retorna los nombres de los ingredientes en orden de agregado
 func get_nombres_ordenados() -> Array[String]:
 	var nombres: Array[String] = []
 	for id in ingredientes:
-		nombres.append(nombres_ingredientes.get(id, "???"))
+		nombres.append(IngredientesDB.get_nombre(id))
 	return nombres
 
 #endregion

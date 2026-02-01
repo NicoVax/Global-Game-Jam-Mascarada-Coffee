@@ -30,6 +30,7 @@ DialogueManager="*res://addons/dialogue_manager/dialogue_manager.gd"
 CharacterRepository="*res://vn_system/character_repository.gd"
 AudioController="*res://src/scripts/audio_controller.gd"
 PuntajeController="*res://src/scripts/puntaje_controller.gd"
+IngredientesDB="*res://src/scripts/minijuego/enum_ingredientes.gd"
 
 [dialogue_manager]
 

@@ -3,8 +3,7 @@ class_name Ingrediente
 
 @export var ingredient_sound : AudioStream
 @export var escalado: Vector2 = Vector2(0.2,0.2)
-@export var drink_id:int
-@export var drink_name:String
+@export var drink_id:IngredientesDB.Ingredientes
 @export var imagen: Texture2D:
 	set(value):
 		imagen = value
@@ -20,7 +19,7 @@ var origen: Vector2
 var velocidad: float = 1800.0
 var animation_in_progress: bool = false
 
-signal ingrediente_seleccionado(drink_id,drink_name)
+signal ingrediente_seleccionado(drink_id: IngredientesDB.Ingredientes)
 var activo: bool = true
 
 func _ready() -> void:
@@ -38,7 +37,7 @@ func _actualizar_sprite_y_colision() -> void:
 	await get_tree().process_frame
 	
 	# Obtener el tamaño real de la textura
-	var texture_size = imagen.get_size()
+	var texture_size = imagen.get_size() * sprite.scale
 	
 	# Ajustar la CollisionShape2D al tamaño de la textura
 	if collision.shape is RectangleShape2D:
@@ -58,43 +57,6 @@ func set_activo(estado: bool) -> void:
 	else:
 		sprite.modulate = Color(0.5, 0.5, 0.5, 0.5)  # Gris y semi-transparente
 		area.input_pickable = false
-
-#endregion
-
-#region Signals
-
-func _on_area_2d_input_event(_viewport, event: InputEvent, _shape_idx) -> void:
-	if not activo:
-		return
-	
-	if event is InputEventMouseButton and event.pressed and event.button_index == MOUSE_BUTTON_LEFT and !animation_in_progress:
-		emit_signal("ingrediente_seleccionado",drink_id,drink_name)
-		mover()
-		print("mouse hizo click")
-
-
-func _on_area_2d_mouse_entered() -> void:
-	if not activo:
-		return
-	
-	sprite.modulate = Color(1.2, 1.2, 1.2)
-	print("mouse entro a mi imagen")
-
-
-func _on_area_2d_mouse_exited() -> void:
-	if activo:
-		sprite.modulate = Color(1, 1, 1)
-	else:
-		sprite.modulate = Color(0.5, 0.5, 0.5, 0.5)
-	print("mouse salio de mi imagen")
-#endregion
-
-#region Audio
-	
-func reproducirAudio() -> void:
-	AudioController.play_sfx(ingredient_sound)
-
-#endregion
 
 func mover() -> void:
 	origen = global_position
@@ -128,3 +90,40 @@ func mover() -> void:
 	tween.tween_property(self, "global_position", origen, duracion)
 	await tween.finished
 	animation_in_progress = false
+
+#endregion
+
+#region Signals
+
+func _on_area_2d_input_event(_viewport, event: InputEvent, _shape_idx) -> void:
+	if not activo:
+		return
+	
+	if event is InputEventMouseButton and event.pressed and event.button_index == MOUSE_BUTTON_LEFT and !animation_in_progress:
+		emit_signal("ingrediente_seleccionado",drink_id)
+		mover()
+		print("mouse hizo click")
+
+
+func _on_area_2d_mouse_entered() -> void:
+	if not activo:
+		return
+	
+	sprite.modulate = Color(1.2, 1.2, 1.2)
+	print("mouse entro a mi imagen")
+
+
+func _on_area_2d_mouse_exited() -> void:
+	if activo:
+		sprite.modulate = Color(1, 1, 1)
+	else:
+		sprite.modulate = Color(0.5, 0.5, 0.5, 0.5)
+	print("mouse salio de mi imagen")
+#endregion
+
+#region Audio
+	
+func reproducirAudio() -> void:
+	AudioController.play_sfx(ingredient_sound)
+
+#endregion
