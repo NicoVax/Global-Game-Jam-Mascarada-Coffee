@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://dmoj7cu700hj0"
+path="res://.godot/imported/tercer_dia_2_alma_entrada.dialogue-f227cdabc9e9df28fa591d39b74fd16e.tres"
+
+[deps]
+
+source_file="res://dialogues/third_day/tercer_dia_2_alma_entrada.dialogue"
+dest_files=["res://.godot/imported/tercer_dia_2_alma_entrada.dialogue-f227cdabc9e9df28fa591d39b74fd16e.tres"]
+
+[params]
+
+defaults=true

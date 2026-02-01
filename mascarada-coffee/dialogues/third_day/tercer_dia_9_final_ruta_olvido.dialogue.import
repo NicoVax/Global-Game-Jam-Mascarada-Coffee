@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://d1uc21w07px3a"
+path="res://.godot/imported/tercer_dia_9_final_ruta_olvido.dialogue-65e39e08e35bcb8b2de274a8d2d628a7.tres"
+
+[deps]
+
+source_file="res://dialogues/third_day/tercer_dia_9_final_ruta_olvido.dialogue"
+dest_files=["res://.godot/imported/tercer_dia_9_final_ruta_olvido.dialogue-65e39e08e35bcb8b2de274a8d2d628a7.tres"]
+
+[params]
+
+defaults=true

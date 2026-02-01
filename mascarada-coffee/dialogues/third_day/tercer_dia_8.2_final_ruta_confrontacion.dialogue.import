@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://b6nddvbywvxbc"
+path="res://.godot/imported/tercer_dia_8.2_final_ruta_confrontacion.dialogue-cbb29b06c2f8d565bd3b499ab54fa85f.tres"
+
+[deps]
+
+source_file="res://dialogues/third_day/tercer_dia_8.2_final_ruta_confrontacion.dialogue"
+dest_files=["res://.godot/imported/tercer_dia_8.2_final_ruta_confrontacion.dialogue-cbb29b06c2f8d565bd3b499ab54fa85f.tres"]
+
+[params]
+
+defaults=true

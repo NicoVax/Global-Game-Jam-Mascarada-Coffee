@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://c87dkmetg5jpn"
+path="res://.godot/imported/tercer_dia_6.2_alma_final_olvido.dialogue-bf636f5fe43accc18fdf7b462506fd03.tres"
+
+[deps]
+
+source_file="res://dialogues/third_day/tercer_dia_6.2_alma_final_olvido.dialogue"
+dest_files=["res://.godot/imported/tercer_dia_6.2_alma_final_olvido.dialogue-bf636f5fe43accc18fdf7b462506fd03.tres"]
+
+[params]
+
+defaults=true

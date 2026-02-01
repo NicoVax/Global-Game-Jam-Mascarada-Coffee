@@ -60,6 +60,7 @@ func initialize_scene():
 	minigame.deshabilitar_juego()
 	dialogue_system.drink_requested.connect(_drink_requested)
 	minigame.served_coctail.connect(_drink_served)
+	dialogue_system.character_enter(_on_character_enter)
 	
 func _drink_requested():
 	minigame.habilitar_juego()
