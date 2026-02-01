@@ -1,4 +1,4 @@
-[gd_scene load_steps=54 format=4 uid="uid://cfqt0512ubay6"]
+[gd_scene load_steps=51 format=4 uid="uid://cfqt0512ubay6"]
 
 [ext_resource type="Script" uid="uid://b67u8qtav70fy" path="res://src/scripts/minijuego/minigame.gd" id="1_c0qpf"]
 [ext_resource type="Script" uid="uid://dedbdbhefqyr0" path="res://src/scripts/minijuego/ingredients.gd" id="2_g46x8"]
@@ -35,9 +35,6 @@
 [ext_resource type="Texture2D" uid="uid://bhivbr5ugm6mc" path="res://_assets/art/minigame/Nieve.png" id="28_fpmlp"]
 [ext_resource type="AudioStream" uid="uid://da1cv3vd1yrs2" path="res://_assets/audio/sfx/minigame/bebida/Orbe_del_Olvido.mp3" id="29_s5a6a"]
 [ext_resource type="FontFile" uid="uid://dcvupmvcn68sx" path="res://_assets/fonts/Noto_Serif/NotoSerif-Bold.ttf" id="32_boryd"]
-[ext_resource type="StyleBox" uid="uid://cf3sp2e43v60r" path="res://_assets/art/ui/caja_textura_9_slice.tres" id="34_qrkdy"]
-[ext_resource type="StyleBox" uid="uid://csiygmvwrvob4" path="res://_assets/art/ui/caja_textura_9_slice_hover.tres" id="35_07650"]
-[ext_resource type="StyleBox" uid="uid://cqa2i7l4cf5js" path="res://_assets/art/ui/caja_textura_9_slice_disabled.tres" id="35_k82jv"]
 
 [sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_65yhh"]
 streams_count = 4
@@ -272,31 +269,23 @@ text = "Jose"
 [node name="Entrega" type="Button" parent="Drink_station"]
 custom_minimum_size = Vector2(300, 70)
 offset_left = 690.0
-offset_top = 188.0
+offset_top = 226.0
 offset_right = 990.0
-offset_bottom = 288.0
+offset_bottom = 296.0
 size_flags_horizontal = 0
 size_flags_vertical = 0
-theme_override_colors/font_color = Color(0, 0, 0, 1)
-theme_override_colors/font_disabled_color = Color(0, 0, 0, 0.5019608)
 theme_override_fonts/font = ExtResource("32_boryd")
 theme_override_font_sizes/font_size = 36
-theme_override_styles/normal = ExtResource("34_qrkdy")
-theme_override_styles/hover = ExtResource("35_07650")
-theme_override_styles/disabled = ExtResource("35_k82jv")
-disabled = true
 text = "Entregar"
 
 [node name="New_try" type="Button" parent="Drink_station"]
 custom_minimum_size = Vector2(300, 70)
 offset_left = 1002.0
-offset_top = 188.0
+offset_top = 226.0
 offset_right = 1302.0
-offset_bottom = 288.0
-theme_override_colors/font_color = Color(0, 0, 0, 1)
+offset_bottom = 296.0
 theme_override_fonts/font = ExtResource("32_boryd")
 theme_override_font_sizes/font_size = 36
-theme_override_styles/normal = ExtResource("34_qrkdy")
 text = "Reintentar"
 
 [node name="Drink_recipes_small" parent="." instance=ExtResource("14_hanw1")]
