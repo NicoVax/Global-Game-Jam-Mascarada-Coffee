@@ -732,7 +732,7 @@ func _check_condition(data: Dictionary, extra_game_states: Array) -> bool:
 	if result is Node or result is Resource:
 		return is_instance_valid(result)
 
-	return bool(result)
+	return (result as bool)
 
 
 # Resolve a condition's expression value

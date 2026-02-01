@@ -34,15 +34,21 @@ func _ready():
 	await switched_to_bar
 	if (served_drink.coincide_con(first_correct_drink)):
 		dialogue_system.start_dialogue(aka_first_drink_correct_dialogue)
+		PuntajeController.aumentar_puntaje()
 	else:
 		dialogue_system.start_dialogue(aka_first_drink_wrong_dialogue)
 	await switched_to_bar
 	if (served_drink.coincide_con(second_correct_drink)):
+		PuntajeController.aumentar_puntaje()
 		dialogue_system.start_dialogue(aka_second_drink_correct_dialogue)
 	else:
 		dialogue_system.start_dialogue(aka_second_drink_wrong_dialogue)
 	await dialogue_system.dialogue_finished
+	_npc_leave()
 	dialogue_system.start_dialogue(amalia_entry_dialogue)
+	_change_npc_image("res://_assets/art/npc/inspectora.png")
+	_npc_arrive()
+	await get_tree().create_timer(1).timeout
 	await switched_to_bar
 	dialogue_system.start_dialogue(amalia_drink_dialogue)
 	await dialogue_system.dialogue_finished
@@ -77,6 +83,7 @@ func _npc_leave():
 	await animation_player.animation_finished
 	
 func _npc_arrive():
+	npc.scale = Vector2(1,1)
 	animation_player.play_backwards("change_npc")
 	
 func _change_npc_image(npc_texture):

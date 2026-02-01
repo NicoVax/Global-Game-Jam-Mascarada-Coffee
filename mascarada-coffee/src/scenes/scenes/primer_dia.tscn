@@ -622,6 +622,7 @@ correct_drink_dialogue = ExtResource("7_rnijl")
 wrong_drink_dialogue = ExtResource("8_drsg6")
 final_dialogue = ExtResource("9_61r3g")
 inspectora_dialogue = ExtResource("11_61r3g")
+force_restart = null
 correct_drink = SubResource("Resource_bff8r")
 level_data = SubResource("Resource_o2mn7")
 

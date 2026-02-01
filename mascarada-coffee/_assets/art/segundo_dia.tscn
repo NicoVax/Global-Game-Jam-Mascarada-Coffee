@@ -1,4 +1,4 @@
-[gd_scene load_steps=128 format=3 uid="uid://bislageul1ft4"]
+[gd_scene load_steps=131 format=3 uid="uid://ch4sl6mkwhrdl"]
 
 [ext_resource type="Script" uid="uid://b8xf5ut5y5ncd" path="res://_assets/art/segundo_dia.gd" id="1_bbrcl"]
 [ext_resource type="Texture2D" uid="uid://dlljbchyxxuo6" path="res://_assets/art/background/cafe_prov.png" id="1_suc6l"]
@@ -19,6 +19,7 @@
 [ext_resource type="Texture2D" uid="uid://13sr11vndrxp" path="res://_assets/effects/ezgif-split/frame_001_delay-0.1s.png" id="8_mnsjx"]
 [ext_resource type="Texture2D" uid="uid://dyr75i14obkvo" path="res://_assets/effects/ezgif-split/frame_003_delay-0.1s.png" id="9_xpmtg"]
 [ext_resource type="Texture2D" uid="uid://dcykcyejgptfi" path="res://_assets/effects/ezgif-split/frame_004_delay-0.1s.png" id="10_igmjl"]
+[ext_resource type="Script" uid="uid://do7aowwgc2uad" path="res://src/scripts/scene_manager/level_data.gd" id="10_q1ase"]
 [ext_resource type="Texture2D" uid="uid://cnj3fpfi8nggs" path="res://_assets/effects/ezgif-split/frame_005_delay-0.1s.png" id="11_q1ase"]
 [ext_resource type="Texture2D" uid="uid://chopcnntve3wv" path="res://_assets/effects/ezgif-split/frame_006_delay-0.1s.png" id="12_fnbsb"]
 [ext_resource type="Texture2D" uid="uid://dxx7wwbvii7k2" path="res://_assets/effects/ezgif-split/frame_007_delay-0.1s.png" id="13_fhict"]
@@ -121,8 +122,19 @@
 
 [sub_resource type="Resource" id="Resource_q1ase"]
 script = ExtResource("2_igmjl")
-ingredientes = Array[int]([1, 2, 12])
+ingredientes = Array[int]([1, 2, 5])
 metadata/_custom_type_script = "uid://bbgyg0rb3jvpv"
+
+[sub_resource type="Resource" id="Resource_igmjl"]
+script = ExtResource("2_igmjl")
+ingredientes = Array[int]([4, 3, 11])
+metadata/_custom_type_script = "uid://bbgyg0rb3jvpv"
+
+[sub_resource type="Resource" id="Resource_fnbsb"]
+script = ExtResource("10_q1ase")
+level_id = 2
+level_name = "segundo_dia"
+metadata/_custom_type_script = "uid://do7aowwgc2uad"
 
 [sub_resource type="Gradient" id="Gradient_mebwv"]
 offsets = PackedFloat32Array(1)
@@ -603,6 +615,7 @@ Vector2i(2, 3): {
 [node name="SegundoDia" type="Node2D"]
 script = ExtResource("1_bbrcl")
 first_correct_drink = SubResource("Resource_q1ase")
+second_correct_drink = SubResource("Resource_igmjl")
 aka_entry_dialogue = ExtResource("2_xpmtg")
 aka_first_drink_correct_dialogue = ExtResource("3_igmjl")
 aka_first_drink_wrong_dialogue = ExtResource("4_q1ase")
@@ -610,6 +623,7 @@ aka_second_drink_correct_dialogue = ExtResource("5_fnbsb")
 aka_second_drink_wrong_dialogue = ExtResource("6_fhict")
 amalia_entry_dialogue = ExtResource("7_1d2ld")
 amalia_drink_dialogue = ExtResource("8_db2le")
+level_data = SubResource("Resource_fnbsb")
 
 [node name="Fondo" type="Sprite2D" parent="."]
 position = Vector2(-3.0000076, -49)
