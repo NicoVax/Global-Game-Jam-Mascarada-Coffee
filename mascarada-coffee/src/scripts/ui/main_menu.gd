@@ -19,7 +19,7 @@ func _on_play_button_pressed() -> void:
 	audio_stream_player.stop()
 	screen_fade.transition_finished.connect(
 		func():
-			LevelManager.load_level(1),
+			LevelManager.load_level(2),
 		CONNECT_ONE_SHOT
 	)
 
