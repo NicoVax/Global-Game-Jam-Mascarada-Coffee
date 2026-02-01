@@ -42,29 +42,28 @@ func _ready():
 	_bar_de_noche()
 	audio_stream_player.play()
 	playback = audio_stream_player.get_stream_playback()
-	#dialogue_system.start_dialogue(aka_entry_dialogue)
-	#await dialogue_system.dialogue_finished
+	dialogue_system.start_dialogue(aka_entry_dialogue)
+	await dialogue_system.dialogue_finished
 	var tween = get_tree().create_tween()
 	await tween.tween_property(aka, "modulate", Color.WHITE, 1).finished
-	#dialogue_system.start_dialogue(aka_entry_dialogue_continued)
-	#await switched_to_minigame
-	#await switched_to_bar
-	#if (served_drink.coincide_con(first_correct_drink)):
-		#dialogue_system.start_dialogue(aka_first_drink_correct_dialogue)
-		#PuntajeController.aumentar_puntaje()
-	#else:
-		#dialogue_system.start_dialogue(aka_first_drink_wrong_dialogue)
-	#await switched_to_minigame
-	#await switched_to_bar
-	#playback.switch_to_clip(2)
-	#if (served_drink.coincide_con(second_correct_drink)):
-		#playback.switch_to_clip(3)
-		#PuntajeController.aumentar_puntaje()
-		#dialogue_system.start_dialogue(aka_second_drink_correct_dialogue)
-	#else:
-		#playback.switch_to_clip(1)
-		#dialogue_system.start_dialogue(aka_second_drink_wrong_dialogue)
-	dialogue_system.start_dialogue(aka_second_drink_correct_dialogue)
+	dialogue_system.start_dialogue(aka_entry_dialogue_continued)
+	await switched_to_minigame
+	await switched_to_bar
+	if (served_drink.coincide_con(first_correct_drink)):
+		dialogue_system.start_dialogue(aka_first_drink_correct_dialogue)
+		PuntajeController.aumentar_puntaje()
+	else:
+		dialogue_system.start_dialogue(aka_first_drink_wrong_dialogue)
+	await switched_to_minigame
+	await switched_to_bar
+	playback.switch_to_clip(2)
+	if (served_drink.coincide_con(second_correct_drink)):
+		playback.switch_to_clip(3)
+		PuntajeController.aumentar_puntaje()
+		dialogue_system.start_dialogue(aka_second_drink_correct_dialogue)
+	else:
+		playback.switch_to_clip(1)
+		dialogue_system.start_dialogue(aka_second_drink_wrong_dialogue)
 	await dialogue_system.dialogue_finished
 	tween = get_tree().create_tween()
 	await tween.tween_property(aka, "modulate", Color.TRANSPARENT, 1).finished
