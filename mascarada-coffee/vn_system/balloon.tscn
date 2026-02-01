@@ -156,6 +156,7 @@ theme_override_font_sizes/bold_font_size = 40
 theme_override_font_sizes/bold_italics_font_size = 40
 theme_override_font_sizes/italics_font_size = 40
 text = "Dialogue..."
+skip_action = &"ui_accept"
 
 [node name="Control" type="Control" parent="Balloon/MarginContainer/VBoxContainer/PanelContainer2/PanelContainer/MarginContainer/HBoxContainer"]
 custom_minimum_size = Vector2(20, 10)
