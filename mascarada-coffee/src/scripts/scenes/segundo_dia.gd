@@ -37,6 +37,7 @@ var served_drink: Trago
 
 func _ready():
 	initialize_scene()
+	_bar_de_dia()
 	audio_stream_player.play()
 	playback = audio_stream_player.get_stream_playback()
 	dialogue_system.start_dialogue(aka_entry_dialogue)
@@ -51,7 +52,7 @@ func _ready():
 	await switched_to_bar
 	playback.switch_to_clip(2)
 	#agregar dialogo del wacho probando merca
-	await dialogue_system.dialogue_finished
+	#await dialogue_system.dialogue_finished
 	if (served_drink.coincide_con(second_correct_drink)):
 		playback.switch_to_clip(3)
 		PuntajeController.aumentar_puntaje()
