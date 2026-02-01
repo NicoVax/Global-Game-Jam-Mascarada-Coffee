@@ -101,8 +101,8 @@ func _on_area_2d_input_event(_viewport, event: InputEvent, _shape_idx) -> void:
 	
 	if event is InputEventMouseButton and event.pressed and event.button_index == MOUSE_BUTTON_LEFT and !animation_in_progress:
 		emit_signal("ingrediente_seleccionado",drink_id)
-		mover()
-		print("mouse hizo click")
+		await mover()
+
 
 
 func _on_area_2d_mouse_entered() -> void:

@@ -6,7 +6,7 @@ const SFX_UI_ENTER := preload("res://_assets/audio/sfx/UI/UI_Boton_Confirmar.mp3
 @onready var fondo: Sprite2D = $Fondo
 @onready var barra: Sprite2D = $Fondo/Barra
 
-@onready var npc = $Fondo/NPC
+@onready var npc = $Fondo/Inspectora
 
 @onready var dialogue_system = $VN_System
 @export var tutorial_serve_dialogue : DialogueResource
