@@ -5,5 +5,5 @@
 [resource]
 script = ExtResource("1_0tqbv")
 names = PackedStringArray("Mujer Intimidante", "Inspectora Amalia")
-text_color = Color(0.9192213, 0.0005348048, 0.00029263497, 1)
+text_color = Color(0.77254903, 0.27450982, 0.21568628, 1)
 metadata/_custom_type_script = "uid://duog70cxg386o"

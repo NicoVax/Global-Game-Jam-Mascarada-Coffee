@@ -5,5 +5,5 @@
 [resource]
 script = ExtResource("1_vwwep")
 names = PackedStringArray("Hombre Enorme", "A-Ka")
-text_color = Color(0.9490196, 0.5921569, 0.54901963, 1)
+text_color = Color(0.77254903, 0.27450982, 0.21568628, 1)
 metadata/_custom_type_script = "uid://duog70cxg386o"

@@ -5,6 +5,6 @@
 [resource]
 script = ExtResource("1_m21ui")
 names = PackedStringArray("Mujer de Media Mascara", "Alma")
-text_color = Color(0.9137255, 0.54901963, 0.5058824, 1)
+text_color = Color(0.76862746, 0.27058825, 0.21176471, 1)
 pronoun = "Ella"
 metadata/_custom_type_script = "uid://duog70cxg386o"
