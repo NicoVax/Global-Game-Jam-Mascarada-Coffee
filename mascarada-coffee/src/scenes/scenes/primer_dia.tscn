@@ -1,4 +1,4 @@
-[gd_scene load_steps=135 format=3 uid="uid://da60th8dtl6w0"]
+[gd_scene load_steps=136 format=3 uid="uid://da60th8dtl6w0"]
 
 [ext_resource type="Texture2D" uid="uid://dlljbchyxxuo6" path="res://_assets/art/background/cafe_prov.png" id="1_gq1js"]
 [ext_resource type="Script" uid="uid://cdmer3oqcj5ha" path="res://src/scripts/scenes/primer_dia.gd" id="1_hvo4p"]
@@ -124,6 +124,7 @@
 [ext_resource type="Texture2D" uid="uid://qwmxhaesnj8f" path="res://_assets/effects/ezgif-split/frame_099_delay-0.1s.png" id="107_0l6pq"]
 [ext_resource type="AudioStream" uid="uid://cjfqdcyiatt8m" path="res://_assets/audio/music/level_1/level_1_loop_tema_bebida.mp3" id="118_4i07h"]
 [ext_resource type="AudioStream" uid="uid://c2l3xvamthqku" path="res://_assets/audio/music/level_1/level_1_loop_tema_exito.mp3" id="120_rnijl"]
+[ext_resource type="PackedScene" uid="uid://dum04hqrdrc20" path="res://src/scenes/ui/pause_menu.tscn" id="125_qhd2e"]
 
 [sub_resource type="Resource" id="Resource_bff8r"]
 script = ExtResource("2_f6vhy")
@@ -656,3 +657,5 @@ speed_scale = 1.5
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
 stream = SubResource("AudioStreamInteractive_hspcs")
 bus = &"Music"
+
+[node name="PauseMenu" parent="." instance=ExtResource("125_qhd2e")]
