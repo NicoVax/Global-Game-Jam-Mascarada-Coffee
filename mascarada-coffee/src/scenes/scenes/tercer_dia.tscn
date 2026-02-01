@@ -1,4 +1,4 @@
-[gd_scene load_steps=140 format=3 uid="uid://dsgt4ejvu6ym3"]
+[gd_scene load_steps=141 format=3 uid="uid://dsgt4ejvu6ym3"]
 
 [ext_resource type="Script" uid="uid://b8lkhkiw4u03k" path="res://src/scripts/scenes/tercer_dia.gd" id="1_4803e"]
 [ext_resource type="Resource" uid="uid://dvodmigp1a5hy" path="res://dialogues/third_day/tercer_dia_1_inspectora_entrada.dialogue" id="2_8tqnp"]
@@ -126,6 +126,11 @@
 [ext_resource type="AudioStream" uid="uid://61fngmrcb0dm" path="res://_assets/audio/music/level_3/level_3_loop_tema_bebida.mp3" id="124_sjdjj"]
 [ext_resource type="AudioStream" uid="uid://snd4bfctaluv" path="res://_assets/audio/music/level_3/level_3_loop_tema_exito.mp3" id="125_y75mn"]
 [ext_resource type="PackedScene" uid="uid://byoae3175t3tc" path="res://src/scenes/ui/screen_fade.tscn" id="126_sjdjj"]
+
+[sub_resource type="Resource" id="Resource_sjdjj"]
+script = ExtResource("12_21tmf")
+ingredientes = Array[int]([4, 13, 7])
+metadata/_custom_type_script = "uid://bbgyg0rb3jvpv"
 
 [sub_resource type="Resource" id="Resource_d3dce"]
 script = ExtResource("12_21tmf")
@@ -682,6 +687,7 @@ amalia_continued_ending = ExtResource("9_v15uu")
 amalia_oblivion_route = ExtResource("10_f485b")
 amalia_confrontation_ending = ExtResource("11_22kfp")
 amalia_oblivion_ending = ExtResource("12_nn87t")
+correct_first_drink = SubResource("Resource_sjdjj")
 confrontation_ending_drink = SubResource("Resource_d3dce")
 oblivion_ending_drink = SubResource("Resource_r5f32")
 level_data = SubResource("Resource_r7y27")

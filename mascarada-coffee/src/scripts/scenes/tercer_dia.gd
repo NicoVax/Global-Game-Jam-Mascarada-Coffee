@@ -37,11 +37,12 @@ signal switched_to_bar
 signal day_finished
 var served_drink: Trago
 
-var ingredientes_disponibles:Array[IngredientesDB.Ingredientes] = [IngredientesDB.Ingredientes.FERNET,
+@onready var ingredientes_disponibles:Array[IngredientesDB.Ingredientes] = [IngredientesDB.Ingredientes.FERNET,
 IngredientesDB.Ingredientes.VODKA,
 IngredientesDB.Ingredientes.GASEOSA,IngredientesDB.Ingredientes.FRASCO_POLVO,
 IngredientesDB.Ingredientes.HIELO,IngredientesDB.Ingredientes.NIEVE]
 
+@export var correct_first_drink: Trago
 @export var confrontation_ending_drink: Trago
 @export var oblivion_ending_drink: Trago
 
@@ -61,8 +62,11 @@ func _ready():
 	animation_player.play_backwards("alma_exit")
 	await get_tree().create_timer(1).timeout
 	dialogue_system.start_dialogue(alma_enter_dialogue)
-	await switched_to_bar
+	await switched_to_minigame
 	_bar_de_tarde()
+	await switched_to_bar
+	if served_drink.coincide_con(correct_first_drink):
+		PuntajeController.aumentar_puntaje()
 	dialogue_system.start_dialogue(alma_first_drink_dialogue)
 	await dialogue_system.dialogue_finished
 	animation_player.play("amalia_interruption")
@@ -81,11 +85,13 @@ func _ready():
 	#agregar dialogo de probando bebida
 	#await dialogue_system.dialogue_finished
 	if (served_drink.coincide_con(confrontation_ending_drink)):
-		playback.switch_to_clip(3)
+		playback.switch_to_clip(1)
 		dialogue_system.start_dialogue(alma_confrontation_ending)
 		PuntajeController.aumentar_puntaje()
 	else:
-		playback.switch_to_clip(1)
+		PuntajeController.aumentar_puntaje()
+		PuntajeController.aumentar_puntaje()
+		playback.switch_to_clip(3)
 		dialogue_system.start_dialogue(alma_oblivion_ending)
 	await dialogue_system.dialogue_finished
 	animation_player.play("alma_exit")
@@ -112,7 +118,7 @@ func _ready():
 	screen_fade.play_day_transition("finish_day")
 	
 func initialize_scene():
-	
+
 	alma.hide()
 	amalia.hide()
 	make_drink_button.pressed.connect(_make_drink_button_clicked)
