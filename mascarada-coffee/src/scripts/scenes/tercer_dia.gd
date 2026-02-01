@@ -14,9 +14,9 @@ const SFX_UI_ENTER := preload("res://_assets/audio/sfx/UI/UI_Boton_Confirmar.mp3
 @export var alma_confrontation_ending: DialogueResource
 @export var alma_oblivion_ending: DialogueResource
 @export var amalia_continued_ending: DialogueResource
-@export var amalia_confrontation_route: DialogueResource
-@export var amalia_oblivion_ending: DialogueResource
+@export var amalia_oblivion_route: DialogueResource
 @export var amalia_confrontation_ending: DialogueResource
+@export var amalia_oblivion_ending: DialogueResource
 @onready var screen_fade: Control = $ScreenFade
 
 @onready var barra: Sprite2D = $Fondo/Barra
@@ -67,8 +67,9 @@ func _ready():
 	animation_player.play_backwards("amalia_interruption")
 	await get_tree().create_timer(1).timeout
 	dialogue_system.start_dialogue(alma_continued_dialogue)
-	await switched_to_bar
+	await switched_to_minigame
 	_bar_de_noche()
+	await switched_to_bar
 	playback.switch_to_clip(2)
 	#agregar dialogo de probando bebida
 	#await dialogue_system.dialogue_finished
@@ -85,18 +86,20 @@ func _ready():
 	await get_tree().create_timer(1).timeout
 	dialogue_system.start_dialogue(amalia_continued_ending)
 	await dialogue_system.dialogue_finished
-	if (true):
-		dialogue_system.start_dialogue(amalia_confrontation_route)
+	if (PuntajeController.definir_final()):
+		dialogue_system.start_dialogue(amalia_oblivion_route)
 		await switched_to_bar
-		dialogue_system.start_dialogue(amalia_confrontation_ending)
+		dialogue_system.start_dialogue(amalia_oblivion_ending)
 		await  dialogue_system.dialogue_finished
 	else:
-		dialogue_system.start_dialogue(amalia_oblivion_ending)
+		dialogue_system.start_dialogue(amalia_confrontation_ending)
 		await dialogue_system.dialogue_finished
 	day_finished.emit()
 	audio_stream_player.stop()
 	screen_fade.transition_finished.connect(
-		get_tree().reload_current_scene()
+		func():
+			LevelManager.load_level(2),
+		CONNECT_ONE_SHOT
 	)
 	screen_fade.play_day_transition("finish_day")
 	

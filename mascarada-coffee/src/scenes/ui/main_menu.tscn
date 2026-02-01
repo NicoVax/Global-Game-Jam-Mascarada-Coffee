@@ -7,7 +7,7 @@
 [ext_resource type="Script" uid="uid://037kbgry38pv" path="res://src/scripts/ui/credits.gd" id="4_x2oeq"]
 [ext_resource type="PackedScene" uid="uid://byoae3175t3tc" path="res://src/scenes/ui/screen_fade.tscn" id="5_x2oeq"]
 [ext_resource type="PackedScene" uid="uid://c2vd4gdvojtnm" path="res://src/scenes/ui/options.tscn" id="6_bpdy7"]
-[ext_resource type="Theme" uid="uid://c0uessg4dgix8" path="res://src/scenes/ui/tema_botones.tres" id="6_tgi66"]
+[ext_resource type="Theme" uid="uid://du1j5cqsmn7wo" path="res://src/scenes/ui/tema_botones.tres" id="6_tgi66"]
 [ext_resource type="Texture2D" uid="uid://bgwusr0cugrkd" path="res://_assets/art/UI Global.png" id="7_kw0eb"]
 [ext_resource type="FontFile" uid="uid://1fj04lwua2gj" path="res://_assets/fonts/Playwrite_NZ_Basic/PlaywriteNZBasic-Regular.ttf" id="7_w4ql8"]
 [ext_resource type="AudioStream" uid="uid://ck0fa6e5vuq3t" path="res://_assets/audio/music/main_menu/menu_intro.mp3" id="10_s2t38"]
