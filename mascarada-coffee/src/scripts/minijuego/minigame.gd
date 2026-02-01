@@ -54,6 +54,8 @@ func _on_ingrediente_seleccionado(id: IngredientesDB.Ingredientes) -> void:
 	
 	if modo_un_solo_uso:
 		ingredients.bloquear_ingrediente(id)
+		ingredientes_disponibles.erase(id)
+		
 		
 	
 	actualizar_ui()
