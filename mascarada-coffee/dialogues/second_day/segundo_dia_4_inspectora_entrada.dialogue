@@ -17,4 +17,6 @@ Inspectora Amalia: Volveré mañana, apuesto que hoy no te esperabas que apareci
 La mujer se da vuelta y antes de irse se frena en el marco de la puerta. 
 
 Inspectora Amalia: H1GG5, quiero que me prepares algo rapido, lo que sea. Para matar un poco la sed
+
+do drink_requested.emit()
 => END

@@ -41,15 +41,15 @@ func _ready():
 	audio_stream_player.play()
 	playback = audio_stream_player.get_stream_playback()
 	dialogue_system.start_dialogue(aka_entry_dialogue)
-	_bar_de_tarde()
 	await switched_to_bar
+	_bar_de_tarde()
 	if (served_drink.coincide_con(first_correct_drink)):
 		dialogue_system.start_dialogue(aka_first_drink_correct_dialogue)
 		PuntajeController.aumentar_puntaje()
 	else:
 		dialogue_system.start_dialogue(aka_first_drink_wrong_dialogue)
-	_bar_de_noche()
 	await switched_to_bar
+	_bar_de_noche()
 	playback.switch_to_clip(2)
 	#agregar dialogo del wacho probando merca
 	#await dialogue_system.dialogue_finished
