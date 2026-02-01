@@ -25,6 +25,7 @@ Mujer de Media Mascara: ¿Me estás escuchando, no?
 Mujer de Media Mascara: ¿Podés hablar?
 Mujer de Media Mascara: Por ahí no podés hablar y acá estoy yo siendo una ridícula...
 Mujer de Media Mascara: ¿Me escuchás?
+MMujer de Media Mascara: Si podes hablar decime [b]SÍ[/b]. De lo contrario, decime [b]NO[/b].
 - Si
 	Mujer de Media Mascara: ¡Ja, yo sabía!
 - No
@@ -40,9 +41,9 @@ Mujer de Media Mascara: Boludo.
 Mujer de Media Mascara: Volviendooo...
 Mujer de Media Mascara: ¿Qué le vas a servir hoy a esta damisela en apuros con la cervical hecha teta?
 Mujer de Media Mascara: …Uf.
-Mujer de Media Mascara: ¿Hace frío acá o soy yo?
+Mujer de Media Mascara: ¿Hace [b]frío[/b] acá o soy yo?
 Mujer de Media Mascara: Parecés un poco perdido, ¿necesitás ayuda?
 Mujer de Media Mascara: Las botellas están detrás tuyo.
-Mujer de Media Mascara: Apretá Click Izquierdo sobre la flecha de abajo para darte vuelta.
+Mujer de Media Mascara: Apretá [b]Click Izquierdo[/b] sobre la flecha de abajo para darte vuelta.
 do drink_requested.emit()
 => END

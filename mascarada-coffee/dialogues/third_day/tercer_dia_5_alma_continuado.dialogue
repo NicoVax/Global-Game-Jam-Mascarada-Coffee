@@ -37,7 +37,7 @@ Alma: Estaba muy bien cuidado… mi pobrecito.
 Alma se queda en silencio, recordando y sonriendo, hasta que comienza a reírse.
 
 Alma: ¡Incluso una vez mis viejos casi lo dan en adopción a un refugio!
-Alma: El hdp me hizo bosta el ojo izquierdo un día mientras jugábamos… ¡y me lo tuvieron que sacar!
+Alma: El [i]HDP[/i] me hizo bosta el ojo izquierdo un día mientras jugábamos… ¡y me lo tuvieron que sacar!
 Alma: Este es un ojo de vidrio, por si no se nota. (Guiño)
 Alma: Tantos recuerdos…
 Alma: Murió como un campeón… peleándola hasta el último momento.
@@ -45,7 +45,7 @@ Alma: Hasta que su cuerpito de viejo señil no dio más…
 Alma pone una expresión de compasión y dolor a la vez…
 Algo dentro de tus engranajes resuena, se remueve y se retuerce hasta tus circuitos más profundos.
 Sentís… lástima, pena…
-Empatía… por ella.
+[b]Empatía[/b]… por ella.
 
 Alma: Perdón…no era mi intención bajarla.
 Ríe un poco, conteniendo las lágrimas.
@@ -58,10 +58,10 @@ Alma: ¿Alguna vez perdiste a alguien?
 	do score.add_to_forget_ending(1)
 	Automata: …
 	Automata: Afortunadamente…no.
-	Automata: Nunca fui lo suficientemente cercano a nadie como para experimentar el dolor de la muerte.
+	Automata: Nunca fui lo suficientemente cercano a nadie como para experimentar el dolor de la [i]muerte[/i].
 - "No puedo perder si no poseo."
 	do score.add_to_confront_ending(1)
-	Automata: El término “perder” significa que antes debo “poseer”, y yo no poseo nada.
+	Automata: El término “perder” significa que antes debo “poseer”, y yo no [i]poseo[/i] nada.
 	Automata: Solo tengo este cuerpo averiado con el cual me muevo, inundado de recuerdos y traumas ajenos.
 	Automata: Como los suyos.
 
@@ -73,7 +73,7 @@ Alma: Al cual apreciar… y eso.
 	Automata: Infinidad de clientes van y vienen.
 	Automata: Todos en su mundo, todos ocupados, confundidos, ajetreados o estresados.
 	Automata: Pero ninguno se ha interesado en mí lo suficiente como para considerarme un…
-	Automata: Ser.
+	Automata: [i]Ser[/i].
 	Automata: Mucho menos un amigo.
 
 
@@ -86,12 +86,12 @@ Alma: Al cual apreciar… y eso.
 	Automata: Hay cosas más importantes que esa.
 	Automata: Como lo son servir a otros, ser de utilidad, ser complaciente, atento, cordial y eficiente.
 	Automata: Pero sobre todo…
-	Automata: Ser útil a la sociedad.
+	Automata: Ser [i]útil[/i] a la sociedad.
 
 Alma: …
 Alma: …
 Alma: Entonces…
-Alma: ¿Qué te parece si somos amigos?
+Alma: ¿Qué te parece si somos [b]amigos[/b]?
 
 Automata: …
 Automata: ¿Cómo dice?
@@ -100,14 +100,14 @@ Alma sonríe hasta que sus ojos se arrugan en las esquinas.
 
 
 Alma: ¡Eso que dije!
-Alma: Seamos amigos.
-Alma: Disfrutemos que estamos vivos, que estás vivo.
+Alma: Seamos [b]amigos[/b].
+Alma: Disfrutemos que estamos vivos, que estás [b]vivo[/b].
 
 Si tuvieras una cara con expresiones, estarías sumamente sorprendido.
 Te sentís…extraño.
 
-Alma: Disfrutemos de nuestra mutua compañía.
-Alma: ¡Hay que celebrar nuestra humanidad!
+Alma: Disfrutemos de nuestra mutua [b]compañía[/b].
+Alma: ¡Hay que [b]celebrar[/b] nuestra humanidad!
 Alma: Eso que nos hace seres sintientes, eso que nos hace querernos, apreciarnos mutuamente, ¡aunque seamos máquina y humano!
 Alma: Aunque seamos diferentes por fuera.
 Alma: ¡Somos iguales por dentro!
@@ -118,15 +118,15 @@ Alma: ¡Traé una bebida y brindemos por nuestra humanidad!
 
 Es momento…
 Tenés que tomar una difícil decisión.
-¿Persona o máquina?
+¿[b]Persona[/b] o [b]máquina[/b]?
 Decidir por una bebida nunca había sido tan difícil antes…
-Esta mujer saca lo peor… o lo mejor de vos.
+Esta mujer saca lo [b]peor[/b]… o lo [b]mejor[/b] de vos.
 El trago que le sirvas va a sellar qué tipo de relación querés tener con ella.
-¿Celebrar la amistad y la vida, Olvidando lo que sos, lo que siempre fuiste, y lo que podés dejar de ser?
-¿O Confrontar tus sentires y conformarte con la muerte de tu ser entero? Tal vez no de cuerpo, pero si de alma.
+¿Celebrar la amistad y la [b]vida[/b], [b]Olvidando[/b] lo que sos, lo que siempre fuiste, y lo que podés dejar de ser?
+¿O [b]Confrontar[/b] tus sentires y conformarte con la [b]muerte[/b] de tu ser entero? Tal vez no de cuerpo, pero si de [b]alma[/b].
 Es en este momento que te das cuenta…
-Que solo te quedan ingredientes para preparar dos bebidas diferentes. 
+Que solo te quedan ingredientes para preparar [b]dos[/b] bebidas diferentes. 
 Solo podés entregarle una de ellas.
-Todo depende de vos.
+Todo depende de [b]vos[/b].
 do drink_requested.emit()
 => END

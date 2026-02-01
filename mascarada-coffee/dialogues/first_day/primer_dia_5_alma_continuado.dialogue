@@ -19,12 +19,12 @@ Mujer de Media Mascara: ...
 	
 - Cuénteme sobre su campera.
 	set locals.preguntaste_sobre_campera = true
-	Mujer de Media Mascara: Me abriga cuando tengo frío el cuerpo y el alma. Recientemente se ganó el puesto de mi mejor amigo. 
+	Mujer de Media Mascara: Me abriga cuando tengo [b]frío[/b] el cuerpo y el alma. Recientemente se ganó el puesto de mi mejor amigo. 
 	
 - ¿Es usted fumadora habitual? ¿Hace cuánto fuma?
 	set locals.preguntaste_sobre_cigarrillo = true
 	Mujer de Media Mascara: ¿Este chiquito de acá? Bueno…
-	Mujer de Media Mascara: Me saca la ansiedad y me reconforta.
+	Mujer de Media Mascara: Me saca la ansiedad y me [b]reconforta[/b].
 	 
 - Seguir [if locals.preguntaste_sobre_dia and locals.preguntaste_sobre_maquillaje and locals.preguntaste_sobre_campera and locals.preguntaste_sobre_cigarrillo]
 	=> despues_de_primeras_preguntas
@@ -40,7 +40,7 @@ Mujer de Media Mascara: Al final no somos tan distintos, ¿no crees?
 	Mujer de Media Mascara: Servir a la sociedad.
 	Mujer de Media Mascara: …
 	Mujer de Media Mascara: Mentira ajaja.
-	Mujer de Media Mascara: Me refería a que ambos estamos diseñados para existir, viste. No voy a ponerme filosófica ahora.
+	Mujer de Media Mascara: Me refería a que ambos estamos diseñados para [b]existir[/b], viste. No voy a ponerme filosófica ahora.
 - Mis receptores de temperatura no son los que eran antes,\n ¿hace frio allá afuera?
 	set locals.preguntaste_si_hace_frio = true
 	Mujer de Media Mascara: Un poco, creo.
@@ -76,7 +76,7 @@ Mujer de Media Mascara: ...
 	Mujer de Media Mascara: Algunos existen por el disfrute.
 	Mujer de Media Mascara: Otros, porque no tienen de otra.
 	Mujer de Media Mascara: Y otros…bueno.
-	Mujer de Media Mascara: Otros dejan de existir.
+	Mujer de Media Mascara: Otros dejan de [b]existir[/b].
 - Joven, ¿el frío ha invadido su cuerpo?
 	set locals.preguntaste_si_tiene_frio = true
 	Mujer de Media Mascara: Estoy bien, tranqui.
@@ -98,8 +98,8 @@ Mujer de Media Mascara: ...
 - Mi programación no conoce el concepto de existir,\n solo conozco dos funciones\: escuchar lo que quiere el cliente, y servir.
 	set locals.dijiste_no_existis = true
 	Mujer de Media Mascara: Todos existimos, hasta vos.
-	Mujer de Media Mascara: Y todos vamos a dejar de existir algún día.
-	Mujer de Media Mascara: Todos vamos a sentir el frío abrazo de la muerte.
+	Mujer de Media Mascara: Y todos vamos a dejar de [b]existir[/b] algún día.
+	Mujer de Media Mascara: Todos vamos a sentir el [b]frío[/b] abrazo de la muerte.
 	Mujer de Media Mascara: Algunos hasta lo sentimos en vida.
 	Mujer de Media Mascara: ¡Ja!
 - ¿Hay algún humano que se preocupe por su integridad física?
@@ -117,7 +117,7 @@ Mujer de Media Mascara: ...
 	set locals.preguntaste_como_se_siente_frio = true
 	Mujer de Media Mascara: Como una canción de amor sin remitente.
 	Mujer de Media Mascara: Como una noche oscura sin un compañero tibio al lado tuyo.
-	Mujer de Media Mascara: Como una persona sin un mejor amigo al cual contarle sus cosas.
+	Mujer de Media Mascara: Como una persona sin un [b]mejor amigo[/b] al cual contarle sus cosas.
 - ¿Era esa persona especial para usted?
 	set locals.preguntaste_si_era_especial = true
 	Mujer de Media Mascara: Muchas veces una persona no es suficiente para llenar el vacío que todos tenemos dentro.
@@ -138,7 +138,7 @@ Mujer de Media Mascara: ...
 - ¿Qué es un “mejor amigo”?
 	set locals.preguntaste_que_es_amigo = true
 	Mujer de Media Mascara: Un ser incondicional para uno.
-	Mujer de Media Mascara: Alguien que nunca te deja solo en una noche fría.
+	Mujer de Media Mascara: Alguien que nunca te deja solo en una noche [b]fría[/b].
 	Mujer de Media Mascara: …
 
 - ¿Usted también está transitando esta vida sola?

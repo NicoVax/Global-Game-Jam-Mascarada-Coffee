@@ -1,7 +1,7 @@
 ~ start
 El hombre hace fondo blanco, pero ve la copa con desdén. No es ni cerca de lo que buscaba. 
 Furioso, golpea la mesa tan fuerte que deja una grieta en parte de la barra.
-A-Ka: Escushame, Shatarrita. Te pedí UNA SOLA cosa y no lo lograste, te lo voy a repetir sin más preámbulos. Escushame bien clarito. ¿Ok?
+A-Ka: Escushame, Shatarrita. Te pedí [b]UNA SOLA[/b] cosa y no lo lograste, te lo voy a repetir sin más preámbulos. Escushame bien clarito. ¿Ok?
 
 - “No era mi intención que ingiera un mal trago, consideré que necesitaba algo que pueda hacerlo sentir más ameno con el lugar.”
 	A-Ka: No me importa que es lo que uste piensa que es lo mejor pa’ mi, uste debe servir como yo le he de decir
@@ -16,6 +16,6 @@ A-Ka: Digame uste’ si no ha tenido el derecho de sentir y hacer.
 - “No he tenido el derecho de ser”
 
 A-Ka: Entonces le pido que me entienda, no como cliente si no como humano. 
-A-Ka: Mi deseo es sencillo, denle a este veterano algo de DULCE OLVIDO, que me acompañe hacia mis pagos el Calido abrazo del sol para que al llegar me salude la agria verdad. ¿Entendió?
+A-Ka: Mi deseo es sencillo, denle a este veterano algo de [b]DULCE OLVIDO[/b], que me acompañe hacia mis pagos el [b]Calido[/b] abrazo del sol para que al llegar me salude la [b]agria[/b] verdad. ¿Entendió?
 do drink_requested.emit()
 => END

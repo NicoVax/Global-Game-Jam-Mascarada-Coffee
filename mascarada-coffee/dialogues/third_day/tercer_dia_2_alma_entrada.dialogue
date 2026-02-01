@@ -41,7 +41,7 @@ Mujer de Media Mascara: Estaba con… temas.
 - "No tiene por qué disculparse, comprendo."
 - "No estaba en mis expectativas volver a verla luego de cómo la hice sentir. Me disculpo."
 La mujer de media máscara sonríe con tristeza.
-Mujer de Media Mascara: Está bien…gracias.
+Mujer de Media Mascara: Está bien… gracias.
 
 Algo dentro de vos se remueve cuando la ves sonreír de esa forma, un sentimiento de compasión, y tal vez de fraternidad\: ella y yo…¿somos iguales? 
 Tu inquietud solamente crece, hasta que finalmente hacés la pregunta.
@@ -86,7 +86,7 @@ Alma: Servime algo para empezar bien la noche.(Guiño)
 
 - "¿Cómo está el clima?"
 	Alma: Está divino afuera.
-	Alma: Aunque me imagino que en otro lugar hace el clima ideal.
+	Alma: Aunque me imagino que en [b]otro lugar[/b] hace el clima ideal.
 - "¿Qué la aflige?"
 	Alma: Muchas cosas…
 - "¿Se encuentra pensando en su amigo de cuatro patas?" (CONDICIONAL SI SE SACO LA CAMPERA)
@@ -97,9 +97,9 @@ Alma: Servime algo para empezar bien la noche.(Guiño)
 Alma hace una breve pausa…
 Luego, sonríe amablemente.
 - "¿Cuáles son sus planes de ahora en más?"
-	Alma: No sé… ir lejos a algún lugar, tal vez.
+	Alma: No sé… [b]ir lejos[/b] a algún lugar, tal vez.
 - "¿Cuál es el sentimiento que más le inquieta ahora mismo?"
-	Alma: Solo quiero escapar de todo lo que me está carcomiendo la cabeza ahora mismo.
+	Alma: Solo quiero [b]escapar[/b] de todo lo que me está carcomiendo la cabeza ahora mismo.
 
 Sentís la mirada de la inspectora fijada en vos…
 Estás siendo analizado.

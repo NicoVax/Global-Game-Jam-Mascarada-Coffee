@@ -28,7 +28,7 @@ set locals.nombre_del_cliente = "Hombre Enorme"
 El hombre mueve su mano en gesto para que te alejes.
 - "Señor, no puedo servirle algo así sin más debe pedirme algo más especifico."
 	set locals.pediste_algo_especifico = true
-	{{locals.nombre_del_cliente}}: ¿Por qué no? ¿Para que sos un barman entonces? ¿Uno no puede solo pedir un trago despues de un largo viaje de tres días¡
+	{{locals.nombre_del_cliente}}: ¿Por qué no? ¿Para que sos un barman entonces? ¿Uno no puede solo pedir un trago despues de un largo viaje de [b][i]tres[/b][/i] días?
 - El automata ANALIZA al hombre enorme.
 	set locals.analizaste_al_hombre = true
 	Tu vista se agudiza, ves las heridas en las manos del corpulento hombre.
@@ -37,7 +37,7 @@ El hombre mueve su mano en gesto para que te alejes.
 - "Señor, espero que no le moleste, pero me gustaria que me cuente más sobre lo que quiere para darle mi mejor bebida"
 	set locals.preguntaste_que_quiere = true
 	{{locals.nombre_del_cliente}}: Solo soy un hombre que viene desde muy lejos, con una sed muy grande que quiere olvidarse de cosas muy importantes.
-	{{locals.nombre_del_cliente}}: Pero como insistis, solo te voy a decir una cosa, tengo muchos nombres, pero prefiero ser A-Ka. Ese es el nombre que alguna vez me han llegado a poner unos guerreros, unos hermanos.
+	{{locals.nombre_del_cliente}}: Pero como insistis, solo te voy a decir una cosa, tengo muchos nombres, pero prefiero ser A-Ka. Ese es el nombre que alguna vez me han llegado a poner unos [b]GUERREROS[/b], unos [b]HERMANOS[/b].
 	set locals.nombre_del_cliente = "A-Ka"
 - "¿Quiere algo en particular? Tenemos todo tipo de licores."
 	set locals.preguntaste_si_quiere_algo_particular = true
