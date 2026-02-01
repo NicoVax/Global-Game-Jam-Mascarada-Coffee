@@ -4,6 +4,9 @@ extends Node2D
 @onready var drink_station: Node = $Drink_station
 var actual_coctail: Trago
 
+const UI_BOTON_NEUTRO = preload("res://_assets/audio/sfx/UI/UI_Boton_Neutro.mp3")
+const UI_BOTON_CONFIRMAR = preload("res://_assets/audio/sfx/UI/UI_Boton_Confirmar.mp3")
+
 signal served_coctail(trago: Trago)
 signal ingredient_selected
 signal cocktail_complete
@@ -133,8 +136,18 @@ func deshabilitar_juego() -> void:
 
 func _on_new_try_pressed() -> void:
 	limpiar_trago()
-
+	AudioController.play_sfx(UI_BOTON_CONFIRMAR, "UI")
+	
 func _on_entrega_pressed() -> void:
 	entregar_trago()
+	AudioController.play_sfx(UI_BOTON_CONFIRMAR, "UI")
 
 #endregion
+
+
+func _on_entrega_mouse_entered() -> void:
+	AudioController.play_sfx(UI_BOTON_NEUTRO, "UI")
+
+
+func _on_new_try_mouse_entered() -> void:
+	AudioController.play_sfx(UI_BOTON_NEUTRO, "UI")

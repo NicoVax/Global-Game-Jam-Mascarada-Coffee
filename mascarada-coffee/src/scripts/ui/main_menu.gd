@@ -8,10 +8,9 @@ class_name MainMenu
 @onready var screen_fade: Control = $ScreenFade
 @onready var background: CanvasLayer = $Background
 
-
-const UI_BOTON_CONFIRMAR = preload("res://_assets/audio/sfx/UI/UI_Boton_Confirmar.mp3")
 const UI_BOTON_DENEGAR = preload("res://_assets/audio/sfx/UI/UI_Boton_Denegar.mp3")
 const UI_BOTON_NEUTRO = preload("res://_assets/audio/sfx/UI/UI_Boton_Neutro.mp3")
+const UI_BOTON_CONFIRMAR = preload("res://_assets/audio/sfx/UI/UI_Boton_Confirmar.mp3")
 
 @onready var audio_stream_player: AudioStreamPlayer = $AudioStreamPlayer
 

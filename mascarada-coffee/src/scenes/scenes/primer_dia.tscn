@@ -1,4 +1,4 @@
-[gd_scene load_steps=136 format=3 uid="uid://da60th8dtl6w0"]
+[gd_scene load_steps=137 format=3 uid="uid://da60th8dtl6w0"]
 
 [ext_resource type="Texture2D" uid="uid://dlljbchyxxuo6" path="res://_assets/art/background/cafe_prov.png" id="1_gq1js"]
 [ext_resource type="Script" uid="uid://cdmer3oqcj5ha" path="res://src/scripts/scenes/primer_dia.gd" id="1_hvo4p"]
@@ -125,6 +125,7 @@
 [ext_resource type="AudioStream" uid="uid://cjfqdcyiatt8m" path="res://_assets/audio/music/level_1/level_1_loop_tema_bebida.mp3" id="118_4i07h"]
 [ext_resource type="AudioStream" uid="uid://c2l3xvamthqku" path="res://_assets/audio/music/level_1/level_1_loop_tema_exito.mp3" id="120_rnijl"]
 [ext_resource type="PackedScene" uid="uid://dum04hqrdrc20" path="res://src/scenes/ui/pause_menu.tscn" id="125_qhd2e"]
+[ext_resource type="PackedScene" uid="uid://byoae3175t3tc" path="res://src/scenes/ui/screen_fade.tscn" id="126_jj8jh"]
 
 [sub_resource type="Resource" id="Resource_bff8r"]
 script = ExtResource("2_f6vhy")
@@ -586,6 +587,12 @@ Vector2i(2, 3): {
 "fade_mode": 3,
 "from_time": 2,
 "to_time": 0
+},
+Vector2i(3, 1): {
+"fade_beats": 4.0,
+"fade_mode": 3,
+"from_time": 2,
+"to_time": 0
 }
 }
 
@@ -659,3 +666,7 @@ stream = SubResource("AudioStreamInteractive_hspcs")
 bus = &"Music"
 
 [node name="PauseMenu" parent="." instance=ExtResource("125_qhd2e")]
+
+[node name="ScreenFade" parent="." instance=ExtResource("126_jj8jh")]
+
+[connection signal="mouse_entered" from="Fondo/Ir a hacer trago" to="." method="_on_ir_a_hacer_trago_mouse_entered"]

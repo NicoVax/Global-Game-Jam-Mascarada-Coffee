@@ -12,7 +12,7 @@
 [ext_resource type="Texture2D" uid="uid://b228e7skl6kt0" path="res://_assets/art/minigame/Fernet.png" id="6_gbkwa"]
 [ext_resource type="Script" uid="uid://j1dv8xfg265y" path="res://src/scripts/minijuego/drink_station.gd" id="6_of52y"]
 [ext_resource type="Texture2D" uid="uid://c4gpox58yscoc" path="res://_assets/art/minigame/Jugo.png" id="6_s3uup"]
-[ext_resource type="AudioStream" uid="uid://btojtqemqyo52" path="res://_assets/audio/sfx/minigame/bebida/Encendedor_01.mp3" id="6_sh7h6"]
+[ext_resource type="AudioStream" uid="uid://wicw4bng3kuh" path="res://_assets/audio/sfx/minigame/bebida/Encendedor_01.mp3" id="6_sh7h6"]
 [ext_resource type="AudioStream" uid="uid://codthd2iugh3i" path="res://_assets/audio/sfx/minigame/bebida/Liquido 3.mp3" id="7_0ujc4"]
 [ext_resource type="AudioStream" uid="uid://woqsf7y8ktec" path="res://_assets/audio/sfx/minigame/bebida/Hielo_Vaso_02.mp3" id="7_65yhh"]
 [ext_resource type="PackedScene" uid="uid://w6763pat6oox" path="res://src/scenes/minijuego/coctel.tscn" id="7_d5yvv"]
@@ -294,7 +294,9 @@ position = Vector2(1189, 170)
 [node name="Drink_recipes_big" parent="." instance=ExtResource("15_rynp6")]
 position = Vector2(1032, 1567)
 
+[connection signal="mouse_entered" from="Drink_station/Entrega" to="." method="_on_entrega_mouse_entered"]
 [connection signal="pressed" from="Drink_station/Entrega" to="." method="_on_entrega_pressed"]
+[connection signal="mouse_entered" from="Drink_station/New_try" to="." method="_on_new_try_mouse_entered"]
 [connection signal="pressed" from="Drink_station/New_try" to="." method="_on_new_try_pressed"]
 [connection signal="show_recipes" from="Drink_recipes_small" to="Drink_recipes_big" method="_on_drink_recipes_small_show_recipes"]
 [connection signal="hide_recipes" from="Drink_recipes_big" to="Drink_recipes_small" method="_on_drink_recipes_big_hide_recipes"]
