@@ -4,7 +4,8 @@ const SFX_UI_HOVER := preload("res://_assets/audio/sfx/UI/UI_Boton_Neutro.mp3")
 const SFX_UI_ENTER := preload("res://_assets/audio/sfx/UI/UI_Boton_Confirmar.mp3")
 
 
-@onready var npc: Sprite2D = $Fondo/NPC
+@onready var aka = $"Fondo/A-Ka"
+@onready var inspectora = $Fondo/Inspectora
 @onready var dialogue_system = $VN_System
 @onready var minigame = $Fondo/Minijuego
 @onready var make_drink_button: Button = $"Fondo/Ir a hacer trago"
@@ -38,40 +39,39 @@ var served_drink: Trago
 
 func _ready():
 	initialize_scene()
-	_bar_de_dia()
+	_bar_de_noche()
 	audio_stream_player.play()
 	playback = audio_stream_player.get_stream_playback()
-	dialogue_system.start_dialogue(aka_entry_dialogue)
-	await dialogue_system.dialogue_finished
-	var tween = get_tree().create_tween()
-	await tween.tween_property(npc, "modulate", Color.WHITE, 1).finished
-	dialogue_system.start_dialogue(aka_entry_dialogue_continued)
-	await switched_to_bar
-	_bar_de_tarde()
-	if (served_drink.coincide_con(first_correct_drink)):
-		dialogue_system.start_dialogue(aka_first_drink_correct_dialogue)
-		PuntajeController.aumentar_puntaje()
-	else:
-		dialogue_system.start_dialogue(aka_first_drink_wrong_dialogue)
-	await switched_to_minigame
-	_bar_de_noche()
-	await switched_to_bar
-	playback.switch_to_clip(2)
-	#agregar dialogo del wacho probando merca
+	#dialogue_system.start_dialogue(aka_entry_dialogue)
 	#await dialogue_system.dialogue_finished
-	if (served_drink.coincide_con(second_correct_drink)):
-		playback.switch_to_clip(3)
-		PuntajeController.aumentar_puntaje()
-		dialogue_system.start_dialogue(aka_second_drink_correct_dialogue)
-	else:
-		playback.switch_to_clip(1)
-		dialogue_system.start_dialogue(aka_second_drink_wrong_dialogue)
+	var tween = get_tree().create_tween()
+	await tween.tween_property(aka, "modulate", Color.WHITE, 1).finished
+	#dialogue_system.start_dialogue(aka_entry_dialogue_continued)
+	#await switched_to_minigame
+	#await switched_to_bar
+	#if (served_drink.coincide_con(first_correct_drink)):
+		#dialogue_system.start_dialogue(aka_first_drink_correct_dialogue)
+		#PuntajeController.aumentar_puntaje()
+	#else:
+		#dialogue_system.start_dialogue(aka_first_drink_wrong_dialogue)
+	#await switched_to_minigame
+	#await switched_to_bar
+	#playback.switch_to_clip(2)
+	#if (served_drink.coincide_con(second_correct_drink)):
+		#playback.switch_to_clip(3)
+		#PuntajeController.aumentar_puntaje()
+		#dialogue_system.start_dialogue(aka_second_drink_correct_dialogue)
+	#else:
+		#playback.switch_to_clip(1)
+		#dialogue_system.start_dialogue(aka_second_drink_wrong_dialogue)
+	dialogue_system.start_dialogue(aka_second_drink_correct_dialogue)
 	await dialogue_system.dialogue_finished
-	_npc_leave()
+	tween = get_tree().create_tween()
+	await tween.tween_property(aka, "modulate", Color.TRANSPARENT, 1).finished
 	playback.switch_to_clip(1)
 	dialogue_system.start_dialogue(amalia_entry_dialogue)
-	_change_npc_image("res://_assets/art/npc/inspectora.png")
-	_npc_arrive()
+	inspectora.show()
+	animation_player.play_backwards("change_npc")
 	await get_tree().create_timer(1).timeout
 	await switched_to_bar
 	dialogue_system.start_dialogue(amalia_drink_dialogue)
@@ -109,17 +109,6 @@ func _make_drink_button_clicked():
 	animation_player.play("new_animation")
 	await animation_player.animation_finished
 	switched_to_minigame.emit()
-	
-func _npc_leave():
-	animation_player.play("change_npc")
-	await animation_player.animation_finished
-	
-func _npc_arrive():
-	npc.scale = Vector2(1,1)
-	animation_player.play_backwards("change_npc")
-	
-func _change_npc_image(npc_texture):
-	npc.texture = load(npc_texture)
 	
 	
 func _bar_de_dia():

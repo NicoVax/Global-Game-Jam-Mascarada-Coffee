@@ -29,6 +29,8 @@ const SFX_UI_ENTER := preload("res://_assets/audio/sfx/UI/UI_Boton_Confirmar.mp3
 
 @onready var audio_stream_player: AudioStreamPlayer = $AudioStreamPlayer
 @onready var interactive: AudioStreamInteractive = audio_stream_player.stream
+@onready var alma = $Fondo/Alma
+@onready var inspectora = $Fondo/Inspectora
 var playback: AudioStreamPlaybackInteractive
 
 @export var correct_drink: Trago
@@ -66,11 +68,15 @@ func _ready():
 		playback.switch_to_clip(1)
 		dialogue_system.start_dialogue(wrong_drink_dialogue)
 	await dialogue_system.dialogue_finished
-	_npc_leave()
-	playback.switch_to_clip(1)
+	var tween = get_tree().create_tween()
+	tween.tween_property(alma, "modulate", Color.TRANSPARENT, 1)
 	dialogue_system.start_dialogue(final_dialogue)
 	await dialogue_system.dialogue_finished
-	_change_npc_image("res://_assets/art/npc/animacion_inspectora.tres")
+	if (tween.is_running()):
+		await tween.finished
+	playback.switch_to_clip(1)
+	alma.hide()
+	inspectora.show()
 	_npc_arrive()
 	await get_tree().create_timer(1).timeout
 	dialogue_system.start_dialogue(inspectora_dialogue)

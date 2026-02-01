@@ -6,7 +6,7 @@ A-Ka: Parece que aquel que empalidece no va a venir tan rapido por mí, pero est
 A-Ka: Hay algo en esta bebida que supo entender bien qué necesito para cumplir mi camino.
 - "Me alegra que le gustase, señor. Veo que quiere más y mi sistema necesita un poco mas de información para poder hacer su siguiente trago, ¿desea contarme un poco mas?"
 	set locals.pediste_que_te_cuente_algo_mas = true
-	A-Ka: Muy bien, cómo he de abandonar este mundo en unos minutos voy a contarte algo... [i][b]Me conocen[/i][/b] de muchas formas, me cantan y temen, soy mortal e inomrtal pero entre muchas formas me silban desde las Tinieblas, el Subsuelo y el Inframundo, posiblemente sea el poseedor de todo eso... Vos, shatarrita pode' formula' una respuesta, ¿no? ¿Como uste' me chiflaria?
+	A-Ka: Muy bien, cómo he de abandonar este mundo en unos minutos voy a contarte algo... [i][b]Me conocen[/b][/i] de muchas formas, me cantan y temen, soy mortal e inomrtal pero entre muchas formas me silban desde las Tinieblas, el Subsuelo y el Inframundo, posiblemente sea el poseedor de todo eso... Vos, shatarrita pode' formula' una respuesta, ¿no? ¿Como uste' me chiflaria?
 	- "Un hombre, ni más ni menos que cualquier otro"
 		El hombre queda en silencio, se escucha otro *crack* en su mascara.
 		A-Ka: Esta bien, chatarrita. Siguiente.
