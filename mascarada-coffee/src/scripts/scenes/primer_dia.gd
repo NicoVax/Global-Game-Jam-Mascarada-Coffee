@@ -6,7 +6,7 @@ const SFX_UI_ENTER := preload("res://_assets/audio/sfx/UI/UI_Boton_Confirmar.mp3
 @onready var fondo: Sprite2D = $Fondo
 @onready var barra: Sprite2D = $Fondo/Barra
 
-@onready var npc: Sprite2D = $Fondo/NPC
+@onready var npc = $Fondo/NPC
 
 @onready var dialogue_system = $VN_System
 @export var tutorial_serve_dialogue : DialogueResource
@@ -70,7 +70,7 @@ func _ready():
 	#playback.switch_to_clip(1)
 	dialogue_system.start_dialogue(final_dialogue)
 	await dialogue_system.dialogue_finished
-	_change_npc_image("res://_assets/art/npc/inspectora.png")
+	_change_npc_image("res://_assets/art/npc/animacion_inspectora.tres")
 	_npc_arrive()
 	await get_tree().create_timer(1).timeout
 	dialogue_system.start_dialogue(inspectora_dialogue)
@@ -121,7 +121,7 @@ func _npc_arrive():
 	animation_player.play_backwards("change_npc")
 	
 func _change_npc_image(npc_texture):
-	npc.texture = load(npc_texture)
+	npc.sprite_frames = load(npc_texture)
 	
 func _bar_de_dia():
 	fondo.texture = load("res://_assets/art/background/Esc_Cafe_Día_A.png")
