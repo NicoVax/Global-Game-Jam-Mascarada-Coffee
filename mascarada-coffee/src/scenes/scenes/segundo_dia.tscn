@@ -1,8 +1,7 @@
-[gd_scene load_steps=134 format=3 uid="uid://ch4sl6mkwhrdl"]
+[gd_scene load_steps=136 format=3 uid="uid://ch4sl6mkwhrdl"]
 
 [ext_resource type="Script" uid="uid://b8xf5ut5y5ncd" path="res://src/scripts/scenes/segundo_dia.gd" id="1_bbrcl"]
 [ext_resource type="Texture2D" uid="uid://dlljbchyxxuo6" path="res://_assets/art/background/cafe_prov.png" id="1_suc6l"]
-[ext_resource type="Texture2D" uid="uid://f2hi2rds6647" path="res://_assets/art/npc/Aka_boceto.png" id="2_bbrcl"]
 [ext_resource type="Script" uid="uid://bbgyg0rb3jvpv" path="res://src/scripts/minijuego/coctail.gd" id="2_igmjl"]
 [ext_resource type="Resource" uid="uid://b2p0mlyo5em6r" path="res://dialogues/second_day/segundo_dia_1_aka_entrada.dialogue" id="2_xpmtg"]
 [ext_resource type="Resource" uid="uid://bmotts6yumgtl" path="res://dialogues/second_day/segundo_dia_2.1_aka_primer_trago_correcto.dialogue" id="3_igmjl"]
@@ -24,8 +23,11 @@
 [ext_resource type="Texture2D" uid="uid://cnj3fpfi8nggs" path="res://_assets/effects/ezgif-split/frame_005_delay-0.1s.png" id="11_q1ase"]
 [ext_resource type="Texture2D" uid="uid://chopcnntve3wv" path="res://_assets/effects/ezgif-split/frame_006_delay-0.1s.png" id="12_fnbsb"]
 [ext_resource type="Texture2D" uid="uid://bq5qhw0vnmpdt" path="res://_assets/art/background/Esc_Cafe_Día_B.png" id="12_od7mp"]
+[ext_resource type="Texture2D" uid="uid://db4rjg5y6unhs" path="res://_assets/art/npc/Fragmento guitarra cuerpo.png" id="13_2rl25"]
 [ext_resource type="Texture2D" uid="uid://dxx7wwbvii7k2" path="res://_assets/effects/ezgif-split/frame_007_delay-0.1s.png" id="13_fhict"]
+[ext_resource type="Texture2D" uid="uid://bhvuy5ci0juk5" path="res://_assets/art/npc/inspectora.png" id="13_qned2"]
 [ext_resource type="Texture2D" uid="uid://c3jcv0e1fpmim" path="res://_assets/effects/ezgif-split/frame_008_delay-0.1s.png" id="14_1d2ld"]
+[ext_resource type="Texture2D" uid="uid://cst0jqhpx30e1" path="res://_assets/art/npc/Cuerpo.png" id="14_qkw0t"]
 [ext_resource type="Texture2D" uid="uid://d7e6r3oxcymt" path="res://_assets/effects/ezgif-split/frame_009_delay-0.1s.png" id="15_db2le"]
 [ext_resource type="Texture2D" uid="uid://dpiney1bxp5vw" path="res://_assets/effects/ezgif-split/frame_010_delay-0.1s.png" id="16_mwevo"]
 [ext_resource type="Texture2D" uid="uid://bedil2445flhg" path="res://_assets/effects/ezgif-split/frame_011_delay-0.1s.png" id="17_e4igi"]
@@ -125,7 +127,7 @@
 
 [sub_resource type="Resource" id="Resource_q1ase"]
 script = ExtResource("2_igmjl")
-ingredientes = Array[int]([1, 2, 5])
+ingredientes = Array[int]([3, 2, 5])
 metadata/_custom_type_script = "uid://bbgyg0rb3jvpv"
 
 [sub_resource type="Resource" id="Resource_igmjl"]
@@ -463,7 +465,7 @@ resource_name = "change_npc"
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
-tracks/0/path = NodePath("Fondo/NPC:position")
+tracks/0/path = NodePath("Fondo/Inspectora:position")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
@@ -475,7 +477,7 @@ tracks/0/keys = {
 tracks/1/type = "value"
 tracks/1/imported = false
 tracks/1/enabled = true
-tracks/1/path = NodePath("Fondo/NPC:modulate")
+tracks/1/path = NodePath("Fondo/Inspectora:modulate")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/keys = {
@@ -617,32 +619,54 @@ scale = Vector2(1.0574073, 1.0574073)
 texture = ExtResource("1_suc6l")
 centered = false
 
+[node name="Inspectora" type="Sprite2D" parent="Fondo"]
+position = Vector2(-809.52716, 903.15247)
+scale = Vector2(0.77525723, 0.77525723)
+texture = ExtResource("13_qned2")
+region_enabled = true
+region_rect = Rect2(627, 278, 1061, 1036)
+
 [node name="Barra" type="Sprite2D" parent="Fondo"]
+z_index = 1
 position = Vector2(963.67816, 535.2717)
 texture = ExtResource("12_od7mp")
 
-[node name="NPC" type="Sprite2D" parent="Fondo"]
+[node name="A-Ka" type="Sprite2D" parent="Fondo"]
 modulate = Color(1, 1, 1, 0)
-position = Vector2(943, 544)
-scale = Vector2(1.8594383, 1.8594383)
-texture = ExtResource("2_bbrcl")
+z_index = 1
+position = Vector2(920.1753, 626.0597)
+scale = Vector2(0.79118806, 0.7911882)
+texture = ExtResource("14_qkw0t")
+region_enabled = true
+region_rect = Rect2(783, 392, 891, 891)
+
+[node name="Guitarra" type="Sprite2D" parent="Fondo/A-Ka"]
+z_index = -1
+position = Vector2(-387.27814, 303.60687)
+scale = Vector2(1.0000001, 1.0000001)
+texture = ExtResource("13_2rl25")
+region_enabled = true
+region_rect = Rect2(669, 970, 338, 390)
 
 [node name="Minijuego" parent="Fondo" instance=ExtResource("3_qts07")]
 position = Vector2(1915, -15)
 
 [node name="Ir a hacer trago" parent="Fondo" instance=ExtResource("4_suc6l")]
+z_index = 1
 
 [node name="VN_System" parent="." instance=ExtResource("5_oxp2o")]
 
 [node name="Blend" type="Sprite2D" parent="."]
 modulate = Color(1, 1, 1, 0)
+position = Vector2(74, 1067)
 scale = Vector2(1, 1080)
 texture = SubResource("GradientTexture1D_ib3ri")
 centered = false
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
 modulate = Color(1, 1, 1, 0)
-scale = Vector2(2.3888888, 2.3888888)
+position = Vector2(0, -4)
+scale = Vector2(2.3977776, 2.3977776)
 sprite_frames = SubResource("SpriteFrames_j2aia")
 autoplay = "default"
 centered = false

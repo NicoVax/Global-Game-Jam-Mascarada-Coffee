@@ -1,6 +1,7 @@
-[gd_scene load_steps=18 format=3 uid="uid://dlmxj3nfvr5fc"]
+[gd_scene load_steps=20 format=3 uid="uid://dlmxj3nfvr5fc"]
 
 [ext_resource type="Script" uid="uid://bkf87x3ikhmmd" path="res://src/scenes/ui/end_screen.gd" id="1_f8w0j"]
+[ext_resource type="Script" uid="uid://do7aowwgc2uad" path="res://src/scripts/scene_manager/level_data.gd" id="2_cff5b"]
 [ext_resource type="Shader" uid="uid://eskvsdfglr4a" path="res://shaders/main_menu.gdshader" id="2_vvbvj"]
 [ext_resource type="Texture2D" uid="uid://cq1b0icymh1ie" path="res://_assets/art/background/Esc_Cafe_Noche_A.png" id="3_cff5b"]
 [ext_resource type="FontFile" uid="uid://1fj04lwua2gj" path="res://_assets/fonts/Playwrite_NZ_Basic/PlaywriteNZBasic-Regular.ttf" id="5_vkloj"]
@@ -11,6 +12,12 @@
 [ext_resource type="PackedScene" uid="uid://byoae3175t3tc" path="res://src/scenes/ui/screen_fade.tscn" id="10_t3x6a"]
 [ext_resource type="AudioStream" uid="uid://ck0fa6e5vuq3t" path="res://_assets/audio/music/main_menu/menu_intro.mp3" id="11_37yoi"]
 [ext_resource type="AudioStream" uid="uid://dj0x4owkqgrub" path="res://_assets/audio/music/main_menu/menu_loop.mp3" id="12_87acw"]
+
+[sub_resource type="Resource" id="Resource_vvbvj"]
+script = ExtResource("2_cff5b")
+level_id = 4
+level_name = "end_screen"
+metadata/_custom_type_script = "uid://do7aowwgc2uad"
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_yl70w"]
 shader = ExtResource("2_vvbvj")
@@ -57,6 +64,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_f8w0j")
+level_data = SubResource("Resource_vvbvj")
 
 [node name="Background" type="CanvasLayer" parent="."]
 

@@ -16,12 +16,12 @@
 [ext_resource type="Resource" uid="uid://d1uc21w07px3a" path="res://dialogues/third_day/tercer_dia_9_final_ruta_olvido.dialogue" id="12_nn87t"]
 [ext_resource type="Script" uid="uid://do7aowwgc2uad" path="res://src/scripts/scene_manager/level_data.gd" id="13_2chh1"]
 [ext_resource type="Texture2D" uid="uid://dlljbchyxxuo6" path="res://_assets/art/background/cafe_prov.png" id="14_rdwon"]
-[ext_resource type="Texture2D" uid="uid://c7blf6gcu8qyl" path="res://_assets/art/npc/Gotica_Boceto_Sin_Fondo.png" id="15_t0wma"]
 [ext_resource type="PackedScene" uid="uid://cfqt0512ubay6" path="res://src/scenes/scenes/minigame.tscn" id="16_hjcef"]
 [ext_resource type="Texture2D" uid="uid://bq5qhw0vnmpdt" path="res://_assets/art/background/Esc_Cafe_Día_B.png" id="16_tbd3j"]
 [ext_resource type="PackedScene" uid="uid://bkuwjh32xvadl" path="res://src/scenes/scenes/boton_ir_a_hacer_trago.tscn" id="17_cd58m"]
 [ext_resource type="PackedScene" uid="uid://dogylvttxndjp" path="res://vn_system/dialogue_system.tscn" id="18_x4qbn"]
 [ext_resource type="Texture2D" uid="uid://dq1lg7dbvky5p" path="res://_assets/effects/ezgif-split/frame_000_delay-0.1s.png" id="19_4hmyt"]
+[ext_resource type="SpriteFrames" uid="uid://cokimxox61y0g" path="res://_assets/art/npc/animacion_alma_mascara/animacion_completa.tres" id="19_y75mn"]
 [ext_resource type="Texture2D" uid="uid://b0qb63gucrx4m" path="res://_assets/effects/ezgif-split/frame_002_delay-0.1s.png" id="20_lkn0d"]
 [ext_resource type="Texture2D" uid="uid://13sr11vndrxp" path="res://_assets/effects/ezgif-split/frame_001_delay-0.1s.png" id="21_p50t5"]
 [ext_resource type="Texture2D" uid="uid://dyr75i14obkvo" path="res://_assets/effects/ezgif-split/frame_003_delay-0.1s.png" id="22_h7d2w"]
@@ -467,26 +467,26 @@ resource_name = "alma_exit"
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
-tracks/0/path = NodePath("Fondo/Alma:position")
+tracks/0/path = NodePath("Fondo/Alma:modulate")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
-"times": PackedFloat32Array(0, 0.96666664),
-"transitions": PackedFloat32Array(1, 1),
-"update": 0,
-"values": [Vector2(943, 544), Vector2(-1000, 544)]
-}
-tracks/1/type = "value"
-tracks/1/imported = false
-tracks/1/enabled = true
-tracks/1/path = NodePath("Fondo/Alma:modulate")
-tracks/1/interp = 1
-tracks/1/loop_wrap = true
-tracks/1/keys = {
 "times": PackedFloat32Array(0, 0.5),
 "transitions": PackedFloat32Array(1, 1),
 "update": 0,
 "values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Fondo/Alma:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.96666664),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(943, 544), Vector2(-1000, 544)]
 }
 
 [sub_resource type="Animation" id="Animation_drsg6"]
@@ -692,20 +692,22 @@ scale = Vector2(1.0574073, 1.0574073)
 texture = ExtResource("14_rdwon")
 centered = false
 
+[node name="Amalia" type="Sprite2D" parent="Fondo"]
+position = Vector2(-915.44666, 463.3976)
+scale = Vector2(0.77525735, 0.77525735)
+texture = ExtResource("6_b2tq7")
+region_enabled = true
+region_rect = Rect2(627, 278, 1061, 1036)
+
 [node name="Barra" type="Sprite2D" parent="Fondo"]
 position = Vector2(963.6783, 535.2717)
 texture = ExtResource("16_tbd3j")
 
-[node name="Amalia" type="Sprite2D" parent="Fondo"]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(614.71106, 543.7829)
-texture = ExtResource("6_b2tq7")
-
-[node name="Alma" type="Sprite2D" parent="Fondo"]
-modulate = Color(1, 1, 1, 0)
-position = Vector2(-669.56213, 549.4571)
-scale = Vector2(0.8486865, 0.8486865)
-texture = ExtResource("15_t0wma")
+[node name="Alma" type="AnimatedSprite2D" parent="Fondo"]
+position = Vector2(-609.0369, 510.6831)
+scale = Vector2(0.75963235, 0.7596324)
+sprite_frames = ExtResource("19_y75mn")
+autoplay = "default"
 
 [node name="Minijuego" parent="Fondo" instance=ExtResource("16_hjcef")]
 position = Vector2(1915, -15)

@@ -17,6 +17,7 @@ grow_vertical = 2
 script = ExtResource("1_espm4")
 
 [node name="CanvasLayer" type="CanvasLayer" parent="."]
+visible = false
 
 [node name="Background" type="ColorRect" parent="CanvasLayer"]
 anchors_preset = 15

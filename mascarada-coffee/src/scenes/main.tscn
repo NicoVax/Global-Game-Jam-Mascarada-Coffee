@@ -1,4 +1,4 @@
-[gd_scene load_steps=10 format=3 uid="uid://bq1rfl8tk7uph"]
+[gd_scene load_steps=12 format=3 uid="uid://bq1rfl8tk7uph"]
 
 [ext_resource type="Script" uid="uid://cnxy6s3sfxu7e" path="res://src/scripts/scene_manager/main.gd" id="1_kkvs4"]
 [ext_resource type="Script" uid="uid://do7aowwgc2uad" path="res://src/scripts/scene_manager/level_data.gd" id="2_32aa5"]
@@ -6,6 +6,7 @@
 [ext_resource type="PackedScene" uid="uid://da60th8dtl6w0" path="res://src/scenes/scenes/primer_dia.tscn" id="3_5dlwx"]
 [ext_resource type="PackedScene" uid="uid://ch4sl6mkwhrdl" path="res://src/scenes/scenes/segundo_dia.tscn" id="4_o81g6"]
 [ext_resource type="PackedScene" uid="uid://dsgt4ejvu6ym3" path="res://src/scenes/scenes/tercer_dia.tscn" id="5_dbro3"]
+[ext_resource type="PackedScene" uid="uid://dlmxj3nfvr5fc" path="res://src/scenes/ui/end_screen.tscn" id="6_2lg1k"]
 
 [sub_resource type="Resource" id="Resource_5dlwx"]
 script = ExtResource("2_32aa5")
@@ -28,9 +29,16 @@ level_name = "tercer_dia"
 scene = ExtResource("5_dbro3")
 metadata/_custom_type_script = "uid://do7aowwgc2uad"
 
+[sub_resource type="Resource" id="Resource_5lsyw"]
+script = ExtResource("2_32aa5")
+level_id = 4
+level_name = "end_level"
+scene = ExtResource("6_2lg1k")
+metadata/_custom_type_script = "uid://do7aowwgc2uad"
+
 [node name="Main" type="Node"]
 script = ExtResource("1_kkvs4")
-levels_available = Array[ExtResource("2_32aa5")]([SubResource("Resource_5dlwx"), SubResource("Resource_dbro3"), SubResource("Resource_2lg1k")])
+levels_available = Array[ExtResource("2_32aa5")]([SubResource("Resource_5dlwx"), SubResource("Resource_dbro3"), SubResource("Resource_2lg1k"), SubResource("Resource_5lsyw")])
 
 [node name="UIMain" type="CanvasLayer" parent="."]
 

@@ -4,7 +4,7 @@ const SFX_UI_HOVER := preload("res://_assets/audio/sfx/UI/UI_Boton_Neutro.mp3")
 const SFX_UI_ENTER := preload("res://_assets/audio/sfx/UI/UI_Boton_Confirmar.mp3")
 
 @onready var amalia: Sprite2D = $Fondo/Amalia
-@onready var alma: Sprite2D = $Fondo/Alma
+@onready var alma = $Fondo/Alma
 @onready var dialogue_system = $VN_System
 @export var amalia_enter_dialogue: DialogueResource
 @export var alma_enter_dialogue: DialogueResource
@@ -105,7 +105,7 @@ func _ready():
 	audio_stream_player.stop()
 	screen_fade.transition_finished.connect(
 		func():
-			LevelManager.load_level(2),
+			LevelManager.load_level(4),
 		CONNECT_ONE_SHOT
 	)
 	screen_fade.play_day_transition("finish_day")
