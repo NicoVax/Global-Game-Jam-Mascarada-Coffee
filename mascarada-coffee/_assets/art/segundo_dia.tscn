@@ -614,6 +614,7 @@ Vector2i(2, 3): {
 
 [node name="SegundoDia" type="Node2D"]
 script = ExtResource("1_bbrcl")
+force_restart = null
 first_correct_drink = SubResource("Resource_q1ase")
 second_correct_drink = SubResource("Resource_igmjl")
 aka_entry_dialogue = ExtResource("2_xpmtg")

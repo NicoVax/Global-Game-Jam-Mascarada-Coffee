@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://gk41ivw41pjw"
+path="res://.godot/imported/tercer_dia_4_inspectora_interrupcion.dialogue-41db6e61e12aa8f1d682d0b36e9358a3.tres"
+
+[deps]
+
+source_file="res://dialogues/third_day/tercer_dia_4_inspectora_interrupcion.dialogue"
+dest_files=["res://.godot/imported/tercer_dia_4_inspectora_interrupcion.dialogue-41db6e61e12aa8f1d682d0b36e9358a3.tres"]
+
+[params]
+
+defaults=true

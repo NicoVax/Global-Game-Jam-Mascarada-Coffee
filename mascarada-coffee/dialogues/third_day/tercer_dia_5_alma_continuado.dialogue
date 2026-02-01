@@ -1,0 +1,132 @@
+~ start
+Alma: …
+Alma: ¿Y a esta qué bicho le picó?
+Alma: Bueno…
+Alma: Ahora que estamos solos… (Sonríe)
+Alma: Tengo algunas preguntas que hacerte.
+
+Automata: ¿A mí?
+
+Alma: Sí, pipi. (Guiño)
+Alma: Pero antes…
+Alma: Quiero hablarte sobre alguien…
+Alma: El Negro.
+
+Escuchás con atención.
+
+Alma: El Negro es…era…
+Alma: Mi mejor amigo…mi compañero, mi confidente. 
+Alma: Lo era todo para mí.
+
+Alma suelta y largo suspiro.
+
+Alma: Cuando era una pendejita… mis viejos me regalaron un perro.
+Alma: Que tristemente murió cuando yo era adolescente.
+Alma: Era un perro muy malhumorado, pero tenía su gracia. (Sonríe)
+Alma: Después de eso fue que apareció el Negro.
+Alma: Mi viejo y yo estábamos volviendo a casa en auto, en una tarde tormentosa.
+Alma: Estaba apurado por llegar, ya que mi vieja estaba sola en la casa a punto de parir a mi hermanito.
+Alma: Fue ahí cuando lo encontramos…metido en una caja, en medio de la calle.
+Alma: Ajajaja…¡mi viejo casi lo atropella!
+Alma: Era solo un cachorrito…
+Alma: Casi nos matamos ahí mismo cuando derrapamos en la calle mojada después de que Negro salió corriendo de adentro de la caja.
+Alma: Me dejó llevármelo solamente para que pudiéramos volver rápido, y eso hice.
+Alma: Desde ese momento fuimos inseparables…durante 16 años.
+Alma: Vivió más que un perro promedio, lo sé. (Guiño)
+Alma: Estaba muy bien cuidado… mi pobrecito.
+Alma se queda en silencio, recordando y sonriendo, hasta que comienza a reírse.
+
+Alma: ¡Incluso una vez mis viejos casi lo dan en adopción a un refugio!
+Alma: El hdp me hizo bosta el ojo izquierdo un día mientras jugábamos… ¡y me lo tuvieron que sacar!
+Alma: Este es un ojo de vidrio, por si no se nota. (Guiño)
+Alma: Tantos recuerdos…
+Alma: Murió como un campeón… peleándola hasta el último momento.
+Alma: Hasta que su cuerpito de viejo señil no dio más…
+Alma pone una expresión de compasión y dolor a la vez…
+Algo dentro de tus engranajes resuena, se remueve y se retuerce hasta tus circuitos más profundos.
+Sentís… lástima, pena…
+Empatía… por ella.
+
+Alma: Perdón…no era mi intención bajarla.
+Ríe un poco, conteniendo las lágrimas.
+
+Alma: Decime…
+Alma: ¿Alguna vez perdiste a alguien?
+
+
+- "Afortunadamente no."
+	do score.add_to_forget_ending(1)
+	Automata: …
+	Automata: Afortunadamente…no.
+	Automata: Nunca fui lo suficientemente cercano a nadie como para experimentar el dolor de la muerte.
+- "No puedo perder si no poseo."
+	do score.add_to_confront_ending(1)
+	Automata: El término “perder” significa que antes debo “poseer”, y yo no poseo nada.
+	Automata: Solo tengo este cuerpo averiado con el cual me muevo, inundado de recuerdos y traumas ajenos.
+	Automata: Como los suyos.
+
+Alma: ¿Nunca tuviste un amigo?
+Alma: Ya sabés…
+Alma: Al cual apreciar… y eso.
+- "Atiendo a muchos clientes, ninguno se ha interesado por mí antes."
+	do score.add_to_forget_ending(1)
+	Automata: Infinidad de clientes van y vienen.
+	Automata: Todos en su mundo, todos ocupados, confundidos, ajetreados o estresados.
+	Automata: Pero ninguno se ha interesado en mí lo suficiente como para considerarme un…
+	Automata: Ser.
+	Automata: Mucho menos un amigo.
+
+
+- "No tengo amigos, hay cosas más importantes que eso."
+	do score.add_to_confront_ending(1)
+	Automata: Nunca tuve la dicha de ser, tener, ni considerarme un amigo.
+	Automata: Esas son cosas que se escapan de mi minucioso control.
+	Automata: Y que tampoco me quitan el “sueño”.
+	Automata: No es una preocupación personal la que me está planteando.
+	Automata: Hay cosas más importantes que esa.
+	Automata: Como lo son servir a otros, ser de utilidad, ser complaciente, atento, cordial y eficiente.
+	Automata: Pero sobre todo…
+	Automata: Ser útil a la sociedad.
+
+Alma: …
+Alma: …
+Alma: Entonces…
+Alma: ¿Qué te parece si somos amigos?
+
+Automata: …
+Automata: ¿Cómo dice?
+
+Alma sonríe hasta que sus ojos se arrugan en las esquinas.
+
+
+Alma: ¡Eso que dije!
+Alma: Seamos amigos.
+Alma: Disfrutemos que estamos vivos, que estás vivo.
+
+Si tuvieras una cara con expresiones, estarías sumamente sorprendido.
+Te sentís…extraño.
+
+Alma: Disfrutemos de nuestra mutua compañía.
+Alma: ¡Hay que celebrar nuestra humanidad!
+Alma: Eso que nos hace seres sintientes, eso que nos hace querernos, apreciarnos mutuamente, ¡aunque seamos máquina y humano!
+Alma: Aunque seamos diferentes por fuera.
+Alma: ¡Somos iguales por dentro!
+Alma: Los dos sentimos, lloramos, amamos.
+Alma: ¡Podés negarlo cuanto quieras, pero sos más humano que yo!
+Alma: ¡Traé una bebida y brindemos por nuestra humanidad!
+
+
+Es momento…
+Tenés que tomar una difícil decisión.
+¿Persona o máquina?
+Decidir por una bebida nunca había sido tan difícil antes…
+Esta mujer saca lo peor… o lo mejor de vos.
+El trago que le sirvas va a sellar qué tipo de relación querés tener con ella.
+¿Celebrar la amistad y la vida, Olvidando lo que sos, lo que siempre fuiste, y lo que podés dejar de ser?
+¿O Confrontar tus sentires y conformarte con la muerte de tu ser entero? Tal vez no de cuerpo, pero si de alma.
+Es en este momento que te das cuenta…
+Que solo te quedan ingredientes para preparar dos bebidas diferentes. 
+Solo podés entregarle una de ellas.
+Todo depende de vos.
+do drink_requested.emit()
+=> END
