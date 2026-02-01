@@ -1,11 +1,11 @@
-[gd_scene load_steps=9 format=3 uid="uid://bq1rfl8tk7uph"]
+[gd_scene load_steps=10 format=3 uid="uid://bq1rfl8tk7uph"]
 
 [ext_resource type="Script" uid="uid://cnxy6s3sfxu7e" path="res://src/scripts/scene_manager/main.gd" id="1_kkvs4"]
 [ext_resource type="Script" uid="uid://do7aowwgc2uad" path="res://src/scripts/scene_manager/level_data.gd" id="2_32aa5"]
 [ext_resource type="PackedScene" uid="uid://kkxrnrwxbat8" path="res://src/scenes/ui/main_menu.tscn" id="2_rr2wm"]
 [ext_resource type="PackedScene" uid="uid://da60th8dtl6w0" path="res://src/scenes/scenes/primer_dia.tscn" id="3_5dlwx"]
-[ext_resource type="AudioStream" uid="uid://ck0fa6e5vuq3t" path="res://_assets/audio/music/main_menu/menu_intro.mp3" id="4_dbro3"]
-[ext_resource type="AudioStream" uid="uid://dj0x4owkqgrub" path="res://_assets/audio/music/main_menu/menu_loop.mp3" id="5_2lg1k"]
+[ext_resource type="PackedScene" uid="uid://ch4sl6mkwhrdl" path="res://src/scenes/scenes/segundo_dia.tscn" id="4_o81g6"]
+[ext_resource type="PackedScene" uid="uid://dsgt4ejvu6ym3" path="res://src/scenes/scenes/tercer_dia.tscn" id="5_dbro3"]
 
 [sub_resource type="Resource" id="Resource_5dlwx"]
 script = ExtResource("2_32aa5")
@@ -14,20 +14,23 @@ level_name = "primer_dia"
 scene = ExtResource("3_5dlwx")
 metadata/_custom_type_script = "uid://do7aowwgc2uad"
 
-[sub_resource type="AudioStreamInteractive" id="AudioStreamInteractive_5lsyw"]
-clip_count = 2
-clip_0/name = &"Intro"
-clip_0/stream = ExtResource("4_dbro3")
-clip_0/auto_advance = 1
-clip_0/next_clip = 1
-clip_1/name = &"Loop"
-clip_1/stream = ExtResource("5_2lg1k")
-clip_1/auto_advance = 0
+[sub_resource type="Resource" id="Resource_dbro3"]
+script = ExtResource("2_32aa5")
+level_id = 2
+level_name = "segundo_dia"
+scene = ExtResource("4_o81g6")
+metadata/_custom_type_script = "uid://do7aowwgc2uad"
+
+[sub_resource type="Resource" id="Resource_2lg1k"]
+script = ExtResource("2_32aa5")
+level_id = 3
+level_name = "tercer_dia"
+scene = ExtResource("5_dbro3")
+metadata/_custom_type_script = "uid://do7aowwgc2uad"
 
 [node name="Main" type="Node"]
 script = ExtResource("1_kkvs4")
-levels_available = Array[ExtResource("2_32aa5")]([SubResource("Resource_5dlwx")])
-main_menu_music = SubResource("AudioStreamInteractive_5lsyw")
+levels_available = Array[ExtResource("2_32aa5")]([SubResource("Resource_5dlwx"), SubResource("Resource_dbro3"), SubResource("Resource_2lg1k")])
 
 [node name="UIMain" type="CanvasLayer" parent="."]
 

@@ -1,6 +1,6 @@
-[gd_scene load_steps=131 format=3 uid="uid://ch4sl6mkwhrdl"]
+[gd_scene load_steps=133 format=3 uid="uid://ch4sl6mkwhrdl"]
 
-[ext_resource type="Script" uid="uid://b8xf5ut5y5ncd" path="res://_assets/art/segundo_dia.gd" id="1_bbrcl"]
+[ext_resource type="Script" uid="uid://b8xf5ut5y5ncd" path="res://src/scripts/scenes/segundo_dia.gd" id="1_bbrcl"]
 [ext_resource type="Texture2D" uid="uid://dlljbchyxxuo6" path="res://_assets/art/background/cafe_prov.png" id="1_suc6l"]
 [ext_resource type="Texture2D" uid="uid://f2hi2rds6647" path="res://_assets/art/npc/Aka_boceto.png" id="2_bbrcl"]
 [ext_resource type="Script" uid="uid://bbgyg0rb3jvpv" path="res://src/scripts/minijuego/coctail.gd" id="2_igmjl"]
@@ -8,7 +8,7 @@
 [ext_resource type="Resource" uid="uid://bmotts6yumgtl" path="res://dialogues/second_day/segundo_dia_2.1_aka_primer_trago_correcto.dialogue" id="3_igmjl"]
 [ext_resource type="PackedScene" uid="uid://cfqt0512ubay6" path="res://src/scenes/scenes/minigame.tscn" id="3_qts07"]
 [ext_resource type="Resource" uid="uid://paur7ikp5jud" path="res://dialogues/second_day/segundo_dia_2.2_aka_primer_trago_incorrecto.dialogue" id="4_q1ase"]
-[ext_resource type="PackedScene" uid="uid://bkuwjh32xvadl" path="res://src/scenes/scenes/boton_ir_a_hacer_trago.tscn" id="4_suc6l"]
+[ext_resource type="PackedScene" path="res://src/scenes/scenes/boton_ir_a_hacer_trago.tscn" id="4_suc6l"]
 [ext_resource type="Resource" uid="uid://dhitxp4q5unye" path="res://dialogues/second_day/segundo_dia_3.1_aka_segundo_trago_correcto.dialogue" id="5_fnbsb"]
 [ext_resource type="PackedScene" uid="uid://dogylvttxndjp" path="res://vn_system/dialogue_system.tscn" id="5_oxp2o"]
 [ext_resource type="Resource" uid="uid://cdmytky3vvh4" path="res://dialogues/second_day/segundo_dia_3.2_aka_segundo_trago_incorrecto.dialogue" id="6_fhict"]
@@ -22,6 +22,7 @@
 [ext_resource type="Script" uid="uid://do7aowwgc2uad" path="res://src/scripts/scene_manager/level_data.gd" id="10_q1ase"]
 [ext_resource type="Texture2D" uid="uid://cnj3fpfi8nggs" path="res://_assets/effects/ezgif-split/frame_005_delay-0.1s.png" id="11_q1ase"]
 [ext_resource type="Texture2D" uid="uid://chopcnntve3wv" path="res://_assets/effects/ezgif-split/frame_006_delay-0.1s.png" id="12_fnbsb"]
+[ext_resource type="Texture2D" uid="uid://bq5qhw0vnmpdt" path="res://_assets/art/background/Esc_Cafe_Día_B.png" id="12_od7mp"]
 [ext_resource type="Texture2D" uid="uid://dxx7wwbvii7k2" path="res://_assets/effects/ezgif-split/frame_007_delay-0.1s.png" id="13_fhict"]
 [ext_resource type="Texture2D" uid="uid://c3jcv0e1fpmim" path="res://_assets/effects/ezgif-split/frame_008_delay-0.1s.png" id="14_1d2ld"]
 [ext_resource type="Texture2D" uid="uid://d7e6r3oxcymt" path="res://_assets/effects/ezgif-split/frame_009_delay-0.1s.png" id="15_db2le"]
@@ -115,10 +116,11 @@
 [ext_resource type="Texture2D" uid="uid://c7mij8qyjuc7c" path="res://_assets/effects/ezgif-split/frame_097_delay-0.1s.png" id="103_8ty25"]
 [ext_resource type="Texture2D" uid="uid://bexh11i53sx6g" path="res://_assets/effects/ezgif-split/frame_098_delay-0.1s.png" id="104_r5nyy"]
 [ext_resource type="Texture2D" uid="uid://qwmxhaesnj8f" path="res://_assets/effects/ezgif-split/frame_099_delay-0.1s.png" id="105_m8n5g"]
-[ext_resource type="AudioStream" uid="uid://c4w4l2hxix617" path="res://_assets/audio/music/level_1/level_1_intro_tema_charla.mp3" id="106_cvqg0"]
-[ext_resource type="AudioStream" uid="uid://diksx88ihrdue" path="res://_assets/audio/music/level_1/level_1_loop_tema_charla.mp3" id="107_p2fur"]
-[ext_resource type="AudioStream" uid="uid://cjfqdcyiatt8m" path="res://_assets/audio/music/level_1/level_1_loop_tema_bebida.mp3" id="108_f3hvq"]
-[ext_resource type="AudioStream" uid="uid://c2l3xvamthqku" path="res://_assets/audio/music/level_1/level_1_loop_tema_exito.mp3" id="109_7f8vr"]
+[ext_resource type="AudioStream" uid="uid://dndsb3rvsl8ta" path="res://_assets/audio/music/level_2/level_2_intro_tema_charla.mp3" id="116_24vnb"]
+[ext_resource type="AudioStream" uid="uid://dnsvalnstyeip" path="res://_assets/audio/music/level_2/level_2_loop_tema_charla.mp3" id="117_od7mp"]
+[ext_resource type="AudioStream" uid="uid://dun36lfbhnuf3" path="res://_assets/audio/music/level_2/level_2_loop_tema_bebida.mp3" id="118_qkw0t"]
+[ext_resource type="AudioStream" uid="uid://2nk74hfvxs83" path="res://_assets/audio/music/level_2/level_2_loop_tema_exito.mp3" id="119_2rl25"]
+[ext_resource type="PackedScene" uid="uid://byoae3175t3tc" path="res://src/scenes/ui/screen_fade.tscn" id="120_24vnb"]
 
 [sub_resource type="Resource" id="Resource_q1ase"]
 script = ExtResource("2_igmjl")
@@ -576,45 +578,50 @@ _data = {
 &"new_animation": SubResource("Animation_mebwv")
 }
 
-[sub_resource type="AudioStreamInteractive" id="AudioStreamInteractive_hspcs"]
+[sub_resource type="AudioStreamInteractive" id="AudioStreamInteractive_qned2"]
 clip_count = 4
-clip_0/name = &"Intro"
-clip_0/stream = ExtResource("106_cvqg0")
+clip_0/name = &"intro"
+clip_0/stream = ExtResource("116_24vnb")
 clip_0/auto_advance = 1
 clip_0/next_clip = 1
 clip_1/name = &"Loop"
-clip_1/stream = ExtResource("107_p2fur")
+clip_1/stream = ExtResource("117_od7mp")
 clip_1/auto_advance = 0
 clip_2/name = &"Servir"
-clip_2/stream = ExtResource("108_f3hvq")
+clip_2/stream = ExtResource("118_qkw0t")
 clip_2/auto_advance = 0
 clip_3/name = &"Leifmotiv"
-clip_3/stream = ExtResource("109_7f8vr")
+clip_3/stream = ExtResource("119_2rl25")
 clip_3/auto_advance = 0
 _transitions = {
 Vector2i(1, 2): {
-"fade_beats": 4.0,
+"fade_beats": 6.0,
 "fade_mode": 3,
 "from_time": 2,
 "to_time": 1
 },
 Vector2i(2, 1): {
-"fade_beats": 4.0,
+"fade_beats": 6.0,
 "fade_mode": 3,
 "from_time": 2,
 "to_time": 0
 },
 Vector2i(2, 3): {
-"fade_beats": 4.0,
+"fade_beats": 6.0,
 "fade_mode": 3,
 "from_time": 2,
 "to_time": 0
+},
+Vector2i(3, 1): {
+"fade_beats": 6.0,
+"fade_mode": 3,
+"from_time": 2,
+"to_time": 1
 }
 }
 
 [node name="SegundoDia" type="Node2D"]
 script = ExtResource("1_bbrcl")
-force_restart = null
 first_correct_drink = SubResource("Resource_q1ase")
 second_correct_drink = SubResource("Resource_igmjl")
 aka_entry_dialogue = ExtResource("2_xpmtg")
@@ -631,6 +638,10 @@ position = Vector2(-3.0000076, -49)
 scale = Vector2(1.0574073, 1.0574073)
 texture = ExtResource("1_suc6l")
 centered = false
+
+[node name="Barra" type="Sprite2D" parent="Fondo"]
+position = Vector2(963.67816, 535.2717)
+texture = ExtResource("12_od7mp")
 
 [node name="NPC" type="Sprite2D" parent="Fondo"]
 position = Vector2(943, 544)
@@ -664,5 +675,7 @@ libraries = {
 speed_scale = 1.5
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
-stream = SubResource("AudioStreamInteractive_hspcs")
+stream = SubResource("AudioStreamInteractive_qned2")
 bus = &"Music"
+
+[node name="ScreenFade" parent="." instance=ExtResource("120_24vnb")]
