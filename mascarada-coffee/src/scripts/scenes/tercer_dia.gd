@@ -83,6 +83,7 @@ func _ready():
 	if (served_drink.coincide_con(confrontation_ending_drink)):
 		playback.switch_to_clip(3)
 		dialogue_system.start_dialogue(alma_confrontation_ending)
+		PuntajeController.aumentar_puntaje()
 	else:
 		playback.switch_to_clip(1)
 		dialogue_system.start_dialogue(alma_oblivion_ending)
