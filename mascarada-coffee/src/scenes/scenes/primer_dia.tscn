@@ -2,7 +2,6 @@
 
 [ext_resource type="Texture2D" uid="uid://dlljbchyxxuo6" path="res://_assets/art/background/cafe_prov.png" id="1_gq1js"]
 [ext_resource type="Script" uid="uid://cdmer3oqcj5ha" path="res://src/scripts/scenes/primer_dia.gd" id="1_hvo4p"]
-[ext_resource type="Texture2D" uid="uid://c7blf6gcu8qyl" path="res://_assets/art/npc/Gotica_Boceto_Sin_Fondo.png" id="2_bjgu6"]
 [ext_resource type="Script" uid="uid://bbgyg0rb3jvpv" path="res://src/scripts/minijuego/coctail.gd" id="2_f6vhy"]
 [ext_resource type="Resource" uid="uid://b72kvwsd6tvxe" path="res://dialogues/first_day/primer_dia_1_alma_entrada.dialogue" id="2_pxoab"]
 [ext_resource type="Resource" uid="uid://cn01illxkltha" path="res://dialogues/first_day/primer_dia_2_inicio_tutorial.dialogue" id="3_ht87q"]
@@ -32,6 +31,7 @@
 [ext_resource type="Texture2D" uid="uid://c3jcv0e1fpmim" path="res://_assets/effects/ezgif-split/frame_008_delay-0.1s.png" id="16_pxoab"]
 [ext_resource type="PackedScene" uid="uid://bkuwjh32xvadl" path="res://src/scenes/scenes/boton_ir_a_hacer_trago.tscn" id="17_61r3g"]
 [ext_resource type="Texture2D" uid="uid://d7e6r3oxcymt" path="res://_assets/effects/ezgif-split/frame_009_delay-0.1s.png" id="17_ht87q"]
+[ext_resource type="SpriteFrames" uid="uid://cokimxox61y0g" path="res://_assets/art/npc/animacion_alma_mascara/animacion_completa.tres" id="17_jj8jh"]
 [ext_resource type="Texture2D" uid="uid://dpiney1bxp5vw" path="res://_assets/effects/ezgif-split/frame_010_delay-0.1s.png" id="18_hspcs"]
 [ext_resource type="Texture2D" uid="uid://bedil2445flhg" path="res://_assets/effects/ezgif-split/frame_011_delay-0.1s.png" id="19_4i07h"]
 [ext_resource type="Texture2D" uid="uid://coranbqpqui0t" path="res://_assets/effects/ezgif-split/frame_012_delay-0.1s.png" id="20_fpyds"]
@@ -609,12 +609,11 @@ wrong_drink_dialogue = ExtResource("8_drsg6")
 final_dialogue = ExtResource("9_61r3g")
 inspectora_dialogue = ExtResource("11_61r3g")
 final_del_dia = ExtResource("12_dlur1")
-force_restart = null
 correct_drink = SubResource("Resource_bff8r")
 level_data = SubResource("Resource_o2mn7")
 
 [node name="Fondo" type="Sprite2D" parent="."]
-position = Vector2(-3.0000076, -49)
+position = Vector2(0, -51)
 scale = Vector2(1.0574073, 1.0574073)
 texture = ExtResource("1_gq1js")
 centered = false
@@ -623,9 +622,12 @@ centered = false
 position = Vector2(963.67804, 535.2717)
 texture = ExtResource("15_dlur1")
 
-[node name="NPC" type="Sprite2D" parent="Fondo"]
-position = Vector2(850, 550)
-texture = ExtResource("2_bjgu6")
+[node name="NPC" type="AnimatedSprite2D" parent="Fondo"]
+position = Vector2(986.37494, 415.1664)
+sprite_frames = ExtResource("17_jj8jh")
+autoplay = "default"
+frame = 5
+frame_progress = 0.029790726
 
 [node name="Minijuego" parent="Fondo" instance=ExtResource("5_dnp22")]
 position = Vector2(1915, -15)
