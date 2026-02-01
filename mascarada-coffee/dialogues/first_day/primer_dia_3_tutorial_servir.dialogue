@@ -5,8 +5,8 @@ Mujer de Media Mascara: Traé eso pacá.
 => END
 Mujer de Media Mascara: Ahora...
 Mujer de Media Mascara: ¿Ves ese encendedor de ahi?
-Mujer de Media Mascara: ...Prendele fuego.
+Mujer de Media Mascara: [speed=0.3][color=orange]...Prendele fuego.[/color][/speed]
 El Automata: ...
-Mujer de Media Mascara: [wave amp=25 freq=5]Jajajaja[/wave]
+Mujer de Media Mascara: Jajajaja
 Mujer de Media Mascara: No te estoy jodiendo.
-Mujer de Media Mascara: Prendele fuego.
+Mujer de Media Mascara: [color=orange][shake rate=5 level=2]Prendele fuego.[/shake][/color]

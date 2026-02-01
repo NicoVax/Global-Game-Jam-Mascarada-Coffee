@@ -1,18 +1,18 @@
 ~ start
-Mujer de Media Mascara: Buenaaas...¡buenos días!
-Mujer de Media Mascara: ...Uf
+Mujer de Media Mascara: [wave amp=20 freq=4]Buenaaas...[/wave]¡buenos días!
+Mujer de Media Mascara: [speed=0.5]...Uf[/speed]
 Mujer de Media Mascara: ¡Este lugar si se puede ver! Como dirían los jóvenes, ya sabés.
-Mujer de Media Mascara: Hmm... o tal vez no.
-Mujer de Media Mascara: ¿Qué edad tenés? Por tus pintas creo que podrías ser hasta abuelo de mi abuelo. Que en paz descanse.
+Mujer de Media Mascara: Hmm[speed=0.5]...[/speed] o tal vez no.
+Mujer de Media Mascara: ¿Qué edad tenés? Por tus pintas creo que podrías ser hasta abuelo de mi abuelo.[speed=0.6] Que en paz descanse.[/speed]
 Mujer de Media Mascara: ...Uy, me re fuí, perdón.
 El Automata: ...
-Mujer de Media Mascara: Escuche que en este novedoso local el bartender te sirve lo que [b]realmente necesitas[/b]
+Mujer de Media Mascara: Escuche que en este novedoso local el bartender te sirve lo que [b][wave amp=20 freq=4]realmente necesitas[/wave][/b]
 Mujer de Media Mascara: Y sin tener que pedírselo, ¡que lujo!
 Mujer de Media Mascara: Dios perdone a una chica a la que le da paja explicar todo lo que quiere.
 Mujer de Media Mascara: Soy un tanto complicada, ¿sabés?
-Mujer de Media Mascara: Por si no se nota con estas fachas.
+Mujer de Media Mascara: Por si no se nota con estas [color=yellow]fachas.[/color]
 El Automata: ...
-Mujer de Media Mascara: Eeeeen fin.
+Mujer de Media Mascara: [speed=0.3]Eeeeen fin. [/speed]
 Mujer de Media Mascara: Supongo que vos sos el bartender...
 ... El Automata asiente con la cabeza, lentamente.
 Mujer de Media Mascara: ¡Copado!
@@ -37,12 +37,12 @@ Mujer de Media Mascara: ¡En tu cara persona que me está mirando con asco desde
 Mujer de Media Mascara: Sí, a vos te estoy hablando.
 Mujer de Media Mascara: ¡Estaré ciega de un ojo pero todavía veoooo!
 Mujer de Media Mascara: Boludo.
-Mujer de Media Mascara: Volviendooo...
+Mujer de Media Mascara: [wave amp=15 freq=5]Volviendooo...[/wave]
 Mujer de Media Mascara: ¿Qué le vas a servir hoy a esta damisela en apuros con la cervical hecha teta?
 Mujer de Media Mascara: …Uf.
-Mujer de Media Mascara: ¿Hace frío acá o soy yo?
+Mujer de Media Mascara: ¿Hace [color=blue]frío[/color] acá o soy yo?
 Mujer de Media Mascara: Parecés un poco perdido, ¿necesitás ayuda?
 Mujer de Media Mascara: Las botellas están detrás tuyo.
-Mujer de Media Mascara: Apretá Click Izquierdo sobre la flecha de abajo para darte vuelta.
+Mujer de Media Mascara: Apretá [color=yellow][wave amp=15 freq=3]Click Izquierdo[/wave][/color] sobre la flecha de abajo para darte vuelta.
 do drink_requested.emit()
 => END
