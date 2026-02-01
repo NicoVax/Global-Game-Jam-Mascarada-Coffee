@@ -1,4 +1,4 @@
-[gd_scene load_steps=139 format=3 uid="uid://dsgt4ejvu6ym3"]
+[gd_scene load_steps=140 format=3 uid="uid://dsgt4ejvu6ym3"]
 
 [ext_resource type="Script" uid="uid://b8lkhkiw4u03k" path="res://src/scripts/scenes/tercer_dia.gd" id="1_4803e"]
 [ext_resource type="Resource" uid="uid://dvodmigp1a5hy" path="res://dialogues/third_day/tercer_dia_1_inspectora_entrada.dialogue" id="2_8tqnp"]
@@ -125,6 +125,7 @@
 [ext_resource type="AudioStream" uid="uid://bxxcbsnmgln57" path="res://_assets/audio/music/level_3/level_3_loop_tema_charla.mp3" id="123_r5f32"]
 [ext_resource type="AudioStream" uid="uid://61fngmrcb0dm" path="res://_assets/audio/music/level_3/level_3_loop_tema_bebida.mp3" id="124_sjdjj"]
 [ext_resource type="AudioStream" uid="uid://snd4bfctaluv" path="res://_assets/audio/music/level_3/level_3_loop_tema_exito.mp3" id="125_y75mn"]
+[ext_resource type="PackedScene" uid="uid://byoae3175t3tc" path="res://src/scenes/ui/screen_fade.tscn" id="126_sjdjj"]
 
 [sub_resource type="Resource" id="Resource_d3dce"]
 script = ExtResource("12_21tmf")
@@ -735,3 +736,5 @@ speed_scale = 1.5
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
 stream = SubResource("AudioStreamInteractive_7gdsb")
 bus = &"Music"
+
+[node name="ScreenFade" parent="." instance=ExtResource("126_sjdjj")]

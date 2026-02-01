@@ -11,7 +11,7 @@ var hold_time := 4.5
 var day_1 : String = "Día 1"
 var day_2 : String = "Día 2"
 var day_3 : String = "Día 3"
-var finish_day : String = "Fin del Día"
+var finish_day : String = "Fin del Juego"
 
 func _ready():
 	background.visible = false
