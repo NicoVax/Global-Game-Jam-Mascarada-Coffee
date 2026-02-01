@@ -33,14 +33,14 @@ func _ready():
 	initialize_scene()
 	audio_stream_player.play()
 	playback = audio_stream_player.get_stream_playback()
-	#dialogue_system.start_dialogue(alma_enter_dialogue)
-	#await switched_to_minigame
-	#dialogue_system.start_dialogue(tutorial_begin_dialogue)
-	#await minigame.cocktail_complete
-	#dialogue_system.start_dialogue(tutorial_serve_dialogue)
-	#await switched_to_bar
-	#dialogue_system.start_dialogue(tutorial_drink_dialogue)
-	#await dialogue_system.dialogue_finished
+	dialogue_system.start_dialogue(alma_enter_dialogue)
+	await switched_to_minigame
+	dialogue_system.start_dialogue(tutorial_begin_dialogue)
+	await minigame.cocktail_complete
+	dialogue_system.start_dialogue(tutorial_serve_dialogue)
+	await switched_to_bar
+	dialogue_system.start_dialogue(tutorial_drink_dialogue)
+	await dialogue_system.dialogue_finished
 	dialogue_system.start_dialogue(alma_continued_dialogue)
 	await switched_to_bar
 	playback.switch_to_clip(2)

@@ -1,156 +1,156 @@
 ~ start
-#Mujer de Media Mascara: Si pensaste que te ibas a librar de mí, estás muy equivocado.
-#Mujer de Media Mascara: Ahora SÍ quiero un trago de verdad.
-#Mujer de Media Mascara: Sorprendeme.
-#
-#~ primeras_preguntas
-#Mujer de Media Mascara: ...
-#- Si es de su agrado, puede contarme qué tal estuvo su día.
-#	set locals.preguntaste_sobre_dia = true
-#	Mujer de Media Mascara: Ahh, medio una mierda. Estuve dos horas esperando a que me atiendan en la guardia, todo para que después me digan “hacé estos ejercicios y ponete un paño caliente”.
-#	Mujer de Media Mascara: Wacho, me hice mal la cervical haciendo ejercicio.
-#	Mujer de Media Mascara: Este mundo está loco.
-#	
-#- ¿Desea contarme más acerca de su maquillaje?
-#	set locals.preguntaste_sobre_maquillaje = true
-#	Mujer de Media Mascara: ¿Nunca viste un maquillaje gótico antes? Me sorprende por la edad que aparentás tener.
-#	Mujer de Media Mascara: Sin ofender, obvio.
-#	Mujer de Media Mascara: Viejos son los trapos, ¿no? 
-#	
-#- Cuénteme sobre su campera.
-#	set locals.preguntaste_sobre_campera = true
-#	Mujer de Media Mascara: Me abriga cuando tengo frío el cuerpo y el alma. Recientemente se ganó el puesto de mi mejor amigo. 
-#	
-#- ¿Es usted fumadora habitual? ¿Hace cuánto fuma?
-#	set locals.preguntaste_sobre_cigarrillo = true
-#	Mujer de Media Mascara: ¿Este chiquito de acá? Bueno…
-#	Mujer de Media Mascara: Me saca la ansiedad y me reconforta.
-#	 
-#- Seguir [if locals.preguntaste_sobre_dia and locals.preguntaste_sobre_maquillaje and locals.preguntaste_sobre_campera and locals.preguntaste_sobre_cigarrillo]
-#	=> despues_de_primeras_preguntas
-#=> primeras_preguntas
-#~ despues_de_primeras_preguntas
-#Mujer de Media Mascara: Es gracioso que te pongas charlatán ahora cuando antes no me querías ni hablar.
-#
-#~ segundas_preguntas
-#Mujer de Media Mascara: Al final no somos tan distintos, ¿no crees?
-#- ¿A qué se refiere?
-#	set locals.preguntaste_a_que_se_refiere = true
-#	Mujer de Media Mascara: Ya sabés…humanos y robots. Suena loco pero al fin y al cabo ambos estamos programados para lo mismo.
-#	Mujer de Media Mascara: Servir a la sociedad.
-#	Mujer de Media Mascara: …
-#	Mujer de Media Mascara: Mentira ajaja.
-#	Mujer de Media Mascara: Me refería a que ambos estamos diseñados para existir, viste. No voy a ponerme filosófica ahora.
-#- Mis receptores de temperatura no son los que eran antes,\n ¿hace frio allá afuera?
-#	set locals.preguntaste_si_hace_frio = true
-#	Mujer de Media Mascara: Un poco, creo.
-#	Mujer de Media Mascara: …¿o no? No.
-#	Mujer de Media Mascara: Ya no me acuerdo.
-#- Cuénteme acerca de ese “mejor amigo” que solía tener.
-#	set locals.preguntaste_sobre_amigo = true
-#	Mujer de Media Mascara: Wao.
-#	Mujer de Media Mascara: ¡Invitame un trago primero!
-#	Mujer de Media Mascara: Ajajaja
-#- El uso reiterado del cigarrillo puede ser nocivo para la salud humana.
-#	set locals.dijiste_cigarrillo_es_malo = true
-#	Mujer de Media Mascara: Ya see. Pero bueno.
-#	Mujer de Media Mascara: Es lo único que me hace sentir mejor.
-#	Mujer de Media Mascara: Eso, y un buen trago.
-#- Seguir [if locals.preguntaste_a_que_se_refiere and locals.preguntaste_si_hace_frio and locals.preguntaste_sobre_amigo and locals.dijiste_cigarrillo_es_malo]
-#	=> despues_de_segundas_preguntas
-#=> segundas_preguntas
-#~ despues_de_segundas_preguntas
-#
-#Mujer de Media Mascara: No te quiero apurar, pero…
-#Mujer de Media Mascara: Tengo un poco de sed.
-#Mujer de Media Mascara: …
-#Mujer de Media Mascara: Esperá, ¿es esta tu táctica?
-#Mujer de Media Mascara: ¿No lees mentes o algo así?
-#Mujer de Media Mascara: …Eso sería muy loco.
-#
-#~ terceras_preguntas
-#Mujer de Media Mascara: ...
-#- Por favor, explíqueme qué significa existir.
-#	set locals.preguntaste_sobre_existir = true
-#	Mujer de Media Mascara: Eso que todos hacemos, transitar esta vida de la forma que sea.
-#	Mujer de Media Mascara: Algunos existen por el disfrute.
-#	Mujer de Media Mascara: Otros, porque no tienen de otra.
-#	Mujer de Media Mascara: Y otros…bueno.
-#	Mujer de Media Mascara: Otros dejan de existir.
-#- Joven, ¿el frío ha invadido su cuerpo?
-#	set locals.preguntaste_si_tiene_frio = true
-#	Mujer de Media Mascara: Estoy bien, tranqui.
-#- Si es de su agrado, puede comentarme cómo estuvo su semana.
-#	set locals.preguntaste_sobre_semana = true
-#	Mujer de Media Mascara: Bueno…
-#	Mujer de Media Mascara: …
-#	Mujer de Media Mascara: Bastante para el tuje.
-#	Mujer de Media Mascara: Pero no importa.
-#	Mujer de Media Mascara: Ya no importa nada.
-#- Seguir [if locals.preguntaste_sobre_existir and locals.preguntaste_si_tiene_frio and locals.preguntaste_sobre_semana]
-#	=> despues_de_terceras_preguntas
-#=> terceras_preguntas
-#~ despues_de_terceras_preguntas
-#Mujer de Media Mascara: Me empieza a parecer un poco gracioso todo esto.
-#Mujer de Media Mascara: Ni mi vieja se preocupa tanto por mí.
-#~ cuartas_preguntas
-#Mujer de Media Mascara: ...
-#- Mi programación no conoce el concepto de existir,\n solo conozco dos funciones\: escuchar lo que quiere el cliente, y servir.
-#	set locals.dijiste_no_existis = true
-#	Mujer de Media Mascara: Todos existimos, hasta vos.
-#	Mujer de Media Mascara: Y todos vamos a dejar de existir algún día.
-#	Mujer de Media Mascara: Todos vamos a sentir el frío abrazo de la muerte.
-#	Mujer de Media Mascara: Algunos hasta lo sentimos en vida.
-#	Mujer de Media Mascara: ¡Ja!
-#- ¿Hay algún humano que se preocupe por su integridad física?
-#	set locals.preguntaste_quien_se_preocupa = true
-#	Mujer de Media Mascara: Tenía a alguien que estaba pendiente de mí antes.
-#	Mujer de Media Mascara: Pero eso ya cambió.
-#- Seguir [if locals.dijiste_no_existis and locals.preguntaste_quien_se_preocupa ]
-#	=> despues_de_cuartas_preguntas
-#=> cuartas_preguntas
-#~ despues_de_cuartas_preguntas
-#
-#~ quintas_preguntas
-#Mujer de Media Mascara: ...
-#- ¿Cómo se siente el frío estando vivo?
-#	set locals.preguntaste_como_se_siente_frio = true
-#	Mujer de Media Mascara: Como una canción de amor sin remitente.
-#	Mujer de Media Mascara: Como una noche oscura sin un compañero tibio al lado tuyo.
-#	Mujer de Media Mascara: Como una persona sin un mejor amigo al cual contarle sus cosas.
-#- ¿Era esa persona especial para usted?
-#	set locals.preguntaste_si_era_especial = true
-#	Mujer de Media Mascara: Muchas veces una persona no es suficiente para llenar el vacío que todos tenemos dentro.
-#	Mujer de Media Mascara: Ese miedo a lo desconocido, esto que llamamos “vida”.
-#	Mujer de Media Mascara: Se puede transitar con cualquier ser al lado tuyo.
-#	Mujer de Media Mascara: Aunque ese ser muchas veces no entienda cómo te sentís, ni lo que decís.
-#	Mujer de Media Mascara: Te hace sentir menos solo.
-#- Seguir [if locals.preguntaste_como_se_siente_frio and locals.preguntaste_si_era_especial]
-#	=> despues_de_quintas_preguntas
-#=> quintas_preguntas
-#~ despues_de_quintas_preguntas
-#
-#Mujer de Media Mascara: Esta conversación se puso muy seria de la nada.
-#Mujer de Media Mascara: Ajajaja
-#
-#~ sextas_preguntas
-#Mujer de Media Mascara: ...
-#- ¿Qué es un “mejor amigo”?
-#	set locals.preguntaste_que_es_amigo = true
-#	Mujer de Media Mascara: Un ser incondicional para uno.
-#	Mujer de Media Mascara: Alguien que nunca te deja solo en una noche fría.
-#	Mujer de Media Mascara: …
-#
-#- ¿Usted también está transitando esta vida sola?
-#	set locals.preguntaste_si_tambien_esta_sola = true
-#	Mujer de Media Mascara: ¿Dijiste “también”?
-#
-#- Seguir [if locals.preguntaste_que_es_amigo and locals.preguntaste_si_tambien_esta_sola]
-#	=> despues_de_sextas_preguntas
-#=> sextas_preguntas
-#~ despues_de_sextas_preguntas
-#
-#El Automata: …
+Mujer de Media Mascara: Si pensaste que te ibas a librar de mí, estás muy equivocado.
+Mujer de Media Mascara: Ahora SÍ quiero un trago de verdad.
+Mujer de Media Mascara: Sorprendeme.
+
+~ primeras_preguntas
+Mujer de Media Mascara: ...
+- Si es de su agrado, puede contarme qué tal estuvo su día.
+	set locals.preguntaste_sobre_dia = true
+	Mujer de Media Mascara: Ahh, medio una mierda. Estuve dos horas esperando a que me atiendan en la guardia, todo para que después me digan “hacé estos ejercicios y ponete un paño caliente”.
+	Mujer de Media Mascara: Wacho, me hice mal la cervical haciendo ejercicio.
+	Mujer de Media Mascara: Este mundo está loco.
+	
+- ¿Desea contarme más acerca de su maquillaje?
+	set locals.preguntaste_sobre_maquillaje = true
+	Mujer de Media Mascara: ¿Nunca viste un maquillaje gótico antes? Me sorprende por la edad que aparentás tener.
+	Mujer de Media Mascara: Sin ofender, obvio.
+	Mujer de Media Mascara: Viejos son los trapos, ¿no? 
+	
+- Cuénteme sobre su campera.
+	set locals.preguntaste_sobre_campera = true
+	Mujer de Media Mascara: Me abriga cuando tengo frío el cuerpo y el alma. Recientemente se ganó el puesto de mi mejor amigo. 
+	
+- ¿Es usted fumadora habitual? ¿Hace cuánto fuma?
+	set locals.preguntaste_sobre_cigarrillo = true
+	Mujer de Media Mascara: ¿Este chiquito de acá? Bueno…
+	Mujer de Media Mascara: Me saca la ansiedad y me reconforta.
+	 
+- Seguir [if locals.preguntaste_sobre_dia and locals.preguntaste_sobre_maquillaje and locals.preguntaste_sobre_campera and locals.preguntaste_sobre_cigarrillo]
+	=> despues_de_primeras_preguntas
+=> primeras_preguntas
+~ despues_de_primeras_preguntas
+Mujer de Media Mascara: Es gracioso que te pongas charlatán ahora cuando antes no me querías ni hablar.
+
+~ segundas_preguntas
+Mujer de Media Mascara: Al final no somos tan distintos, ¿no crees?
+- ¿A qué se refiere?
+	set locals.preguntaste_a_que_se_refiere = true
+	Mujer de Media Mascara: Ya sabés…humanos y robots. Suena loco pero al fin y al cabo ambos estamos programados para lo mismo.
+	Mujer de Media Mascara: Servir a la sociedad.
+	Mujer de Media Mascara: …
+	Mujer de Media Mascara: Mentira ajaja.
+	Mujer de Media Mascara: Me refería a que ambos estamos diseñados para existir, viste. No voy a ponerme filosófica ahora.
+- Mis receptores de temperatura no son los que eran antes,\n ¿hace frio allá afuera?
+	set locals.preguntaste_si_hace_frio = true
+	Mujer de Media Mascara: Un poco, creo.
+	Mujer de Media Mascara: …¿o no? No.
+	Mujer de Media Mascara: Ya no me acuerdo.
+- Cuénteme acerca de ese “mejor amigo” que solía tener.
+	set locals.preguntaste_sobre_amigo = true
+	Mujer de Media Mascara: Wao.
+	Mujer de Media Mascara: ¡Invitame un trago primero!
+	Mujer de Media Mascara: Ajajaja
+- El uso reiterado del cigarrillo puede ser nocivo para la salud humana.
+	set locals.dijiste_cigarrillo_es_malo = true
+	Mujer de Media Mascara: Ya see. Pero bueno.
+	Mujer de Media Mascara: Es lo único que me hace sentir mejor.
+	Mujer de Media Mascara: Eso, y un buen trago.
+- Seguir [if locals.preguntaste_a_que_se_refiere and locals.preguntaste_si_hace_frio and locals.preguntaste_sobre_amigo and locals.dijiste_cigarrillo_es_malo]
+	=> despues_de_segundas_preguntas
+=> segundas_preguntas
+~ despues_de_segundas_preguntas
+
+Mujer de Media Mascara: No te quiero apurar, pero…
+Mujer de Media Mascara: Tengo un poco de sed.
+Mujer de Media Mascara: …
+Mujer de Media Mascara: Esperá, ¿es esta tu táctica?
+Mujer de Media Mascara: ¿No lees mentes o algo así?
+Mujer de Media Mascara: …Eso sería muy loco.
+
+~ terceras_preguntas
+Mujer de Media Mascara: ...
+- Por favor, explíqueme qué significa existir.
+	set locals.preguntaste_sobre_existir = true
+	Mujer de Media Mascara: Eso que todos hacemos, transitar esta vida de la forma que sea.
+	Mujer de Media Mascara: Algunos existen por el disfrute.
+	Mujer de Media Mascara: Otros, porque no tienen de otra.
+	Mujer de Media Mascara: Y otros…bueno.
+	Mujer de Media Mascara: Otros dejan de existir.
+- Joven, ¿el frío ha invadido su cuerpo?
+	set locals.preguntaste_si_tiene_frio = true
+	Mujer de Media Mascara: Estoy bien, tranqui.
+- Si es de su agrado, puede comentarme cómo estuvo su semana.
+	set locals.preguntaste_sobre_semana = true
+	Mujer de Media Mascara: Bueno…
+	Mujer de Media Mascara: …
+	Mujer de Media Mascara: Bastante para el tuje.
+	Mujer de Media Mascara: Pero no importa.
+	Mujer de Media Mascara: Ya no importa nada.
+- Seguir [if locals.preguntaste_sobre_existir and locals.preguntaste_si_tiene_frio and locals.preguntaste_sobre_semana]
+	=> despues_de_terceras_preguntas
+=> terceras_preguntas
+~ despues_de_terceras_preguntas
+Mujer de Media Mascara: Me empieza a parecer un poco gracioso todo esto.
+Mujer de Media Mascara: Ni mi vieja se preocupa tanto por mí.
+~ cuartas_preguntas
+Mujer de Media Mascara: ...
+- Mi programación no conoce el concepto de existir,\n solo conozco dos funciones\: escuchar lo que quiere el cliente, y servir.
+	set locals.dijiste_no_existis = true
+	Mujer de Media Mascara: Todos existimos, hasta vos.
+	Mujer de Media Mascara: Y todos vamos a dejar de existir algún día.
+	Mujer de Media Mascara: Todos vamos a sentir el frío abrazo de la muerte.
+	Mujer de Media Mascara: Algunos hasta lo sentimos en vida.
+	Mujer de Media Mascara: ¡Ja!
+- ¿Hay algún humano que se preocupe por su integridad física?
+	set locals.preguntaste_quien_se_preocupa = true
+	Mujer de Media Mascara: Tenía a alguien que estaba pendiente de mí antes.
+	Mujer de Media Mascara: Pero eso ya cambió.
+- Seguir [if locals.dijiste_no_existis and locals.preguntaste_quien_se_preocupa ]
+	=> despues_de_cuartas_preguntas
+=> cuartas_preguntas
+~ despues_de_cuartas_preguntas
+
+~ quintas_preguntas
+Mujer de Media Mascara: ...
+- ¿Cómo se siente el frío estando vivo?
+	set locals.preguntaste_como_se_siente_frio = true
+	Mujer de Media Mascara: Como una canción de amor sin remitente.
+	Mujer de Media Mascara: Como una noche oscura sin un compañero tibio al lado tuyo.
+	Mujer de Media Mascara: Como una persona sin un mejor amigo al cual contarle sus cosas.
+- ¿Era esa persona especial para usted?
+	set locals.preguntaste_si_era_especial = true
+	Mujer de Media Mascara: Muchas veces una persona no es suficiente para llenar el vacío que todos tenemos dentro.
+	Mujer de Media Mascara: Ese miedo a lo desconocido, esto que llamamos “vida”.
+	Mujer de Media Mascara: Se puede transitar con cualquier ser al lado tuyo.
+	Mujer de Media Mascara: Aunque ese ser muchas veces no entienda cómo te sentís, ni lo que decís.
+	Mujer de Media Mascara: Te hace sentir menos solo.
+- Seguir [if locals.preguntaste_como_se_siente_frio and locals.preguntaste_si_era_especial]
+	=> despues_de_quintas_preguntas
+=> quintas_preguntas
+~ despues_de_quintas_preguntas
+
+Mujer de Media Mascara: Esta conversación se puso muy seria de la nada.
+Mujer de Media Mascara: Ajajaja
+
+~ sextas_preguntas
+Mujer de Media Mascara: ...
+- ¿Qué es un “mejor amigo”?
+	set locals.preguntaste_que_es_amigo = true
+	Mujer de Media Mascara: Un ser incondicional para uno.
+	Mujer de Media Mascara: Alguien que nunca te deja solo en una noche fría.
+	Mujer de Media Mascara: …
+
+- ¿Usted también está transitando esta vida sola?
+	set locals.preguntaste_si_tambien_esta_sola = true
+	Mujer de Media Mascara: ¿Dijiste “también”?
+
+- Seguir [if locals.preguntaste_que_es_amigo and locals.preguntaste_si_tambien_esta_sola]
+	=> despues_de_sextas_preguntas
+=> sextas_preguntas
+~ despues_de_sextas_preguntas
+
+El Automata: …
 
 Mujer de Media Mascara: Bueno, creo que ya hablamos suficiente.
 Mujer de Media Mascara: ¿Qué vas a servirme?
