@@ -42,10 +42,10 @@ func _ready():
 	_bar_de_noche()
 	audio_stream_player.play()
 	playback = audio_stream_player.get_stream_playback()
-	dialogue_system.start_dialogue(aka_entry_dialogue)
-	await dialogue_system.dialogue_finished
 	var tween = get_tree().create_tween()
 	await tween.tween_property(aka, "modulate", Color.WHITE, 1).finished
+	dialogue_system.start_dialogue(aka_entry_dialogue)
+	await dialogue_system.dialogue_finished
 	dialogue_system.start_dialogue(aka_entry_dialogue_continued)
 	await switched_to_bar
 	if (served_drink.coincide_con(first_correct_drink)):
