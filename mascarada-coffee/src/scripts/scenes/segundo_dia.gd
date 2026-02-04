@@ -25,6 +25,7 @@ var playback: AudioStreamPlaybackInteractive
 @export var second_correct_drink: Trago
 @export var aka_entry_dialogue: DialogueResource
 @export var aka_entry_dialogue_continued: DialogueResource
+@export var aka_bebiendo : DialogueResource
 @export var aka_first_drink_correct_dialogue: DialogueResource
 @export var aka_first_drink_wrong_dialogue: DialogueResource
 @export var aka_second_drink_correct_dialogue: DialogueResource
@@ -48,6 +49,9 @@ func _ready():
 	await dialogue_system.dialogue_finished
 	dialogue_system.start_dialogue(aka_entry_dialogue_continued)
 	await switched_to_bar
+	playback.switch_to_clip(2)
+	dialogue_system.start_dialogue(aka_bebiendo)
+	await dialogue_system.dialogue_finished
 	if (served_drink.coincide_con(first_correct_drink)):
 		playback.switch_to_clip(3)
 		dialogue_system.start_dialogue(aka_first_drink_correct_dialogue)
@@ -56,6 +60,9 @@ func _ready():
 		playback.switch_to_clip(1)
 		dialogue_system.start_dialogue(aka_first_drink_wrong_dialogue)
 	await switched_to_bar
+	playback.switch_to_clip(2)
+	dialogue_system.start_dialogue(aka_bebiendo)
+	await dialogue_system.dialogue_finished
 	if (served_drink.coincide_con(second_correct_drink)):
 		playback.switch_to_clip(3)
 		PuntajeController.aumentar_puntaje()

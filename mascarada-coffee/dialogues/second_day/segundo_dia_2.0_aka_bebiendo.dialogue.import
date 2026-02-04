@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://c48hbxqijtrqv"
+path="res://.godot/imported/segundo_dia_2.0_aka_bebiendo.dialogue-cbbd7c508b8f6359a8b4f93b33130ba3.tres"
+
+[deps]
+
+source_file="res://dialogues/second_day/segundo_dia_2.0_aka_bebiendo.dialogue"
+dest_files=["res://.godot/imported/segundo_dia_2.0_aka_bebiendo.dialogue-cbbd7c508b8f6359a8b4f93b33130ba3.tres"]
+
+[params]
+
+defaults=true
