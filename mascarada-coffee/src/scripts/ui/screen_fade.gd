@@ -18,8 +18,9 @@ func _ready():
 	label.modulate.a = 0
 
 func play_day_transition(day_text: String):
-	var sonido = preload("res://_assets/audio/sfx/inicio_dia_1.mp3")
-	AudioController.play_sfx(sonido,"SFX")
+	if day_text != "Fin del Juego":
+		var sonido = preload("res://_assets/audio/sfx/inicio_dia_1.mp3")
+		AudioController.play_sfx(sonido,"SFX")
 	label.text = day_text
 	background.visible = true
 	label.modulate.a = 0

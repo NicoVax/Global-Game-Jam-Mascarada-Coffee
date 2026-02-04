@@ -71,9 +71,6 @@ grow_vertical = 2
 texture = ExtResource("3_s2t38")
 metadata/_edit_use_anchors_ = true
 
-[node name="CanvasModulate" type="CanvasModulate" parent="Background"]
-color = Color(0.07284262, 0.072842635, 0.072842605, 1)
-
 [node name="Main" type="CanvasLayer" parent="."]
 
 [node name="MarginContainer" type="MarginContainer" parent="Main"]
@@ -98,8 +95,11 @@ theme_override_constants/separation = 64
 [node name="TextureRect" type="TextureRect" parent="Main/MarginContainer/VBoxContainer/HBoxContainer"]
 custom_minimum_size = Vector2(200, 200)
 layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
 texture = ExtResource("4_s2t38")
-expand_mode = 3
+expand_mode = 2
+stretch_mode = 4
 
 [node name="Titulo" type="Label" parent="Main/MarginContainer/VBoxContainer/HBoxContainer"]
 layout_mode = 2

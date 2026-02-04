@@ -14,7 +14,7 @@ A-Ka: Hay algo en esta bebida que supo entender bien qué necesito para cumplir 
 		A-Ka: Heh, al parecer te programaron lo suficientemente bien como para verme como un monedero más. Esperaba algo más supongo.
 - "Me gustaria retomar su obsesión con el olvido, como soy un automata, me gusta comprender algunos aspectos del ser humano ¿alguna otra vez ya olvido algo en su vida?"
 	set locals.preguntaste_sobre_olvido = true
-	A-Ka: He olvidao muchas cosas chatarrita… la mayoria me gustaria no haberlas olvidado, solo tengo estas heridas y esta máscara atada a mi cara por el [i][b]resto de mi vida[/i][/b].
+	A-Ka: He olvidao muchas cosas chatarrita… la mayoria me gustaria no haberlas olvidado, solo tengo estas heridas y esta máscara atada a mi cara por el [b][i]resto de mi vida[/i][/b].
 - "Sus manos... ¿No quiere que le trate sus heridas?"
 	set locals.ofreciste_tratar_sus_manos = true
 	A-Ka: No, dejalas como están. Es lo unico que no me gustaria olvidar de mi. Existen por algo… Existen para acompañarme.
