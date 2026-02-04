@@ -1,9 +1,10 @@
-[gd_scene load_steps=141 format=3 uid="uid://dsgt4ejvu6ym3"]
+[gd_scene load_steps=142 format=3 uid="uid://dsgt4ejvu6ym3"]
 
 [ext_resource type="Script" uid="uid://b8lkhkiw4u03k" path="res://src/scripts/scenes/tercer_dia.gd" id="1_4803e"]
 [ext_resource type="Resource" uid="uid://dvodmigp1a5hy" path="res://dialogues/third_day/tercer_dia_1_inspectora_entrada.dialogue" id="2_8tqnp"]
 [ext_resource type="Resource" uid="uid://dmoj7cu700hj0" path="res://dialogues/third_day/tercer_dia_2_alma_entrada.dialogue" id="3_7gdsb"]
 [ext_resource type="Resource" uid="uid://dsak13v3slx5k" path="res://dialogues/third_day/tercer_dia_3_alma_primer_trago.dialogue" id="4_d3dce"]
+[ext_resource type="Resource" uid="uid://s8qj7girtrma" path="res://dialogues/third_day/tercer_dia_6.0_alma_bebiendo.dialogue" id="4_y75mn"]
 [ext_resource type="Resource" uid="uid://gk41ivw41pjw" path="res://dialogues/third_day/tercer_dia_4_inspectora_interrupcion.dialogue" id="5_r5f32"]
 [ext_resource type="Texture2D" uid="uid://bhvuy5ci0juk5" path="res://_assets/art/npc/inspectora.png" id="6_b2tq7"]
 [ext_resource type="Resource" uid="uid://dbilxxayd5p6t" path="res://dialogues/third_day/tercer_dia_5_alma_continuado.dialogue" id="6_sjdjj"]
@@ -648,11 +649,23 @@ clip_3/name = &"Leifmotiv"
 clip_3/stream = ExtResource("125_y75mn")
 clip_3/auto_advance = 0
 _transitions = {
+Vector2i(1, 1): {
+"fade_beats": 4.0,
+"fade_mode": 4,
+"from_time": 0,
+"to_time": 0
+},
 Vector2i(1, 2): {
 "fade_beats": 4.0,
 "fade_mode": 3,
 "from_time": 2,
 "to_time": 1
+},
+Vector2i(1, 3): {
+"fade_beats": 4.0,
+"fade_mode": 3,
+"from_time": 2,
+"to_time": 0
 },
 Vector2i(2, 1): {
 "fade_beats": 4.0,
@@ -671,6 +684,18 @@ Vector2i(3, 1): {
 "fade_mode": 3,
 "from_time": 2,
 "to_time": 1
+},
+Vector2i(3, 2): {
+"fade_beats": 4.0,
+"fade_mode": 3,
+"from_time": 2,
+"to_time": 1
+},
+Vector2i(3, 3): {
+"fade_beats": 4.0,
+"fade_mode": 4,
+"from_time": 0,
+"to_time": 0
 }
 }
 
@@ -679,6 +704,7 @@ script = ExtResource("1_4803e")
 amalia_enter_dialogue = ExtResource("2_8tqnp")
 alma_enter_dialogue = ExtResource("3_7gdsb")
 alma_first_drink_dialogue = ExtResource("4_d3dce")
+alma_bebiendo = ExtResource("4_y75mn")
 amalia_interruption_dialogue = ExtResource("5_r5f32")
 alma_continued_dialogue = ExtResource("6_sjdjj")
 alma_confrontation_ending = ExtResource("7_y75mn")

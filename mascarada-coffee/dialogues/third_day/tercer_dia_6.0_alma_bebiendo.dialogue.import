@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://s8qj7girtrma"
+path="res://.godot/imported/tercer_dia_6.0_alma_bebiendo.dialogue-50babc3730c81e6a3164a444ce2d8982.tres"
+
+[deps]
+
+source_file="res://dialogues/third_day/tercer_dia_6.0_alma_bebiendo.dialogue"
+dest_files=["res://.godot/imported/tercer_dia_6.0_alma_bebiendo.dialogue-50babc3730c81e6a3164a444ce2d8982.tres"]
+
+[params]
+
+defaults=true

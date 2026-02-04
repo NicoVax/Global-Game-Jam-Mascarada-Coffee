@@ -9,6 +9,7 @@ const SFX_UI_ENTER := preload("res://_assets/audio/sfx/UI/UI_Boton_Confirmar.mp3
 @export var amalia_enter_dialogue: DialogueResource
 @export var alma_enter_dialogue: DialogueResource
 @export var alma_first_drink_dialogue: DialogueResource
+@export var alma_bebiendo : DialogueResource
 @export var amalia_interruption_dialogue: DialogueResource
 @export var alma_continued_dialogue: DialogueResource
 @export var alma_confrontation_ending: DialogueResource
@@ -82,8 +83,8 @@ func _ready():
 	_bar_de_noche()
 	await switched_to_bar
 	playback.switch_to_clip(2)
-	#agregar dialogo de probando bebida
-	#await dialogue_system.dialogue_finished
+	dialogue_system.start_dialogue(alma_bebiendo)
+	await dialogue_system.dialogue_finished
 	if (served_drink.coincide_con(confrontation_ending_drink)):
 		playback.switch_to_clip(1)
 		dialogue_system.start_dialogue(alma_confrontation_ending)
