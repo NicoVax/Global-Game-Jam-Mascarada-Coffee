@@ -2,9 +2,11 @@ extends Node2D
 
 @onready var ingredients: Node2D = $Ingredients
 @onready var drink_station: Node = $Drink_station
-@export var ingredientes_disponibles: Array[IngredientesDB.Ingredientes] = []
+@export var ingredientes_base: Array[IngredientesDB.Ingredientes] = []
 @onready var fondo: Sprite2D = $Fondo
 
+var ingredientes_usados: Array[IngredientesDB.Ingredientes] = []
+var ingredientes_actuales: Array[IngredientesDB.Ingredientes] = []
 var actual_coctail: Trago
 var modo_un_solo_uso: bool = false
 
@@ -15,8 +17,8 @@ signal served_coctail(trago: Trago)
 signal ingredient_selected
 signal cocktail_complete
 
-#var ingredientes_disponibles2:Array[IngredientesDB.Ingredientes] = []
-#var ingredientes_disponibles:Array[IngredientesDB.Ingredientes] = [IngredientesDB.Ingredientes.FERNET,IngredientesDB.Ingredientes.WHISKY,
+#var ingredientes_base2:Array[IngredientesDB.Ingredientes] = []
+#var ingredientes_base:Array[IngredientesDB.Ingredientes] = [IngredientesDB.Ingredientes.FERNET,IngredientesDB.Ingredientes.WHISKY,
 #IngredientesDB.Ingredientes.GASEOSA,IngredientesDB.Ingredientes.JUGO,IngredientesDB.Ingredientes.RON,
 #IngredientesDB.Ingredientes.HIELO,IngredientesDB.Ingredientes.NIEVE]
 
@@ -31,10 +33,10 @@ func _init_new_coctail() -> void:
 	actual_coctail = Trago.new()
 	clean_ui()
 	
-	if ingredientes_disponibles.is_empty():
+	if ingredientes_base.is_empty():
 		habilitar_ingredientes_iniciales()
 	else:
-		_aplicar_filtro_ingredientes()
+		_resetear_intento()
 		
 	deshabilitar_boton_entregar()
 	
@@ -49,12 +51,13 @@ func _on_ingrediente_seleccionado(id: IngredientesDB.Ingredientes) -> void:
 	if not actual_coctail.add_ingrediente(id):
 		return
 	
-	if actual_coctail.get_cantidad() == 1 && !modo_un_solo_uso && ingredientes_disponibles.is_empty():
+	if actual_coctail.get_cantidad() == 1 && !modo_un_solo_uso && ingredientes_base.is_empty():
 		habilitar_ingredientes()
 	
 	if modo_un_solo_uso:
 		ingredients.bloquear_ingrediente(id)
-		ingredientes_disponibles.erase(id)
+		ingredientes_actuales.erase(id)
+		ingredientes_usados.append(id)
 		
 		
 	
@@ -73,12 +76,7 @@ func _on_trago_completo() -> void:
 func limpiar_trago() -> void:
 	actual_coctail.reset()
 	clean_ui()
-	
-	if ingredientes_disponibles.is_empty():
-		habilitar_ingredientes_iniciales()
-	else:
-		inicializar_con_ingredientes(ingredientes_disponibles)
-		
+	_resetear_intento()
 	deshabilitar_boton_entregar()
 
 func entregar_trago() -> void:
@@ -87,6 +85,7 @@ func entregar_trago() -> void:
 		return
 	
 	print("Entregando trago: ", actual_coctail)
+	ingredientes_base = ingredientes_actuales.duplicate()
 	emit_signal("served_coctail", actual_coctail)
 
 #endregion
@@ -106,12 +105,22 @@ func bloquear_ingredientes() -> void:
 
 ## Inicializa el minijuego con una lista específica de ingredientes
 func inicializar_con_ingredientes(ingredientes: Array[IngredientesDB.Ingredientes] = []) -> void:
-	ingredientes_disponibles = ingredientes
-	_aplicar_filtro_ingredientes()
+	ingredientes_base = ingredientes.duplicate()
+	_resetear_intento()
+
+func _resetear_intento() -> void:
+	ingredientes_actuales = ingredientes_base.duplicate()
+	ingredientes_usados.clear()
+	_aplicar_filtro_ingredientes_desde_actuales()
+
+func _aplicar_filtro_ingredientes_desde_actuales() -> void:
+	ingredients.bloquear_todos()
+	for ingrediente_id in ingredientes_actuales:
+		ingredients.habilitar_ingrediente(ingrediente_id)
 
 ## Bloquea todos los ingredientes excepto los de la lista disponible
 func _aplicar_filtro_ingredientes() -> void:
-	if ingredientes_disponibles.is_empty():
+	if ingredientes_base.is_empty():
 		# Si no hay filtro, habilitar todos
 		ingredients.habilitar_todos()
 		return
@@ -120,7 +129,7 @@ func _aplicar_filtro_ingredientes() -> void:
 	ingredients.bloquear_todos()
 	
 	# Habilitar solo los disponibles
-	for ingrediente_id in ingredientes_disponibles:
+	for ingrediente_id in ingredientes_base:
 		ingredients.habilitar_ingrediente(ingrediente_id)
 
 func cambiar_a_un_solo_uso() -> void:
