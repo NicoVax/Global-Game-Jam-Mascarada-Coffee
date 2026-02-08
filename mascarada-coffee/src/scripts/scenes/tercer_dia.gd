@@ -78,6 +78,7 @@ func _ready():
 	animation_player.play_backwards("amalia_interruption")
 	await get_tree().create_timer(1).timeout
 	dialogue_system.start_dialogue(alma_continued_dialogue)
+	await dialogue_system.dialogue_finished
 	minigame.cambiar_a_un_solo_uso()
 	minigame.inicializar_con_ingredientes(ingredientes_disponibles)
 	await switched_to_minigame
@@ -97,6 +98,7 @@ func _ready():
 		alma.play("alma_no_mask")
 		dialogue_system.start_dialogue(alma_oblivion_ending)
 	await dialogue_system.dialogue_finished
+	alma.hide()
 	animation_player.play("alma_exit")
 	await animation_player.animation_finished
 	animation_player.play_backwards("amalia_exit")

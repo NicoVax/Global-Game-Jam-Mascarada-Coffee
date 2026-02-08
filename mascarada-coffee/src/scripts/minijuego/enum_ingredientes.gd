@@ -70,7 +70,7 @@ func _inicializar_ingredientes() -> void:
 	_registrar(Ingredientes.NAFTA, "Nafta", Categoria.MISCELANEO)
 	_registrar(Ingredientes.FRASCO_POLVO, "Frasco de polvo", Categoria.MISCELANEO)
 	_registrar(Ingredientes.NIEVE, "Nieve", Categoria.MISCELANEO)
-	_registrar(Ingredientes.ORBE_OLVIDO, "Orde de olvido", Categoria.MISCELANEO)
+	_registrar(Ingredientes.ORBE_OLVIDO, "Orbe de olvido", Categoria.MISCELANEO)
 	
 
 
