@@ -77,6 +77,7 @@ func limpiar_trago() -> void:
 	actual_coctail.reset()
 	clean_ui()
 	_resetear_intento()
+	habilitar_ingredientes()
 	deshabilitar_boton_entregar()
 
 func entregar_trago() -> void:
