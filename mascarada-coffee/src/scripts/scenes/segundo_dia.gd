@@ -3,8 +3,7 @@ extends Level
 const SFX_UI_HOVER := preload("res://_assets/audio/sfx/UI/UI_Boton_Neutro.mp3")
 const SFX_UI_ENTER := preload("res://_assets/audio/sfx/UI/UI_Boton_Confirmar.mp3")
 
-
-@onready var aka = $"Fondo/A-Ka"
+@onready var aka: AnimatedSprite2D = $"Fondo/A-ka"
 @onready var inspectora = $Fondo/Inspectora
 @onready var dialogue_system = $VN_System
 @onready var minigame = $Fondo/Minijuego
@@ -47,6 +46,7 @@ func _ready():
 	await tween.tween_property(aka, "modulate", Color.WHITE, 1).finished
 	dialogue_system.start_dialogue(aka_entry_dialogue)
 	await dialogue_system.dialogue_finished
+	aka.play("aka_grateful")
 	dialogue_system.start_dialogue(aka_entry_dialogue_continued)
 	await switched_to_bar
 	playback.switch_to_clip(2)
@@ -54,10 +54,12 @@ func _ready():
 	await dialogue_system.dialogue_finished
 	if (served_drink.coincide_con(first_correct_drink)):
 		playback.switch_to_clip(3)
+		aka.play("aka_broken_mask_1")
 		dialogue_system.start_dialogue(aka_first_drink_correct_dialogue)
 		PuntajeController.aumentar_puntaje()
 	else:
 		playback.switch_to_clip(1)
+		aka.play("aka_angry")
 		dialogue_system.start_dialogue(aka_first_drink_wrong_dialogue)
 	await switched_to_bar
 	playback.switch_to_clip(2)
@@ -65,10 +67,12 @@ func _ready():
 	await dialogue_system.dialogue_finished
 	if (served_drink.coincide_con(second_correct_drink)):
 		playback.switch_to_clip(3)
+		aka.play("aka_broken_mask_2")
 		PuntajeController.aumentar_puntaje()
 		dialogue_system.start_dialogue(aka_second_drink_correct_dialogue)
 	else:
 		playback.switch_to_clip(1)
+		aka.play("aka_angry")
 		dialogue_system.start_dialogue(aka_second_drink_wrong_dialogue)
 	await dialogue_system.dialogue_finished
 	tween = get_tree().create_tween()

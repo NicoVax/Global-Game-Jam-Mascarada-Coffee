@@ -50,6 +50,6 @@ animations = [{
 }]
 
 [node name="Aka" type="AnimatedSprite2D"]
-scale = Vector2(0.75, 0.75)
+scale = Vector2(0.8, 0.8)
 sprite_frames = SubResource("SpriteFrames_r2b1v")
 animation = &"aka_angry"

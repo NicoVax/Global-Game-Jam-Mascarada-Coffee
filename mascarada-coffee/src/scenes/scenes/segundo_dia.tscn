@@ -1,4 +1,4 @@
-[gd_scene load_steps=137 format=3 uid="uid://ch4sl6mkwhrdl"]
+[gd_scene load_steps=136 format=3 uid="uid://ch4sl6mkwhrdl"]
 
 [ext_resource type="Script" uid="uid://b8xf5ut5y5ncd" path="res://src/scripts/scenes/segundo_dia.gd" id="1_bbrcl"]
 [ext_resource type="Texture2D" uid="uid://dlljbchyxxuo6" path="res://_assets/art/background/cafe_prov.png" id="1_suc6l"]
@@ -24,13 +24,12 @@
 [ext_resource type="Texture2D" uid="uid://cnj3fpfi8nggs" path="res://_assets/effects/ezgif-split/frame_005_delay-0.1s.png" id="11_q1ase"]
 [ext_resource type="Texture2D" uid="uid://chopcnntve3wv" path="res://_assets/effects/ezgif-split/frame_006_delay-0.1s.png" id="12_fnbsb"]
 [ext_resource type="Texture2D" uid="uid://bq5qhw0vnmpdt" path="res://_assets/art/background/Esc_Cafe_Día_B.png" id="12_od7mp"]
-[ext_resource type="Texture2D" uid="uid://db4rjg5y6unhs" path="res://_assets/art/npc/Fragmento guitarra cuerpo.png" id="13_2rl25"]
 [ext_resource type="Texture2D" uid="uid://dxx7wwbvii7k2" path="res://_assets/effects/ezgif-split/frame_007_delay-0.1s.png" id="13_fhict"]
 [ext_resource type="Texture2D" uid="uid://bhvuy5ci0juk5" path="res://_assets/art/npc/inspectora.png" id="13_qned2"]
 [ext_resource type="Texture2D" uid="uid://c3jcv0e1fpmim" path="res://_assets/effects/ezgif-split/frame_008_delay-0.1s.png" id="14_1d2ld"]
-[ext_resource type="Texture2D" uid="uid://cst0jqhpx30e1" path="res://_assets/art/npc/Cuerpo.png" id="14_qkw0t"]
 [ext_resource type="Texture2D" uid="uid://d7e6r3oxcymt" path="res://_assets/effects/ezgif-split/frame_009_delay-0.1s.png" id="15_db2le"]
 [ext_resource type="Texture2D" uid="uid://dpiney1bxp5vw" path="res://_assets/effects/ezgif-split/frame_010_delay-0.1s.png" id="16_mwevo"]
+[ext_resource type="PackedScene" uid="uid://cpho64vet66fl" path="res://src/scenes/npc/aka.tscn" id="16_qned2"]
 [ext_resource type="Texture2D" uid="uid://bedil2445flhg" path="res://_assets/effects/ezgif-split/frame_011_delay-0.1s.png" id="17_e4igi"]
 [ext_resource type="Texture2D" uid="uid://coranbqpqui0t" path="res://_assets/effects/ezgif-split/frame_012_delay-0.1s.png" id="18_a5y2x"]
 [ext_resource type="Texture2D" uid="uid://cbni7tvqwckeb" path="res://_assets/effects/ezgif-split/frame_013_delay-0.1s.png" id="19_3olu1"]
@@ -652,27 +651,17 @@ texture = ExtResource("13_qned2")
 region_enabled = true
 region_rect = Rect2(627, 278, 1061, 1036)
 
+[node name="A-ka" parent="Fondo" instance=ExtResource("16_qned2")]
+z_index = 2
+position = Vector2(960, 506)
+scale = Vector2(0.8000001, 0.8000001)
+animation = &"aka_default"
+autoplay = "aka_default"
+
 [node name="Barra" type="Sprite2D" parent="Fondo"]
 z_index = 1
 position = Vector2(963.67816, 535.2717)
 texture = ExtResource("12_od7mp")
-
-[node name="A-Ka" type="Sprite2D" parent="Fondo"]
-modulate = Color(1, 1, 1, 0)
-z_index = 1
-position = Vector2(920.1753, 626.0597)
-scale = Vector2(0.79118806, 0.7911882)
-texture = ExtResource("14_qkw0t")
-region_enabled = true
-region_rect = Rect2(783, 392, 891, 891)
-
-[node name="Guitarra" type="Sprite2D" parent="Fondo/A-Ka"]
-z_index = -1
-position = Vector2(-387.27814, 303.60687)
-scale = Vector2(1.0000001, 1.0000001)
-texture = ExtResource("13_2rl25")
-region_enabled = true
-region_rect = Rect2(669, 970, 338, 390)
 
 [node name="Minijuego" parent="Fondo" instance=ExtResource("3_qts07")]
 position = Vector2(1915, -15)

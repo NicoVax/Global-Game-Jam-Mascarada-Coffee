@@ -32,8 +32,8 @@
 [ext_resource type="Texture2D" uid="uid://c3jcv0e1fpmim" path="res://_assets/effects/ezgif-split/frame_008_delay-0.1s.png" id="16_pxoab"]
 [ext_resource type="PackedScene" uid="uid://bkuwjh32xvadl" path="res://src/scenes/scenes/boton_ir_a_hacer_trago.tscn" id="17_61r3g"]
 [ext_resource type="Texture2D" uid="uid://d7e6r3oxcymt" path="res://_assets/effects/ezgif-split/frame_009_delay-0.1s.png" id="17_ht87q"]
-[ext_resource type="SpriteFrames" uid="uid://cokimxox61y0g" path="res://_assets/art/npc/alma/animacion_alma_mascara/animacion_completa.tres" id="17_jj8jh"]
 [ext_resource type="Texture2D" uid="uid://dpiney1bxp5vw" path="res://_assets/effects/ezgif-split/frame_010_delay-0.1s.png" id="18_hspcs"]
+[ext_resource type="PackedScene" uid="uid://degxgxqixwphv" path="res://src/scenes/npc/alma_animada.tscn" id="18_np31q"]
 [ext_resource type="Texture2D" uid="uid://bedil2445flhg" path="res://_assets/effects/ezgif-split/frame_011_delay-0.1s.png" id="19_4i07h"]
 [ext_resource type="Texture2D" uid="uid://coranbqpqui0t" path="res://_assets/effects/ezgif-split/frame_012_delay-0.1s.png" id="20_fpyds"]
 [ext_resource type="Texture2D" uid="uid://cbni7tvqwckeb" path="res://_assets/effects/ezgif-split/frame_013_delay-0.1s.png" id="21_rnijl"]
@@ -630,11 +630,9 @@ region_rect = Rect2(627, 278, 1061, 1036)
 position = Vector2(963.67804, 535.2717)
 texture = ExtResource("15_dlur1")
 
-[node name="Alma" type="AnimatedSprite2D" parent="Fondo"]
-position = Vector2(962.7322, 516.35736)
-scale = Vector2(0.7596323, 0.75963235)
-sprite_frames = ExtResource("17_jj8jh")
-autoplay = "default"
+[node name="Alma" parent="Fondo" instance=ExtResource("18_np31q")]
+position = Vector2(962, 516)
+animation = &"alma_default"
 
 [node name="Minijuego" parent="Fondo" instance=ExtResource("5_dnp22")]
 position = Vector2(1915, -15)

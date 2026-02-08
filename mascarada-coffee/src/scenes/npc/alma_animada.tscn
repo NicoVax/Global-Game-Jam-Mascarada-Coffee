@@ -600,5 +600,3 @@ scale = Vector2(0.75, 0.75)
 sprite_frames = SubResource("SpriteFrames_jhpkh")
 animation = &"alma_tattoo"
 autoplay = "alma_default"
-frame = 9
-frame_progress = 0.78730565
