@@ -63,6 +63,7 @@ func _ready():
 	animation_player.play_backwards("alma_exit")
 	await get_tree().create_timer(1).timeout
 	dialogue_system.start_dialogue(alma_enter_dialogue)
+	await dialogue_system.dialogue_finished
 	await switched_to_minigame
 	_bar_de_tarde()
 	await switched_to_bar
@@ -93,6 +94,7 @@ func _ready():
 		PuntajeController.aumentar_puntaje()
 		PuntajeController.aumentar_puntaje()
 		playback.switch_to_clip(3)
+		alma.play("alma_no_mask")
 		dialogue_system.start_dialogue(alma_oblivion_ending)
 	await dialogue_system.dialogue_finished
 	animation_player.play("alma_exit")
