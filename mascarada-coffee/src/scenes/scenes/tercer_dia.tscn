@@ -22,7 +22,7 @@
 [ext_resource type="PackedScene" uid="uid://bkuwjh32xvadl" path="res://src/scenes/scenes/boton_ir_a_hacer_trago.tscn" id="17_cd58m"]
 [ext_resource type="PackedScene" uid="uid://dogylvttxndjp" path="res://vn_system/dialogue_system.tscn" id="18_x4qbn"]
 [ext_resource type="Texture2D" uid="uid://dq1lg7dbvky5p" path="res://_assets/effects/ezgif-split/frame_000_delay-0.1s.png" id="19_4hmyt"]
-[ext_resource type="SpriteFrames" uid="uid://cokimxox61y0g" path="res://_assets/art/npc/animacion_alma_mascara/animacion_completa.tres" id="19_y75mn"]
+[ext_resource type="SpriteFrames" uid="uid://cokimxox61y0g" path="res://_assets/art/npc/alma/animacion_alma_mascara/animacion_completa.tres" id="19_y75mn"]
 [ext_resource type="Texture2D" uid="uid://b0qb63gucrx4m" path="res://_assets/effects/ezgif-split/frame_002_delay-0.1s.png" id="20_lkn0d"]
 [ext_resource type="Texture2D" uid="uid://13sr11vndrxp" path="res://_assets/effects/ezgif-split/frame_001_delay-0.1s.png" id="21_p50t5"]
 [ext_resource type="Texture2D" uid="uid://dyr75i14obkvo" path="res://_assets/effects/ezgif-split/frame_003_delay-0.1s.png" id="22_h7d2w"]

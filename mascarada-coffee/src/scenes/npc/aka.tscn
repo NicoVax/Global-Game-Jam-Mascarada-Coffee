@@ -1,0 +1,55 @@
+[gd_scene load_steps=7 format=3 uid="uid://cpho64vet66fl"]
+
+[ext_resource type="Texture2D" uid="uid://eoyya7aeoiac" path="res://_assets/art/npc/aka/Cuerpo.png" id="1_5dt00"]
+[ext_resource type="Texture2D" uid="uid://dq2s8rc30jkhp" path="res://_assets/art/npc/aka/Cuerpo_Enojo.png" id="1_jpnjc"]
+[ext_resource type="Texture2D" uid="uid://b16w8w76gc5jw" path="res://_assets/art/npc/aka/Cuerpo_Roto.png" id="2_7ilhm"]
+[ext_resource type="Texture2D" uid="uid://ciwr83368ph10" path="res://_assets/art/npc/aka/Cuerpo_Roto2.png" id="3_iymwk"]
+[ext_resource type="Texture2D" uid="uid://dpcqwfqvo5tbf" path="res://_assets/art/npc/aka/Cuerpo_Feliz.png" id="5_x10ck"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_r2b1v"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_jpnjc")
+}],
+"loop": true,
+"name": &"aka_angry",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_7ilhm")
+}],
+"loop": true,
+"name": &"aka_broken_mask_1",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_iymwk")
+}],
+"loop": true,
+"name": &"aka_broken_mask_2",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_5dt00")
+}],
+"loop": true,
+"name": &"aka_default",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("5_x10ck")
+}],
+"loop": true,
+"name": &"aka_grateful",
+"speed": 5.0
+}]
+
+[node name="Aka" type="AnimatedSprite2D"]
+scale = Vector2(0.75, 0.75)
+sprite_frames = SubResource("SpriteFrames_r2b1v")
+animation = &"aka_angry"
