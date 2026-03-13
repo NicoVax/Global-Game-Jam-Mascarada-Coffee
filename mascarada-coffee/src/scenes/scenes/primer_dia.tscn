@@ -1,6 +1,5 @@
-[gd_scene load_steps=138 format=3 uid="uid://da60th8dtl6w0"]
+[gd_scene format=3 uid="uid://da60th8dtl6w0"]
 
-[ext_resource type="Texture2D" uid="uid://dlljbchyxxuo6" path="res://_assets/art/background/cafe_prov.png" id="1_gq1js"]
 [ext_resource type="Script" uid="uid://cdmer3oqcj5ha" path="res://src/scripts/scenes/primer_dia.gd" id="1_hvo4p"]
 [ext_resource type="Script" uid="uid://bbgyg0rb3jvpv" path="res://src/scripts/minijuego/coctail.gd" id="2_f6vhy"]
 [ext_resource type="Resource" uid="uid://b72kvwsd6tvxe" path="res://dialogues/first_day/primer_dia_1_alma_entrada.dialogue" id="2_pxoab"]
@@ -597,7 +596,7 @@ Vector2i(3, 1): {
 }
 }
 
-[node name="PrimerDia" type="Node2D"]
+[node name="PrimerDia" type="Node2D" unique_id=1894458284]
 script = ExtResource("1_hvo4p")
 tutorial_serve_dialogue = ExtResource("4_hspcs")
 alma_enter_dialogue = ExtResource("2_pxoab")
@@ -613,59 +612,56 @@ final_del_dia = ExtResource("12_dlur1")
 correct_drink = SubResource("Resource_bff8r")
 level_data = SubResource("Resource_o2mn7")
 
-[node name="Fondo" type="Sprite2D" parent="."]
+[node name="Fondo" type="Sprite2D" parent="." unique_id=256976130]
 position = Vector2(-4, -43.000004)
 scale = Vector2(1.0574073, 1.0574073)
-texture = ExtResource("1_gq1js")
 centered = false
 
-[node name="Inspectora" type="Sprite2D" parent="Fondo"]
+[node name="Inspectora" type="Sprite2D" parent="Fondo" unique_id=1433452183]
 position = Vector2(-636.4623, 535.2716)
 scale = Vector2(0.7752572, 0.7752572)
 texture = ExtResource("16_np31q")
 region_enabled = true
 region_rect = Rect2(627, 278, 1061, 1036)
 
-[node name="Barra" type="Sprite2D" parent="Fondo"]
+[node name="Barra" type="Sprite2D" parent="Fondo" unique_id=1951166325]
 position = Vector2(963.67804, 535.2717)
 texture = ExtResource("15_dlur1")
 
-[node name="Alma" parent="Fondo" instance=ExtResource("18_np31q")]
+[node name="Alma" parent="Fondo" unique_id=1930619163 instance=ExtResource("18_np31q")]
 position = Vector2(962, 516)
 animation = &"alma_default"
 
-[node name="Minijuego" parent="Fondo" instance=ExtResource("5_dnp22")]
+[node name="Minijuego" parent="Fondo" unique_id=126289913 instance=ExtResource("5_dnp22")]
 position = Vector2(1915, -15)
 
-[node name="Ir a hacer trago" parent="Fondo" instance=ExtResource("17_61r3g")]
+[node name="Ir a hacer trago" parent="Fondo" unique_id=609336524 instance=ExtResource("17_61r3g")]
 
-[node name="VN_System" parent="." instance=ExtResource("3_i12gh")]
+[node name="VN_System" parent="." unique_id=963801780 instance=ExtResource("3_i12gh")]
 
-[node name="Blend" type="Sprite2D" parent="."]
+[node name="Blend" type="Sprite2D" parent="." unique_id=880441139]
 modulate = Color(1, 1, 1, 0)
 scale = Vector2(1, 1080)
 texture = SubResource("GradientTexture1D_ib3ri")
 centered = false
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1487835717]
 modulate = Color(1, 1, 1, 0)
 scale = Vector2(2.3888888, 2.3888888)
 sprite_frames = SubResource("SpriteFrames_j2aia")
 autoplay = "default"
 centered = false
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
-libraries = {
-&"": SubResource("AnimationLibrary_qawly")
-}
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=17588398]
+libraries/ = SubResource("AnimationLibrary_qawly")
 speed_scale = 1.5
 
-[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1773699976]
 stream = SubResource("AudioStreamInteractive_hspcs")
 bus = &"Music"
 
-[node name="PauseMenu" parent="." instance=ExtResource("125_qhd2e")]
+[node name="PauseMenu" parent="." unique_id=1885299015 instance=ExtResource("125_qhd2e")]
 
-[node name="ScreenFade" parent="." instance=ExtResource("126_jj8jh")]
+[node name="ScreenFade" parent="." unique_id=1631973 instance=ExtResource("126_jj8jh")]
 
 [connection signal="mouse_entered" from="Fondo/Ir a hacer trago" to="." method="_on_ir_a_hacer_trago_mouse_entered"]

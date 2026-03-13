@@ -1,7 +1,6 @@
-[gd_scene load_steps=136 format=3 uid="uid://ch4sl6mkwhrdl"]
+[gd_scene format=3 uid="uid://ch4sl6mkwhrdl"]
 
 [ext_resource type="Script" uid="uid://b8xf5ut5y5ncd" path="res://src/scripts/scenes/segundo_dia.gd" id="1_bbrcl"]
-[ext_resource type="Texture2D" uid="uid://dlljbchyxxuo6" path="res://_assets/art/background/cafe_prov.png" id="1_suc6l"]
 [ext_resource type="Script" uid="uid://bbgyg0rb3jvpv" path="res://src/scripts/minijuego/coctail.gd" id="2_igmjl"]
 [ext_resource type="Resource" uid="uid://b2p0mlyo5em6r" path="res://dialogues/second_day/segundo_dia_1_aka_entrada.dialogue" id="2_xpmtg"]
 [ext_resource type="Resource" uid="uid://bmotts6yumgtl" path="res://dialogues/second_day/segundo_dia_2.1_aka_primer_trago_correcto.dialogue" id="3_igmjl"]
@@ -623,7 +622,7 @@ Vector2i(3, 3): {
 }
 }
 
-[node name="SegundoDia" type="Node2D"]
+[node name="SegundoDia" type="Node2D" unique_id=265783471]
 script = ExtResource("1_bbrcl")
 first_correct_drink = SubResource("Resource_q1ase")
 second_correct_drink = SubResource("Resource_igmjl")
@@ -638,47 +637,46 @@ amalia_entry_dialogue = ExtResource("7_1d2ld")
 amalia_drink_dialogue = ExtResource("8_db2le")
 level_data = SubResource("Resource_fnbsb")
 
-[node name="Fondo" type="Sprite2D" parent="."]
+[node name="Fondo" type="Sprite2D" parent="." unique_id=662159073]
 position = Vector2(-3.0000076, -49)
 scale = Vector2(1.0574073, 1.0574073)
-texture = ExtResource("1_suc6l")
 centered = false
 
-[node name="Inspectora" type="Sprite2D" parent="Fondo"]
+[node name="Inspectora" type="Sprite2D" parent="Fondo" unique_id=40882415]
 position = Vector2(-809.52716, 903.15247)
 scale = Vector2(0.77525723, 0.77525723)
 texture = ExtResource("13_qned2")
 region_enabled = true
 region_rect = Rect2(627, 278, 1061, 1036)
 
-[node name="A-ka" parent="Fondo" instance=ExtResource("16_qned2")]
+[node name="A-ka" parent="Fondo" unique_id=2063103622 instance=ExtResource("16_qned2")]
 z_index = 2
 position = Vector2(960, 506)
 scale = Vector2(0.8000001, 0.8000001)
 animation = &"aka_default"
 autoplay = "aka_default"
 
-[node name="Barra" type="Sprite2D" parent="Fondo"]
+[node name="Barra" type="Sprite2D" parent="Fondo" unique_id=979352794]
 z_index = 1
 position = Vector2(963.67816, 535.2717)
 texture = ExtResource("12_od7mp")
 
-[node name="Minijuego" parent="Fondo" instance=ExtResource("3_qts07")]
+[node name="Minijuego" parent="Fondo" unique_id=681902465 instance=ExtResource("3_qts07")]
 position = Vector2(1915, -15)
 
-[node name="Ir a hacer trago" parent="Fondo" instance=ExtResource("4_suc6l")]
+[node name="Ir a hacer trago" parent="Fondo" unique_id=1604278366 instance=ExtResource("4_suc6l")]
 z_index = 1
 
-[node name="VN_System" parent="." instance=ExtResource("5_oxp2o")]
+[node name="VN_System" parent="." unique_id=1069109643 instance=ExtResource("5_oxp2o")]
 
-[node name="Blend" type="Sprite2D" parent="."]
+[node name="Blend" type="Sprite2D" parent="." unique_id=367540018]
 modulate = Color(1, 1, 1, 0)
 position = Vector2(74, 1067)
 scale = Vector2(1, 1080)
 texture = SubResource("GradientTexture1D_ib3ri")
 centered = false
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1574808783]
 modulate = Color(1, 1, 1, 0)
 position = Vector2(0, -4)
 scale = Vector2(2.3977776, 2.3977776)
@@ -686,14 +684,12 @@ sprite_frames = SubResource("SpriteFrames_j2aia")
 autoplay = "default"
 centered = false
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
-libraries = {
-&"": SubResource("AnimationLibrary_qawly")
-}
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=282490246]
+libraries/ = SubResource("AnimationLibrary_qawly")
 speed_scale = 1.5
 
-[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1060549982]
 stream = SubResource("AudioStreamInteractive_qned2")
 bus = &"Music"
 
-[node name="ScreenFade" parent="." instance=ExtResource("120_24vnb")]
+[node name="ScreenFade" parent="." unique_id=1122110477 instance=ExtResource("120_24vnb")]

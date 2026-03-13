@@ -1,4 +1,4 @@
-[gd_scene load_steps=12 format=3 uid="uid://bq1rfl8tk7uph"]
+[gd_scene format=3 uid="uid://bq1rfl8tk7uph"]
 
 [ext_resource type="Script" uid="uid://cnxy6s3sfxu7e" path="res://src/scripts/scene_manager/main.gd" id="1_kkvs4"]
 [ext_resource type="Script" uid="uid://do7aowwgc2uad" path="res://src/scripts/scene_manager/level_data.gd" id="2_32aa5"]
@@ -36,12 +36,12 @@ level_name = "end_level"
 scene = ExtResource("6_2lg1k")
 metadata/_custom_type_script = "uid://do7aowwgc2uad"
 
-[node name="Main" type="Node"]
+[node name="Main" type="Node" unique_id=1201520124]
 script = ExtResource("1_kkvs4")
 levels_available = Array[ExtResource("2_32aa5")]([SubResource("Resource_5dlwx"), SubResource("Resource_dbro3"), SubResource("Resource_2lg1k"), SubResource("Resource_5lsyw")])
 
-[node name="UIMain" type="CanvasLayer" parent="."]
+[node name="UIMain" type="CanvasLayer" parent="." unique_id=1537049096]
 
-[node name="MainMenu" parent="UIMain" instance=ExtResource("2_rr2wm")]
+[node name="MainMenu" parent="UIMain" unique_id=1117270960 instance=ExtResource("2_rr2wm")]
 
-[node name="2DScene" type="Node2D" parent="."]
+[node name="2DScene" type="Node2D" parent="." unique_id=1892071257]

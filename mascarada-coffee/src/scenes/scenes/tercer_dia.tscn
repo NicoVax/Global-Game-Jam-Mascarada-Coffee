@@ -1,4 +1,4 @@
-[gd_scene load_steps=142 format=3 uid="uid://dsgt4ejvu6ym3"]
+[gd_scene format=3 uid="uid://dsgt4ejvu6ym3"]
 
 [ext_resource type="Script" uid="uid://b8lkhkiw4u03k" path="res://src/scripts/scenes/tercer_dia.gd" id="1_4803e"]
 [ext_resource type="Resource" uid="uid://dvodmigp1a5hy" path="res://dialogues/third_day/tercer_dia_1_inspectora_entrada.dialogue" id="2_8tqnp"]
@@ -16,7 +16,6 @@
 [ext_resource type="Script" uid="uid://bbgyg0rb3jvpv" path="res://src/scripts/minijuego/coctail.gd" id="12_21tmf"]
 [ext_resource type="Resource" uid="uid://d1uc21w07px3a" path="res://dialogues/third_day/tercer_dia_9_final_ruta_olvido.dialogue" id="12_nn87t"]
 [ext_resource type="Script" uid="uid://do7aowwgc2uad" path="res://src/scripts/scene_manager/level_data.gd" id="13_2chh1"]
-[ext_resource type="Texture2D" uid="uid://dlljbchyxxuo6" path="res://_assets/art/background/cafe_prov.png" id="14_rdwon"]
 [ext_resource type="PackedScene" uid="uid://cfqt0512ubay6" path="res://src/scenes/scenes/minigame.tscn" id="16_hjcef"]
 [ext_resource type="Texture2D" uid="uid://bq5qhw0vnmpdt" path="res://_assets/art/background/Esc_Cafe_Día_B.png" id="16_tbd3j"]
 [ext_resource type="PackedScene" uid="uid://bkuwjh32xvadl" path="res://src/scenes/scenes/boton_ir_a_hacer_trago.tscn" id="17_cd58m"]
@@ -663,7 +662,7 @@ Vector2i(3, 3): {
 }
 }
 
-[node name="TercerDia" type="Node2D"]
+[node name="TercerDia" type="Node2D" unique_id=492257515]
 script = ExtResource("1_4803e")
 amalia_enter_dialogue = ExtResource("2_8tqnp")
 alma_enter_dialogue = ExtResource("3_7gdsb")
@@ -682,42 +681,41 @@ confrontation_ending_drink = SubResource("Resource_d3dce")
 oblivion_ending_drink = SubResource("Resource_r5f32")
 level_data = SubResource("Resource_r7y27")
 
-[node name="Fondo" type="Sprite2D" parent="."]
+[node name="Fondo" type="Sprite2D" parent="." unique_id=301205599]
 position = Vector2(-3.0000076, -49)
 scale = Vector2(1.0574073, 1.0574073)
-texture = ExtResource("14_rdwon")
 centered = false
 
-[node name="Alma" parent="Fondo" instance=ExtResource("18_y75mn")]
+[node name="Alma" parent="Fondo" unique_id=1548107675 instance=ExtResource("18_y75mn")]
 z_index = 1
 position = Vector2(962, 516)
 
-[node name="Amalia" type="Sprite2D" parent="Fondo"]
+[node name="Amalia" type="Sprite2D" parent="Fondo" unique_id=664149979]
 position = Vector2(-915.44666, 463.3976)
 scale = Vector2(0.77525735, 0.77525735)
 texture = ExtResource("6_b2tq7")
 region_enabled = true
 region_rect = Rect2(627, 278, 1061, 1036)
 
-[node name="Barra" type="Sprite2D" parent="Fondo"]
+[node name="Barra" type="Sprite2D" parent="Fondo" unique_id=412990488]
 position = Vector2(963.6783, 535.2717)
 texture = ExtResource("16_tbd3j")
 
-[node name="Minijuego" parent="Fondo" instance=ExtResource("16_hjcef")]
+[node name="Minijuego" parent="Fondo" unique_id=85138414 instance=ExtResource("16_hjcef")]
 position = Vector2(1915, -15)
 
-[node name="Ir a hacer trago" parent="Fondo" instance=ExtResource("17_cd58m")]
+[node name="Ir a hacer trago" parent="Fondo" unique_id=148791497 instance=ExtResource("17_cd58m")]
 
-[node name="VN_System" parent="." instance=ExtResource("18_x4qbn")]
+[node name="VN_System" parent="." unique_id=655262228 instance=ExtResource("18_x4qbn")]
 
-[node name="Blend" type="Sprite2D" parent="."]
+[node name="Blend" type="Sprite2D" parent="." unique_id=1408142856]
 modulate = Color(1, 1, 1, 0)
 z_index = 2
 scale = Vector2(1, 1080)
 texture = SubResource("GradientTexture1D_ib3ri")
 centered = false
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=476665431]
 modulate = Color(1, 1, 1, 0)
 z_index = 2
 scale = Vector2(2.3888888, 2.3888888)
@@ -725,14 +723,12 @@ sprite_frames = SubResource("SpriteFrames_j2aia")
 autoplay = "default"
 centered = false
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
-libraries = {
-&"": SubResource("AnimationLibrary_qawly")
-}
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1816904967]
+libraries/ = SubResource("AnimationLibrary_qawly")
 speed_scale = 1.5
 
-[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1002673711]
 stream = SubResource("AudioStreamInteractive_7gdsb")
 bus = &"Music"
 
-[node name="ScreenFade" parent="." instance=ExtResource("126_sjdjj")]
+[node name="ScreenFade" parent="." unique_id=103060389 instance=ExtResource("126_sjdjj")]
